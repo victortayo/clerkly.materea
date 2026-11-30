@@ -44,8 +44,8 @@ export function Hero({
   }, [dropdownRef]);
 
   return (
-    <section className="w-full bg-white dark:bg-slate-900 border-b border-slate-100 dark:border-slate-800 transition-colors duration-300">
-      <div className="py-20 sm:py-32 flex flex-col items-center max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="w-full bg-white dark:bg-slate-900 border-b border-slate-100 dark:border-slate-800 transition-colors duration-300 rounded-b-2xl">
+      <div className="py-20 sm:py-32 flex flex-col px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <div className="flex items-center justify-center gap-2 mb-4">
             <h1 className="font-brand text-6xl sm:text-8xl font-bold text-indigo-950 dark:text-indigo-100 tracking-tighter">
@@ -60,7 +60,7 @@ export function Hero({
           </p>
         </div>
 
-        <div className="w-full max-w-2xl px-4">
+        <div className="w-full max-w-4xl mx-auto">
           <div className="bg-white dark:bg-slate-900 p-2 rounded-2xl shadow-xl border border-slate-100 dark:border-slate-800 flex flex-col sm:flex-row items-center gap-2">
             {/* Search Bar */}
             <div className="flex-grow w-full bg-slate-50 dark:bg-slate-800 rounded-xl px-4 py-3 flex items-center transition-colors">

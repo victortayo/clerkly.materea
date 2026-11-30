@@ -1,7 +1,566 @@
 import { Template } from '../../types';
 
 export const SURGERY_TEMPLATES: Template[] = [
+  {
+    id: 'surg-91',
+    title: 'Major Thermal Burns with Suspected Inhalation Injury',
+    specialty: 'Surgery',
+    subSpecialty: 'Plastic and Reconstructive Surgery / Burns Unit',
+    condition: 'Major Thermal Burn Injury',
+    symptoms: [
+      'Burns over the face, chest and both arms',
+      'Severe body pain',
+      'Difficulty breathing',
+      'Hoarseness of voice',
+      'Cough productive of soot-stained sputum',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-30',
+    summary: 'A 34-year-old male mechanic presented 4 hours after a domestic gas cylinder explosion with burns involving the face, anterior trunk and both upper limbs, estimated at 32% TBSA. He also developed difficulty breathing, hoarseness and soot-stained sputum after spending approximately 3–5 minutes in a confined space. Examination revealed singed nasal hairs and eyebrows, oropharyngeal soot, respiratory distress, tachycardia, tachypnoea and SpO2 of 92% on room air. The burns were of mixed partial and full-thickness depth. Assessment was major thermal burn injury secondary to gas explosion with suspected inhalation injury. Differentials include carbon monoxide poisoning and flash burn.',
+    content: `
+  CLERKING NOTE
+  
+  PATIENT IDENTIFICATION
+  
+  A 34-year-old male mechanic who resides in Ibadan, Oyo State. He is Yoruba by tribe.
+  
+  PRESENTING COMPLAINTS
+  
+  1. Burns over the face, chest and both arms x 4 hours
+  2. Severe body pain x 4 hours
+  3. Difficulty breathing x 2 hours
+  
+  HISTORY OF PRESENTING COMPLAINT
+  
+  He was apparently well until 4 hours prior to presentation, when he was involved in a domestic gas cylinder explosion while cooking. He was in a confined space (small kitchen) for approximately 3 to 5 minutes before he could be rescued. He reports immediate onset of severe, agonising pain and peeling of the skin over his upper body.
+  
+  Two hours ago, he began to experience difficulty breathing and noticed his voice was becoming hoarse. He also mentions coughing up soot-stained sputum. There is no history of loss of consciousness, seizures or associated falls from a height. No history of chemical exposure.
+  
+  PAST MEDICAL AND SURGICAL HISTORY
+  
+  Not a known hypertensive or diabetic.
+  
+  No known drug allergies.
+  
+  Last tetanus toxoid (TT) was about 4 years ago following a minor injury at work.
+  
+  FAMILY AND SOCIAL HISTORY
+  
+  He is married in a monogamous setting with two children.
+  
+  He does not smoke cigarettes or consume alcohol.
+  
+  He works as a mechanic in a local workshop.
+  
+  REVIEW OF SYSTEMS
+  
+  CNS: No headache, no loss of consciousness.
+  
+  CVS: No palpitations, no chest pain.
+  
+  GIT: No abdominal pain, no vomiting.
+  
+  MSS: No limb weakness or fractures.
+  
+  PHYSICAL EXAMINATION
+  
+  GENERAL EXAMINATION
+  
+  Acutely ill-looking young man in respiratory and painful distress.
+  
+  Conscious and alert (GCS 15/15).
+  
+  Not pale, not jaundiced, no pedal oedema.
+  
+  Weight: Estimated at 70 kg.
+  
+  VITAL SIGNS
+  
+  PR: 124 bpm (tachycardic, low volume).
+  BP: 105/65 mmHg.
+  RR: 30 cpm (tachypnoeic).
+  SpO2: 92% on room air.
+  Temp: 36.2°C.
+  
+  AIRWAY AND RESPIRATORY SYSTEM
+  
+  Singed nasal hairs and eyebrows.
+  
+  Soot in the oropharynx and soot-stained sputum.
+  
+  Hoarseness of voice.
+  
+  Chest expansion is symmetric but shallow.
+  
+  Lungs are clear on auscultation; no wheeze or crepitations.
+  
+  CARDIOVASCULAR SYSTEM
+  
+  Tachycardia. S1 S2 heard. No murmurs.
+  
+  ABDOMINAL SYSTEM
+  
+  Flat, soft. No organomegaly. Bowel sounds present.
+  
+  LOCAL EXAMINATION (BURNS)
+  
+  Head and Neck: Blistering and erythema involving the face and anterior neck.
+  
+  Trunk: Extensive skin peeling and charred areas over the anterior chest and upper abdomen.
+  
+  Upper Limbs: Circumferential burns involving both forearms and hands with leathery, non-blanching skin in some areas and weeping blisters in others.
+  
+  Estimated Total Body Surface Area (TBSA): 32 percent (Face 4.5, Anterior Trunk 18, Bilateral forearms/hands 9.5).
+  
+  Depth: Mixed partial and full-thickness burns.
+  
+  ASSESSMENT
+  
+  Major Burn Injury (TBSA 32 percent) secondary to gas explosion with suspected inhalation injury.
+  
+  DIFFERENTIAL DIAGNOSES
+  
+  1. Thermal burn (Flame) with associated smoke inhalation injury.
+  2. Carbon monoxide poisoning (to be ruled out).
+  3. Flash burn (less likely given the duration in the room).
+  
+  INITIAL INVESTIGATION PLAN
+  
+  1. Full Blood Count (FBC): Baseline for infection and haematocrit.
+  2. Electrolytes, Urea, and Creatinine (E/U/Cr): To monitor renal function and potassium levels.
+  3. Packed Cell Volume (PCV): Baseline for resuscitation monitoring.
+  4. Urinalysis: To check for myoglobinuria or haemoglobinuria.
+  5. Chest X-ray: To assess for pulmonary oedema or ARDS signs.
+  6. Random Blood Sugar (RBS).
+  7. Blood Grouping and Cross-matching: In case of future surgical intervention.
+  
+  INITIAL MANAGEMENT PLAN
+  
+  EMERGENCY STABILIZATION (ABCDE)
+  
+  1. Airway: Immediate high-flow oxygen via face mask. Prepare for early endotracheal intubation if respiratory distress or hoarseness worsens (suspected airway oedema).
+  
+  2. Breathing: Monitor RR and SpO2 closely.
+  
+  3. Circulation: Secure two large-bore IV cannulae (16G or 14G) in non-burnt areas if possible.
+  
+  FLUID RESUSCITATION (Parkland Formula)
+  
+  Total fluid for 24 hours: 4 mL x 70 kg x 32 percent TBSA = 8,960 mL of Ringer's Lactate.
+  
+  Give first half (4,480 mL) over the first 8 hours (starting from the time of injury).
+  
+  Give second half (4,480 mL) over the remaining 16 hours.
+  
+  Titrate based on urine output (Goal: 0.5 to 1.0 mL/kg/hr).
+  
+  WOUND CARE
+  
+  1. Clean wounds with normal saline.
+  2. Debride loose blisters.
+  3. Apply topical Silver Sulphadiazine or honey-impregnated dressings depending on local availability.
+  4. Elevate burnt limbs to reduce oedema.
+  5. Consider urgent escharotomy for circumferential burns of the forearms if distal pulses are compromised.
+  
+  MEDICATIONS
+  
+  1. Analgesia: IV Morphine (2–5 mg titrated) or IV Pentazocine 30 mg. Avoid IM injections due to unpredictable absorption.
+  
+  2. Tetanus Prophylaxis: Tetanus Toxoid 0.5 mL IM and Tetanus Human Immunoglobulin 250 IU IM.
+  
+  3. Stress Ulcer Prophylaxis: IV Cimetidine 200 mg or IV Omeprazole 40 mg.
+  
+  4. Antibiotics: Not routinely indicated in the first 24 hours unless there is a clear source of infection, but monitor closely.
+  
+  MONITORING
+  
+  1. Hourly urine output via Foley catheter.
+  2. Vital signs every 15–30 minutes initially.
+  3. Serial PCV and Electrolyte checks.
+  4. Check for signs of compartment syndrome in circumferential limb burns.
+  
+  REFERRAL
+  
+  Discuss with a Plastic and Reconstructive Surgery unit or a specialized Burns Center for definitive care.
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
 
+  {
+    id: 'surg-90',
+    title: 'Extensive Circumferential Degloving Injury of the Right Lower Limb',
+    specialty: 'Surgery',
+    subSpecialty: 'Trauma and Orthopaedics',
+    condition: 'Traumatic Degloving Injury',
+    symptoms: [
+      'Severe pain and extensive skin loss over the right lower limb',
+      'Active bleeding from the right lower limb',
+      'Inability to bear weight on the affected limb',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-30',
+    summary: 'A 28-year-old male commercial motorcyclist presented 2 hours after a road traffic crash with severe pain, active bleeding and extensive circumferential degloving injury of the right lower limb, extending from the mid-thigh to the ankle. Examination revealed a large proximally based skin and subcutaneous tissue flap, exposed fascia and muscle, significant wound contamination, delayed capillary refill and weak distal pulses. He was assessed as having an extensive circumferential degloving injury of the right lower limb with Class II haemorrhagic shock. Differentials include open tibia/fibula fracture, Morel-Lavallée lesion and traumatic peripheral vascular injury.',
+    content: `
+  PATIENT IDENTIFICATION
+  
+  A 28-year-old male commercial motorcyclist who resides in Surulere, Lagos State. He is of the Yoruba ethnic group.
+  
+  PRESENTING COMPLAINTS
+  
+  1. Pain and extensive skin loss over the right lower limb x 2 hours
+  2. Active bleeding from the right leg x 2 hours
+  
+  HISTORY OF PRESENTING COMPLAINT
+  
+  The patient was apparently well until approximately 2 hours prior to presentation, when he was involved in a road traffic crash. He was riding his motorcycle when he was hit from the side by a car, causing his right leg to be pinned and dragged against the asphalt road surface.
+  
+  There was immediate onset of severe, sharp and agonising pain in the right leg. He noticed that the skin of his leg had been peeled off like a sleeve, with significant bleeding and heavy contamination with sand and grease.
+  
+  There was no history of loss of consciousness, ENT bleeding or chest or abdominal pain. He was unable to bear weight on the limb. He received no pre-hospital care and was brought to the emergency department by bystanders.
+  
+  PAST MEDICAL HISTORY
+  
+  No known chronic medical conditions such as DM or HTN. No previous history of major surgeries or hospitalisations. Last tetanus toxoid dose was over 10 years ago (incomplete status).
+  
+  DRUG HISTORY
+  
+  Not on any routine medications. No known drug allergies.
+  
+  SOCIAL HISTORY
+  
+  He is a commercial motorcyclist. He does not smoke but takes alcohol occasionally. He lives in a room-and-parlour apartment with adequate ventilation.
+  
+  REVIEW OF SYSTEMS
+  
+  CNS: No headache, no seizures.
+  
+  CVS: No palpitations, no chest pain.
+  
+  RS: No cough, no difficulty breathing.
+  
+  GIT: No abdominal pain, no vomiting.
+  
+  MSS: Pain and skin loss as noted in HPC.
+  
+  PHYSICAL EXAMINATION
+  
+  GENERAL EXAMINATION
+  
+  Patient is a young man, conscious and oriented in time, place and person. He is in obvious painful distress, moderately pale, not jaundiced, not dehydrated, with no pedal oedema or significant peripheral lymphadenopathy.
+  
+  VITAL SIGNS
+  
+  PR: 116 bpm, regular, low volume.
+  BP: 100/60 mmHg.
+  RR: 26 cpm.
+  SpO2: 97% on room air.
+  Temperature: 36.4°C.
+  
+  LOCAL EXAMINATION (RIGHT LOWER LIMB)
+  
+  Inspection:
+  
+  Extensive, circumferential degloving injury extending from the mid-thigh to the level of the ankle.
+  
+  There is a large, proximally based skin and subcutaneous tissue flap.
+  
+  The underlying fascia and muscle bellies are exposed.
+  
+  Significant contamination with grit, sand and black oil.
+  
+  Active oozing of blood noted.
+  
+  No obvious bone protrusion or gross deformity.
+  
+  Palpation:
+  
+  The avulsed skin flap feels cold compared to the proximal thigh.
+  
+  Tenderness is marked over the exposed tissues.
+  
+  Distal pulses (dorsalis pedis and posterior tibial) are palpable but weak.
+  
+  Capillary refill time is 4 seconds.
+  
+  Sensation is preserved in the foot and toes.
+  
+  No bony crepitus or abnormal mobility of the femur or tibia/fibula.
+  
+  ASSESSMENT
+  
+  Extensive circumferential degloving injury of the right lower limb with Class II haemorrhagic shock.
+  
+  DIFFERENTIAL DIAGNOSES
+  
+  1. Open fracture of the tibia/fibula (Gustilo-Anderson Type IIIB).
+  2. Morel-Lavallée lesion (internal degloving).
+  3. Traumatic peripheral vascular injury.
+  
+  INITIAL INVESTIGATION PLAN
+  
+  1. Full Blood Count (FBC) to assess PCV and baseline WBC.
+  2. Grouping and cross-matching of 2 units of whole blood.
+  3. Urgent X-ray of the right femur, tibia and fibula (AP and lateral views) to rule out fractures.
+  4. Fasting Blood Sugar or Random Blood Sugar.
+  5. Serum electrolytes, urea and creatinine.
+  6. Urinalysis.
+  
+  INITIAL MANAGEMENT PLAN
+  
+  1. Immediate Resuscitation:
+  
+  - Secure two wide-bore IV cannulae (16G or 18G).
+  - Commenced 2 L of Ringer's Lactate or Normal Saline over 1 hour, then titrated to urine output and BP.
+  - Administer intranasal oxygen at 4–5 L/min if SpO2 drops.
+  
+  2. Haemorrhage Control and Wound Care:
+  
+  - Apply firm pressure dressings to sites of active bleeding.
+  - Gross decontamination with copious amounts of sterile Normal Saline (minimum 5–10 litres) to remove debris.
+  - Cover the degloved area with sterile saline-soaked gauze and sterile towels.
+  
+  3. Pharmacotherapy:
+  
+  - IV Ceftriaxone 1 g 12 hourly and IV Metronidazole 500 mg 8 hourly for broad-spectrum coverage.
+  - IV Tramadol 100 mg 8 hourly or IV Pentazocine 30 mg for pain management. Avoid NSAIDs in the acute phase of shock.
+  - Tetanus prophylaxis: IM Tetanus Toxoid 0.5 mL and IM Tetanus Human Immunoglobulin 250 IU (stat), given at different sites.
+  
+  4. Surgical/Definitive Care Options:
+  
+  - Urgent Wound Debridement: Under general anaesthesia, perform meticulous excision of all non-viable tissue, fat and debris.
+  
+  - Management of the Skin Flap:
+  
+  a. If the flap is viable (checked by bleeding from edges and clinical colour): Re-attach with loose, non-tension sutures and drainage.
+  
+  b. If the flap is non-viable (common in circumferential injuries): Defat the avulsed skin and convert it into a Full Thickness Skin Graft (Wolfe Graft) to cover the defect if the bed is clean.
+  
+  c. If the defect is too large or skin is mangled: Apply a Vacuum-Assisted Closure (VAC) dressing or paraffin gauze and plan for later Split-Thickness Skin Grafting (STSG) or rotational flaps.
+  
+  5. Monitoring and Nursing Care:
+  
+  - Hourly monitoring of vitals and urine output (target >0.5 mL/kg/hr).
+  - Neurovascular checks of the right foot every 2 hours to monitor for compartment syndrome.
+  - Keep NPO (Nothing Per Oral) in anticipation of emergency surgery.
+  
+  6. Referral/Consultation:
+  
+  - Urgent involvement of the Plastic and Reconstructive Surgery team.
+  - Consult Orthopaedic team to rule out occult fractures.
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
+  {
+    id: 'surg-89',
+    title: 'Moderate Traumatic Brain Injury with Compound Depressed Skull Fracture',
+    specialty: 'Surgery',
+    subSpecialty: 'Neurosurgery',
+    condition: 'Moderate Traumatic Brain Injury with Compound Depressed Skull Fracture',
+    symptoms: [
+      'Head and facial injuries',
+      'Loss of consciousness',
+      'Vomiting',
+      'Drowsiness',
+      'Irritability'
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-26',
+    summary: 'A 3-year-old male pedestrian involved in a road traffic accident, presenting with head and facial injuries, loss of consciousness lasting approximately 30 minutes, two episodes of vomiting, and persistent drowsiness. Examination reveals a GCS of 12/15, a right parietal scalp laceration with an underlying palpable depressed area, and multiple facial injuries. Assessment is moderate traumatic brain injury with a compound depressed right parietal skull fracture and multiple facial lacerations. Differential diagnoses include epidural haematoma and cerebral contusion.',
+    content: `
+  PATIENT IDENTIFICATION
+  
+  Name: Master Chidubem Okafor
+  Age: 3 years old
+  Sex: Male
+  Address: Owerri, Imo State
+  Tribe: Igbo
+  Religion: Christian
+  Informant: Mother (Reliable)
+  
+  PRESENTING COMPLAINTS
+  
+  1. Head and facial injuries x 2h
+  2. Loss of consciousness x 30 mins
+  3. Vomiting x 2 episodes
+  
+  HISTORY OF PRESENTING COMPLAINT
+  
+  The patient was a pedestrian involved in a road traffic accident (auto-pedestrian collision) involving a moving vehicle approximately 2 hours prior to presentation. He was reportedly hit while crossing the road with an older sibling.
+  
+  Following the impact, there was immediate loss of consciousness which lasted for about 30 minutes. He regained consciousness en route to the hospital but has remained drowsy and irritable. There were two episodes of non-projectile vomiting of recently ingested meals. No history of generalized or focal seizures. No history of bleeding from the ears, nose, or mouth (ENT). No history of weakness in any part of the body.
+  
+  PAST MEDICAL HISTORY
+  
+  No previous history of hospitalizations, surgeries, or blood transfusions. No known chronic medical conditions such as Sickle Cell Anemia or Asthma.
+  
+  BIRTH HISTORY
+  
+  Pregnancy was booked and supervised at a secondary health facility. Spontaneous vaginal delivery at term. No history of birth asphyxia or neonatal jaundice. Birth weight was 3.4 kg.
+  
+  DIETARY HISTORY
+  
+  Exclusively breastfed for 6 months. Weaned appropriately. Currently on family diet with adequate frequency and variety.
+  
+  IMMUNIZATION HISTORY
+  
+  Fully immunized for age according to the National Programme on Immunization (NPI) schedule. BCG scar is visible on the left deltoid.
+  
+  DEVELOPMENTAL HISTORY
+  
+  Attained all milestones appropriately for age (gross motor, fine motor, language, and social domains).
+  
+  FAMILY AND SOCIAL HISTORY
+  
+  Patient is the second of three children in a monogamous family setting. Parents are university graduates. Father is a teacher, mother is a petty trader. Living in a 2-bedroom flat with adequate ventilation and potable water.
+  
+  PHYSICAL EXAMINATION
+  
+  General Examination:
+  
+  Acutely ill-looking child, drowsy, in painful distress.
+  
+  Not pale, not jaundiced, not dehydrated. No peripheral lymphadenopathy. No pedal edema.
+  
+  Weight: 14 kg
+  
+  Vital Signs:
+  
+  Pulse Rate: 106 bpm (Regular, good volume)
+  Respiratory Rate: 26 cpm
+  Temperature: 36.8°C
+  SpO2: 97 percent on room air
+  BP: 95/65 mmHg
+  
+  Central Nervous System:
+  
+  Level of consciousness: GCS 12/15 (E3, V4, M5).
+  Pupils: 3 mm bilaterally, equal and reactive to light.
+  No neck stiffness.
+  
+  Motor: Normal muscle bulk and tone in all limbs. Power 5/5 in all muscle groups.
+  
+  Reflexes: Normal and symmetrical.
+  
+  Local Examination (Head/Face):
+  
+  1. Scalp: A 6 cm irregular laceration over the right parietal region with active bleeding. A palpable step-deformity (depressed area) is noted beneath the laceration.
+  
+  2. Face: A 3 cm deep transverse laceration over the chin. Multiple abrasions over the right malar prominence and forehead. No raccoon eyes or Battle sign.
+  
+  Respiratory System:
+  
+  Trachea central. Breath sounds are vesicular. No added sounds.
+  
+  Cardiovascular System:
+  
+  S1 and S2 heard. No murmurs.
+  
+  Abdomen:
+  
+  Flat, moves with respiration. Soft, no tenderness or organomegaly. Bowel sounds present.
+  
+  ASSESSMENT
+  
+  1. Moderate Traumatic Brain Injury (TBI) secondary to Road Traffic Accident (RTA).
+  2. Compound Depressed Skull Fracture (Right Parietal).
+  3. Multiple Facial Lacerations.
+  
+  DIFFERENTIAL DIAGNOSES
+  
+  1. Epidural Hematoma.
+  2. Cerebral Contusion.
+  
+  INITIAL INVESTIGATION PLAN
+  
+  1. Urgent CT Brain (Plain): To assess for the extent of the depressed fracture and rule out intracranial hemorrhage (EDH/SDH) or contusions.
+  
+  2. Full Blood Count (FBC): To check hematocrit and baseline WBC.
+  
+  3. Serum Electrolytes, Urea, and Creatinine: For baseline renal function and fluid management.
+  
+  4. Group and Cross-match 1 unit of whole blood: In anticipation of surgical intervention.
+  
+  5. Random Blood Sugar (RBS): To rule out hypoglycemia contributing to drowsiness.
+  
+  6. X-ray Skull (AP and Lateral views): If CT is delayed or unavailable, to visualize the fracture.
+  
+  INITIAL MANAGEMENT PLAN
+  
+  Emergency Stabilization (ABCDE Approach):
+  
+  1. Maintain patent airway; keep in the recovery position (if no suspected cervical spine injury) or head-up at 30 degrees to reduce intracranial pressure.
+  
+  2. Ensure adequate oxygenation (maintain SpO2 above 95 percent).
+  
+  3. Secure two wide-bore peripheral intravenous lines.
+  
+  4. Fluid therapy: IV Normal Saline (0.9 percent) at maintenance rate (4.2.1 rule: 48 ml/hr). Avoid hypotonic fluids like 5 percent Dextrose or 4.3 percent Dextrose Saline to prevent cerebral edema.
+  
+  Medications:
+  
+  1. Antibiotics (Prophylaxis for compound fracture):
+  
+  - IV Ceftriaxone 1 g daily x 48h (then review based on culture or progress).
+  - IV Metronidazole 100 mg 8-hourly.
+  
+  2. Analgesia:
+  
+  - IV Paracetamol 210 mg (15 mg/kg) 8-hourly. Avoid NSAIDs or opioids that may mask neurological deterioration.
+  
+  3. Tetanus Prophylaxis:
+  
+  - IM Tetanus Toxoid 0.5 ml stat.
+  - IM Tetanus Immunoglobulin (Human) 250 IU stat (due to contaminated wound).
+  
+  4. Anti-seizure Prophylaxis:
+  
+  - IV Phenytoin loading dose (15-20 mg/kg) slow infusion, then maintenance (5 mg/kg/day) to prevent early post-traumatic seizures.
+  
+  5. Gastric Protection:
+  
+  - IV Omeprazole 10 mg daily.
+  
+  Wound Care:
+  
+  1. Pressure dressing to scalp laceration to achieve hemostasis.
+  
+  2. Clean facial abrasions with normal saline.
+  
+  3. Keep the depressed fracture site covered with sterile gauze; do not attempt to probe or elevate the bone in the emergency room.
+  
+  Monitoring and Nursing Care:
+  
+  1. Hourly Neurological Observation (GCS, pupil size/reactivity, limb movements).
+  
+  2. Monitor vitals (PR, RR, BP, SpO2) every 30-60 minutes.
+  
+  3. Strict Input/Output charting.
+  
+  4. Keep NPO (Nil Per Os) until reviewed by the surgical team.
+  
+  Consultations:
+  
+  1. Urgent Neurosurgery Consult: For evaluation for elevation of the depressed skull fracture and debridement.
+  
+  2. Maxillofacial/Plastic Surgery Consult: For repair of facial lacerations once the patient is stable.
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
   {
     id: 'surg-88',
     title: 'Ludwig’s Angina Secondary to Odontogenic Infection',

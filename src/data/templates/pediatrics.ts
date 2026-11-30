@@ -1,7 +1,1577 @@
 import { Template } from '../../types';
 
 export const PEDIATRICS_TEMPLATES: Template[] = [
+  {
+    id: 'peds-157',
+    title: 'Acute Bilirubin Encephalopathy (Kernicterus)',
+    specialty: 'Pediatrics',
+    subSpecialty: 'Neonatology',
+    condition: 'Acute Bilirubin Encephalopathy Secondary to Severe Neonatal Jaundice',
+    symptoms: [
+      'Yellowish discoloration of the eyes and skin',
+      'Poor suck',
+      'High-pitched cry',
+      'Abnormal body posturing',
+      'Lethargy',
+      'Opisthotonus',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-30',
+    summary: 'A 5-day-old male neonate presenting with 3 days of progressive jaundice, poor suck, high-pitched cry and abnormal body posturing. Examination reveals deep jaundice, irritability, increased muscle tone, intermittent opisthotonic posturing and markedly depressed primitive reflexes. Assessment is acute bilirubin encephalopathy (kernicterus) secondary to severe neonatal jaundice, likely due to ABO incompatibility or septicemia.',
+    content: `
+  PATIENT IDENTIFICATION
+  
+  Name: Baby B
+  
+  Age: 5 days old
+  
+  Sex: Male
+  
+  Address: Dutse, Jigawa State
+  
+  Tribe: Hausa
+  
+  Religion: Islam
+  
+  Informant: Mother (Reliable)
+  
+  Date of Admission: 24/05/2024
+  
+  PRESENTING COMPLAINTS
+  
+  1. Yellowish discoloration of the eyes and skin x 3/7
+  
+  2. Poor suck x 1/7
+  
+  3. High-pitched cry x 12h
+  
+  4. Abnormal body posturing x 10h
+  
+  HISTORY OF PRESENTING COMPLAINT
+  
+  The neonate was apparently well until the second day of life when the mother noticed yellowish discoloration of the eyes, which rapidly spread to the face, trunk, and extremities by the third day. There is no history of pale stools or dark-colored urine.
+  
+  One day prior to presentation, the mother noticed the baby was becoming increasingly lethargic and was not sucking effectively from the breast. This was followed 12 hours ago by the onset of a piercing, high-pitched cry. Approximately 10 hours ago, the baby started having episodes of backward arching of the neck and trunk (opisthotonus). There is no history of fever, excessive umbilical bleeding, or maternal history of rashes or prolonged rupture of membranes. The mother is blood group O Rh-positive. No previous sibling has had a similar condition.
+  
+  PAST MEDICAL HISTORY
+  
+  No previous hospitalizations. No history of blood transfusion.
+  
+  BIRTH HISTORY
+  
+  Pre-natal: Mother is a 26-year-old P2+0. Attended ANC at a local PHC. Pregnancy was supervised, and she took routine hematinics. No history of febrile illness or drug use in pregnancy.
+  
+  Natal: Delivered at term via Spontaneous Vaginal Delivery (SVD) at a PHC. Cried immediately at birth. Birth weight was 3.1kg.
+  
+  Post-natal: No history of delayed cry or birth asphyxia. Umbilical cord was cared for with methylated spirit.
+  
+  DIETARY HISTORY
+  
+  Exclusively breastfed since birth. Feeding was adequate until 24 hours ago.
+  
+  IMMUNIZATION HISTORY
+  
+  Received BCG, OPV0, and HBV0 at birth as per NPI schedule. BCG scar not yet visible.
+  
+  DEVELOPMENTAL HISTORY
+  
+  Not applicable for age.
+  
+  FAMILY AND SOCIAL HISTORY
+  
+  Second child in a monogamous family setting. Father is a tailor, mother is a housewife. They live in a two-room apartment with good ventilation. Source of water is a borehole.
+  
+  PHYSICAL EXAMINATION
+  
+  GENERAL EXAMINATION
+  
+  Acutely ill-looking neonate, deeply jaundiced (Kramer zone 5, involving palms and soles). Not pale, not cyanosed, moderately dehydrated. No peripheral lymphadenopathy.
+  
+  Weight: 2.9kg (current)
+  
+  Temp: 37.6 degrees C
+  
+  HR: 156 bpm
+  
+  RR: 64 cpm
+  
+  SpO2: 95% in room air
+  
+  CENTRAL NERVOUS SYSTEM
+  
+  Patient is irritable with a high-pitched cry. Muscle tone is increased with intermittent opisthotonic posturing. Primitive reflexes (Moro, Sucking, and Palmar grasp) are markedly depressed. Anterior fontanelle is full but non-bulging.
+  
+  RESPIRATORY SYSTEM
+  
+  Mild tachypnea. No intercostal or subcostal recessions. Trachea is central. Breath sounds are vesicular. No added sounds.
+  
+  CARDIOVASCULAR SYSTEM
+  
+  Heart sounds S1 and S2 only. No murmurs. Capillary refill time is less than 3 seconds.
+  
+  ABDOMEN
+  
+  Scaphoid, moves with respiration. Liver palpable 2cm below the right costal margin, smooth and non-tender. Spleen not palpable. Bowel sounds are present.
+  
+  ASSESSMENT
+  
+  Acute Bilirubin Encephalopathy (Kernicterus) secondary to Severe Neonatal Jaundice (likely due to ABO Incompatibility or Septicemia).
+  
+  DIFFERENTIAL DIAGNOSES
+  
+  1. Neonatal Sepsis with Meningitis
+  
+  2. Tetanus Neonatorum
+  
+  3. Hypoglycemia
+  
+  INITIAL INVESTIGATION PLAN
+  
+  1. Serum Bilirubin (Total and Conjugated) - Urgent
+  
+  2. Full Blood Count and Peripheral Blood Film (look for evidence of hemolysis)
+  
+  3. Blood Grouping (Baby and Mother) and Direct Coombs Test
+  
+  4. G6PD Screening
+  
+  5. Random Blood Sugar
+  
+  6. Blood Culture and CRP
+  
+  7. Urinalysis and Urine Culture
+  
+  INITIAL MANAGEMENT PLAN
+  
+  1. Admit to Special Care Baby Unit (SCBU).
+  
+  2. Keep NPO (Nothing per os) for now.
+  
+  3. Secure IV access and commence IV fluids (10% Dextrose at 150ml/kg/day).
+  
+  4. Start Intensive Phototherapy (Double-surface LED) immediately.
+  
+  5. Prepare for Double Volume Exchange Transfusion (DVET) - Crossmatch fresh whole blood (Group O Rh-compatible with baby).
+  
+  6. Administer IV Ceftriaxone 100mg/kg OD (after blood culture samples are taken) to cover for sepsis.
+  
+  7. Administer IV Phenobarbitone (Loading dose 20mg/kg) if seizures occur.
+  
+  8. Monitor vitals, neurological status (Blantyre Coma Scale), and SBR levels every 6 hours.
+  
+  9. Nursing care: Maintain thermoneutral environment, eye protection during phototherapy, and frequent position changes.
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
 
+  {
+    id: 'peds-156',
+    title: 'Pathological Neonatal Jaundice',
+    specialty: 'Pediatrics',
+    subSpecialty: 'Neonatology',
+    condition: 'Pathological Neonatal Jaundice',
+    symptoms: [
+      'Yellowish discoloration of the eyes and skin',
+      'Poor feeding',
+      'Fever',
+      'Lethargy',
+      'Deep neonatal icterus',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-30',
+    summary: 'A 3-day-old term male neonate presenting with 2 days of progressive yellowish discoloration of the eyes and skin, associated with poor feeding and fever. Examination reveals an acutely ill-looking, lethargic, deeply icteric neonate with mild dehydration and sluggish primitive reflexes. Assessment is pathological neonatal jaundice, likely secondary to ABO incompatibility, with neonatal sepsis and early bilirubin-induced neurologic dysfunction to be ruled out.',
+    content: `
+  PATIENT IDENTIFICATION
+  
+  Name: Baby of Adeola
+  
+  Age: 3 days old
+  
+  Sex: Male
+  
+  Address: Surulere, Lagos State
+  
+  Tribe: Yoruba
+  
+  Religion: Christian
+  
+  Caregiver/Informant: Mother (Reliable)
+  
+  PRESENTING COMPLAINTS
+  
+  1. Yellowish discoloration of the eyes and skin x 2/7
+  
+  2. Poor feeding x 1/7
+  
+  3. Fever x 1/7
+  
+  HISTORY OF PRESENTING COMPLAINT
+  
+  The patient was apparently well at birth until the second day of life when the mother noticed yellowish discoloration of the sclera, which rapidly spread to involve the trunk and extremities within 24 hours. There is no history of dark-colored urine or pale, chalky stools.
+  
+  The mother is blood group O Rh positive. There is no history of use of naphthalene balls, menthol-containing dusting powders, or herbal concoctions on the baby.
+  
+  A day prior to presentation, the mother noticed the baby was not sucking as vigorously as before and felt warm to touch. There is no history of abnormal body movements, high-pitched crying, or arching of the back.
+  
+  PAST MEDICAL/BIRTH HISTORY
+  
+  Antenatal: Mother is a 28-year-old G2 P1+0. Booked pregnancy at a General Hospital. She took routine ANC drugs (fefol, msh). No history of febrile illness, skin rashes, or prolonged rupture of membranes.
+  
+  Natal: Delivered at 39 weeks gestation via Spontaneous Vaginal Delivery (SVD) at a General Hospital. Cried immediately at birth. Birth weight was 3.3kg.
+  
+  Post-natal: No history of delayed stooling (meconium passed within 24h).
+  
+  NUTRITIONAL HISTORY
+  
+  Exclusively breastfed since birth. However, breastfeeding frequency has reduced since yesterday due to poor suck.
+  
+  IMMUNIZATION HISTORY
+  
+  Received BCG, OPV0, and HepB0 at birth as per NPI schedule. BCG scar not yet visible.
+  
+  FAMILY AND SOCIAL HISTORY
+  
+  Parents live in a 2-bedroom apartment with good ventilation. Water source is a borehole. Father is a civil servant, mother is a trader. First child had mild jaundice that resolved with "sunlight" at home.
+  
+  PHYSICAL EXAMINATION
+  
+  GENERAL
+  
+  An acutely ill-looking neonate, lethargic, deeply icteric (Kramer zone 5 - extending to palms and soles). Not pale, not cyanosed, mildly dehydrated. No cephalhematoma or caput succedaneum.
+  
+  Weight: 3.1kg (down from 3.3kg at birth).
+  
+  Temperature: 37.6 degrees Celsius.
+  
+  SYSTEMIC EXAMINATION
+  
+  Respiratory System: RR 54 cpm. Good air entry bilaterally. No crackles or rhonchi.
+  
+  Cardiovascular System: PR 152 bpm, regular, normal volume. S1 S2 heard, no murmurs.
+  
+  Abdomen: Full, moves with respiration. Liver palpable 2cm below the right costal margin, smooth edge, non-tender. Spleen not palpable. Bowel sounds present.
+  
+  Neurological: Lethargic but rousable. Normal muscle tone in all four limbs. Moro reflex and Grasp reflex are present but sluggish. Anterior fontanelle is flat and pulsatile.
+  
+  ASSESSMENT
+  
+  Pathological Neonatal Jaundice likely secondary to ABO Incompatibility.
+  
+  Rule out Neonatal Sepsis.
+  
+  Rule out early Bilirubin-Induced Neurologic Dysfunction (BIND).
+  
+  DIFFERENTIAL DIAGNOSES
+  
+  1. ABO Incompatibility
+  
+  2. Neonatal Sepsis
+  
+  3. G6PD Deficiency
+  
+  4. Biliary Atresia (less likely due to early onset and lack of pale stools)
+  
+  INITIAL INVESTIGATION PLAN
+  
+  1. Serum Bilirubin (SBR): Total, conjugated, and unconjugated fractions (Urgent).
+  
+  2. Full Blood Count (FBC) and Blood Film for morphology (look for spherocytes, schistocytes).
+  
+  3. Reticulocyte count.
+  
+  4. Baby’s Blood Group and Coomb’s Test (Direct).
+  
+  5. Maternal Blood Group and Coomb’s Test (Indirect).
+  
+  6. G6PD screening.
+  
+  7. Septic Screen: C-reactive protein (CRP), Blood culture, Urinalysis, and Urine culture.
+  
+  INITIAL MANAGEMENT PLAN
+  
+  1. Admit to Special Care Baby Unit (SCBU).
+  
+  2. Start intensive phototherapy immediately (double or triple surface) while awaiting SBR results. Ensure eyes and genitals are shielded.
+  
+  3. Fluid Management: Increase maintenance fluid requirement by 20% to account for insensible losses under phototherapy. Encourage frequent breastfeeding or express breast milk (EBM) via orogastric tube if suck remains poor.
+  
+  4. If SBR is within 3-5mg/dL of Exchange Blood Transfusion (EBT) threshold or if neurologic signs worsen, prepare for EBT (Group O Rh-compatible blood, cross-matched with mother).
+  
+  5. Empiric Antibiotics: IV Ampicillin 50mg/kg 12 hourly and IV Gentamicin 5mg/kg 24 hourly, pending culture results.
+  
+  6. Monitor:
+  
+  - 6-hourly vitals (Temp, HR, RR).
+  
+  - Repeat SBR in 6-12 hours to check rate of rise/fall.
+  
+  - Monitor urine output and hydration status.
+  
+  - Daily weight.
+  
+  - Neurological checks for signs of kernicterus (hypertonia, retrocollis, opisthotonus).
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
+  {
+    id: 'peds-155',
+    title: 'Severe Neonatal Jaundice',
+    specialty: 'Pediatrics',
+    subSpecialty: 'Neonatology',
+    condition: 'Severe Neonatal Jaundice (Unconjugated Hyperbilirubinemia)',
+    symptoms: [
+      'Yellowish discoloration of the eyes and skin',
+      'Deep neonatal icterus',
+      'Severe unconjugated hyperbilirubinemia',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-30',
+    summary: 'A 7-day-old term male neonate presenting with 4 days of progressive yellowish discoloration of the eyes and skin. Examination reveals deep icterus (Kramer Grade 5), with no features of acute bilirubin encephalopathy. Total serum bilirubin is 22 mg/dL, with a direct fraction of 2 mg/dL. Assessment is severe neonatal jaundice, most likely secondary to ABO incompatibility.',
+    content: `
+  PATIENT IDENTIFICATION
+  
+  Name: Baby of Funke
+  
+  Age: 7 days
+  
+  Sex: Male
+  
+  Address: Ogbomosho, Oyo State
+  
+  Tribe: Yoruba
+  
+  Religion: Christianity
+  
+  Informant: Mother (Reliable)
+  
+  PRESENTING COMPLAINTS
+  
+  1. Yellowish discoloration of the eyes and skin x 4/7
+  
+  HISTORY OF PRESENTING COMPLAINT
+  
+  The patient was apparently well at birth until the third day of life when the mother noticed yellowish discoloration of the eyes. This gradually spread to involve the face, trunk, and the extremities by the fifth day of life. There is no history of fever, poor feeding, or excessive crying. No history of abnormal body movements, neck stiffness, or arching of the back. No history of dark-colored urine or pale stools. Mother did not use naphthalene balls, camphor, or any herbal concoctions on the baby or his clothes. No history of umbilical cord discharge or skin pustules.
+  
+  PAST MEDICAL HISTORY
+  
+  No previous history of hospital admissions or blood transfusions.
+  
+  BIRTH HISTORY
+  
+  Prenatal: Mother is a 26-year-old G2 P1+0. She booked for ANC at 14 weeks gestation at a General Hospital. She attended 6 ANC visits. Index pregnancy was supervised. No history of febrile illness, rashes, or intake of unprescribed medications. Tetanus toxoid received.
+  
+  Natal: Delivered at term (39 weeks) via Spontaneous Vaginal Delivery at a General Hospital. Cried immediately at birth. Birth weight was 3.2kg.
+  
+  Post-natal: No history of birth asphyxia or need for resuscitation.
+  
+  DIETARY HISTORY
+  
+  The baby is exclusively breastfed. Feeding is frequent (approximately 10 times in 24 hours) and the baby latches well.
+  
+  IMMUNIZATION HISTORY
+  
+  Received BCG, OPV0, and HBV0 at birth as per NPI schedule. BCG scar not yet visible.
+  
+  FAMILY AND SOCIAL HISTORY
+  
+  Mother is Blood Group O Rh positive. Father is Blood Group A Rh positive. First child (now 3 years old) had no history of neonatal jaundice. Parents live in a rented two-bedroom apartment with adequate ventilation. Water source is a protected borehole.
+  
+  REVIEW OF SYSTEMS
+  
+  CNS: No seizures, no irritability, normal primitive reflexes.
+  
+  Respiratory: No cough, no fast breathing.
+  
+  CVS: No bluish discoloration of lips or digits.
+  
+  GIT: No vomiting, stools are golden yellow in color.
+  
+  MSS: No limb swelling or deformity.
+  
+  PHYSICAL EXAMINATION
+  
+  GENERAL EXAMINATION
+  
+  An icteric, term male neonate. Not pale, well-hydrated, not in respiratory or painful distress. Not febrile to touch.
+  
+  Weight: 3.1kg
+  
+  OFC: 34.8cm
+  
+  Length: 50cm
+  
+  Vital Signs:
+  
+  Temp: 36.7 degrees C
+  
+  HR: 138 bpm
+  
+  RR: 44 cpm
+  
+  SpO2: 98 percent in room air
+  
+  Icterus: Deeply icteric (Kramer Grade 5 - involving palms and soles).
+  
+  SYSTEMIC EXAMINATION
+  
+  Abdomen: Full, moves with respiration. Soft, no hepatosplenomegaly. Liver is 1cm palpable below the right costal margin (normal for age). Spleen not palpable. Bowel sounds present and normal. Umbilical cord stump is drying and clean.
+  
+  CNS: Alert and active. Good suck reflex. Moro, Grasp, and Rooting reflexes are present and brisk. Muscle tone is normal in all four limbs. Anterior fontanelle is flat and pulsatile.
+  
+  Respiratory: Symmetrical chest expansion. Breath sounds are vesicular. No added sounds.
+  
+  Cardiovascular: Pulse is regular and of good volume. S1 and S2 heard. No murmurs.
+  
+  SUMMARY
+  
+  A 7-day-old term male neonate who presented with yellowish discoloration of the eyes and skin of 4 days duration. There are no features suggestive of acute bilirubin encephalopathy. Examination shows deep icterus (Kramer Grade 5) with normal systemic findings. Laboratory investigations show a Total Serum Bilirubin (TSB) of 22 mg/dL with a direct fraction of 2 mg/dL.
+  
+  ASSESSMENT
+  
+  Severe Neonatal Jaundice (Unconjugated Hyperbilirubinemia) most likely secondary to ABO Incompatibility.
+  
+  DIFFERENTIAL DIAGNOSES
+  
+  1. ABO Incompatibility
+  
+  2. Neonatal Sepsis
+  
+  3. G6PD Deficiency
+  
+  4. Breast milk jaundice
+  
+  INITIAL INVESTIGATION PLAN
+  
+  1. Full Blood Count (FBC) with White Cell Differential
+  
+  2. Peripheral Blood Film for red cell morphology
+  
+  3. Reticulocyte count
+  
+  4. Blood Grouping and Rh typing (Baby and Mother)
+  
+  5. Direct Coombs Test
+  
+  6. Serum Electrolytes, Urea, and Creatinine
+  
+  7. C-Reactive Protein (CRP)
+  
+  8. G6PD Screening
+  
+  INITIAL MANAGEMENT PLAN
+  
+  1. Admit to Special Care Baby Unit (SCBU).
+  
+  2. Commencing intensive phototherapy immediately.
+  
+  3. Prepare for Exchange Blood Transfusion (EBT) as TSB of 22 mg/dL exceeds the threshold for a 7-day-old term baby (usually >20 mg/dL).
+  
+  4. Maintain hydration: Encourage frequent breastfeeding every 2-3 hours.
+  
+  5. Repeat TSB in 6 hours to monitor the rate of decline.
+  
+  6. Empirical IV Antibiotics (Cefotaxime 50mg/kg 12 hourly) pending sepsis screen results.
+  
+  7. Monitor neurological status (tone, Moro reflex, cry, feeding) every 4 hours for signs of Kernicterus.
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
+
+  {
+    id: 'peds-154',
+    title: 'Acute Pyelonephritis',
+    specialty: 'Pediatrics',
+    subSpecialty: 'Pediatric Nephrology',
+    condition: 'Acute Pyelonephritis',
+    symptoms: [
+      'Fever',
+      'Vomiting',
+      'Right-sided abdominal and flank pain',
+      'Dysuria',
+      'Urinary frequency',
+      'Anorexia',
+      'Lethargy',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-30',
+    summary: 'A 5-year-old male presenting with a 3-day history of high-grade fever, 2 days of vomiting and 1 day of right flank and lower abdominal pain, associated with dysuria and urinary frequency. Examination reveals an ill-looking, febrile and moderately dehydrated child with right flank, suprapubic and right renal angle tenderness. The clinical assessment is acute pyelonephritis.',
+    content: `
+  PATIENT IDENTIFICATION
+  
+  Name: Master Samuel Adeyemi
+  Age: 5 years
+  Sex: Male
+  Religion: Christian
+  Address: Ogbomosho, Oyo State
+  Tribe: Yoruba
+  Informant: Mother (Reliable)
+  
+  PRESENTING COMPLAINTS
+  
+  1. Fever x 3/7
+  2. Vomiting x 2/7
+  3. Right-sided abdominal pain x 1/7
+  
+  HISTORY OF PRESENTING COMPLAINT
+  
+  The patient was apparently well until 3 days ago when he developed high-grade fever which was intermittent, associated with chills and rigors. Fever was partially relieved by paracetamol syrup given by the mother.
+  
+  Two days prior to presentation, he started vomiting. The vomiting was non-projectile, contained recently ingested meals, and occurred about 4 times per day. He also became progressively anorexic and lethargic.
+  
+  Yesterday, he began complaining of pain in the right flank and lower abdomen. The pain is described as dull-aching, constant, and worsens with movement. The mother also noted that the child cries while passing urine (dysuria) and has been visiting the toilet more frequently than usual. There is no history of haematuria, tea-coloured urine or facial puffiness. No history of ear discharge, cough or diarrhoea.
+  
+  PAST MEDICAL HISTORY
+  
+  No previous history of similar urinary symptoms. No known chronic medical conditions such as Sickle Cell Disease (SCD) or Asthma. No history of previous hospitalisations or blood transfusions.
+  
+  DRUG HISTORY
+  
+  Received Paracetamol syrup and a dose of Artemether-Lumefantrine (Coartem) at home without significant improvement. No known drug allergies.
+  
+  BIRTH HISTORY
+  
+  The patient is a product of a term spontaneous vaginal delivery at a private hospital. No history of neonatal jaundice or sepsis. Birth weight was 3.2 kg.
+  
+  DIETARY HISTORY
+  
+  He was exclusively breastfed for 6 months. Weaned onto family diet. Currently eats 3 meals a day consisting mainly of local staples (pap, eba, rice).
+  
+  IMMUNIZATION HISTORY
+  
+  Up to date for age according to the National Programme on Immunization (NPI) schedule. BCG scar is present on the left deltoid.
+  
+  DEVELOPMENTAL HISTORY
+  
+  Attained all milestones at appropriate ages. He is currently in KG 2 and performs well in school.
+  
+  FAMILY AND SOCIAL HISTORY
+  
+  He is the 2nd child in a monogamous family of 3 children. Father is a civil servant and mother is a petty trader. They live in a 2-bedroom flat with adequate ventilation. Source of water is a protected well, and refuse is disposed of via a local waste management service.
+  
+  REVIEW OF SYSTEMS
+  
+  CNS: No seizures, no loss of consciousness.
+  
+  RS: No cough, no difficulty in breathing.
+  
+  CVS: No palpitations, no orthopnoea.
+  
+  GIT: As noted in HPC.
+  
+  PHYSICAL EXAMINATION
+  
+  GENERAL EXAMINATION
+  
+  Ill-looking, febrile (Temp 38.9°C), moderately dehydrated. Not pale, anicteric, not cyanosed. No significant peripheral lymphadenopathy. No pedal oedema.
+  
+  ANTHROPOMETRY
+  
+  Weight: 18 kg (Within normal range for age).
+  
+  SYSTEMIC EXAMINATION
+  
+  Abdomen:
+  
+  Full, moves with respiration. There is tenderness on the right flank and suprapubic region. Positive right-sided renal angle tenderness. No palpable masses. Liver and spleen are not enlarged. Bowel sounds are present and normal.
+  
+  Respiratory System:
+  
+  RR 28 cpm. Trachea central. Percussion notes are resonant. Vesicular breath sounds heard bilaterally. No adventitious sounds.
+  
+  Cardiovascular System:
+  
+  PR 112 bpm, regular, good volume. BP 90/60 mmHg. Apex beat at 4th left intercostal space, mid-clavicular line. S1 S2 heard, no murmurs.
+  
+  Central Nervous System:
+  
+  Conscious and alert. No signs of meningeal irritation. Muscle tone, power and reflexes are normal for age.
+  
+  SUMMARY
+  
+  A 5-year-old boy presenting with a 3-day history of high-grade fever, vomiting and right flank pain associated with dysuria and frequency. Physical examination revealed a febrile, ill-looking child with significant right renal angle tenderness and moderate dehydration.
+  
+  ASSESSMENT
+  
+  Acute Pyelonephritis
+  
+  DIFFERENTIAL DIAGNOSES
+  
+  1. Severe Malaria
+  2. Acute Appendicitis
+  3. Renal Abscess
+  
+  INITIAL INVESTIGATION PLAN
+  
+  1. Urinalysis: To check for nitrites, leucocyte esterase and proteinuria.
+  
+  2. Urine Microscopy, Culture and Sensitivity (MCS): To identify the causative organism and antibiotic sensitivity.
+  
+  3. Full Blood Count (FBC): To check for leucocytosis and anaemia.
+  
+  4. Malaria Parasite (MP) film: To rule out malaria co-infection.
+  
+  5. Serum Electrolytes, Urea and Creatinine (E/U/Cr): To assess renal function and hydration status.
+  
+  6. Abdominal Ultrasound Scan (USS): To look for structural abnormalities (e.g., PUJ obstruction) or renal/perirenal abscess.
+  
+  INITIAL MANAGEMENT PLAN
+  
+  1. Admission for inpatient care due to vomiting and inability to tolerate oral medications.
+  
+  2. Rehydration: IV Fluids (5% Dextrose in 0.45% Saline) to correct deficit and provide maintenance.
+  
+  3. Antipyretics: IV Paracetamol 15 mg/kg/dose 8-hourly to control fever.
+  
+  4. Empiric Antibiotic Therapy: Start IV Ceftriaxone 80 mg/kg once daily OR IV Gentamicin 7.5 mg/kg once daily (ensure adequate hydration before Gentamicin).
+  
+  5. Monitoring: Strict Input/Output charting. Target urine output >1 ml/kg/hr. Serial monitoring of vital signs.
+  
+  6. Post-Acute Care: Once the child is afebrile for 24-48 hours and tolerating feeds, switch to oral antibiotics (e.g., Cefixime or Co-amoxiclav) to complete a 10-14 day course.
+  
+  7. Follow-up: Plan for a Micturating Cystourethrogram (MCUG) 4-6 weeks after the infection resolves to rule out Vesicoureteral Reflux (VUR), especially if this is a recurrent UTI.
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
+
+
+  {
+    id: 'peds-153',
+    title: 'Urinary Schistosomiasis (Schistosoma haematobium Infection)',
+    specialty: 'Pediatrics',
+    subSpecialty: 'Pediatric Nephrology',
+    condition: 'Urinary Schistosomiasis',
+    symptoms: [
+      'Terminal haematuria',
+      'Dysuria',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-30',
+    summary: 'A 14-year-old male presenting with a 2-week history of terminal haematuria and dysuria, with a history of frequent swimming and playing in a local stream. Clinical assessment is suggestive of urinary schistosomiasis (Schistosoma haematobium infection). Differential diagnoses include urinary tract infection, renal calculi, early nephritic syndrome and sickle cell nephropathy.',
+    content: `
+  PATIENT IDENTIFICATION
+  
+  Name: Master Musa Ibrahim
+  Age: 14 years old
+  Sex: Male
+  Address: Dutse, Jigawa State
+  Tribe: Hausa
+  Religion: Islam
+  Occupation: Student
+  Informant: Father (Reliable)
+  
+  PRESENTING COMPLAINTS
+  
+  1. Blood in urine x 2/52
+  2. Painful urination x 2/52
+  
+  HISTORY OF PRESENTING COMPLAINT
+  
+  He was apparently well until 2 weeks ago when he first noticed blood in his urine. The haematuria was noted to be terminal, occurring mainly at the end of micturition. It was bright red in colour, non-clotted, and occurred during every voiding episode. There was no history of preceding trauma to the loin or perineum.
+  
+  He also complained of associated dysuria, described as a burning sensation during urination. There is no history of frequency, urgency or nocturia. No history of colicky flank pain or passage of gravel/stones.
+  
+  There is no history of fever, weight loss or night sweats. He has no history of easy bruising or bleeding from other sites.
+  
+  A review of his environment reveals that he frequently swims and plays in a local slow-flowing stream near his school with his peers.
+  
+  PAST MEDICAL AND SURGICAL HISTORY
+  
+  No previous history of similar illness.
+  
+  No known chronic medical conditions (SCD, Asthma).
+  
+  No history of prior blood transfusions or surgeries.
+  
+  DRUG HISTORY
+  
+  Not currently on any chronic medications.
+  
+  Took some over-the-counter herbal concoctions a week ago with no improvement.
+  
+  No known drug allergies.
+  
+  FAMILY AND SOCIAL HISTORY
+  
+  Second of five children in a monogamous setting.
+  
+  Father is a farmer, mother is a trader.
+  
+  They live in a house with poor sanitary facilities; the primary source of water for domestic use is the local stream.
+  
+  Immunization history is complete according to NPI.
+  
+  REVIEW OF SYSTEMS
+  
+  RS: No cough, no chest pain.
+  
+  CVS: No palpitations, no pedal oedema.
+  
+  GIT: No abdominal pain, no change in bowel habits.
+  
+  CNS: No headaches, no seizures.
+  
+  MSS: No joint pains.
+  
+  PHYSICAL EXAMINATION
+  
+  General Examination:
+  
+  A young male, calm, not in any obvious respiratory or painful distress.
+  
+  Afebrile (36.7 degrees C).
+  
+  Not pale, anicteric, not dehydrated, no peripheral lymphadenopathy, no pedal oedema.
+  
+  Vital Signs:
+  
+  PR: 82 bpm, regular, full volume.
+  BP: 100/60 mmHg.
+  RR: 20 cpm.
+  SpO2: 98 percent on room air.
+  
+  Anthropometry:
+  
+  Weight: 38 kg.
+  Height: 148 cm.
+  
+  Systemic Examination:
+  
+  Abdomen:
+  
+  Flat, moves with respiration.
+  
+  No surgical scars or striae.
+  
+  Soft, non-tender.
+  
+  No hepatosplenomegaly or palpable kidneys.
+  
+  Suprapubic region is non-tender.
+  
+  Bowel sounds are present and normal.
+  
+  Respiratory System:
+  
+  Trachea central.
+  
+  Chest expands symmetrically.
+  
+  Percussion notes are resonant bilaterally.
+  
+  Breath sounds are vesicular; no adventitious sounds.
+  
+  Cardiovascular System:
+  
+  Apex beat at 5th left intercostal space, midclavicular line.
+  
+  S1 and S2 only heard. No murmurs.
+  
+  Neurological System:
+  
+  Conscious and alert.
+  
+  No focal neurological deficits.
+  
+  Genitalia:
+  
+  Normal circumcised male genitalia.
+  
+  No urethral discharge or visible meatal ulcers.
+  
+  ASSESSMENT
+  
+  Urinary Schistosomiasis (Schistosoma haematobium infection)
+  
+  DIFFERENTIAL DIAGNOSES
+  
+  1. Urinary Tract Infection (UTI)
+  2. Renal Calculi
+  3. Nephritic Syndrome (Early stage)
+  4. Sickle Cell Nephropathy
+  
+  INITIAL INVESTIGATION PLAN
+  
+  1. Urinalysis: To check for haematuria, proteinuria and nitrites/leukocyte esterase.
+  
+  2. Urine Microscopy: Specifically looking for terminal-spined ova of Schistosoma haematobium (best collected between 10 am and 2 pm or after physical activity).
+  
+  3. Full Blood Count (FBC): To check for eosinophilia and assess haemoglobin level (PCV).
+  
+  4. Abdominal Ultrasound Scan: To assess for bladder wall thickening, polyps or hydronephrosis.
+  
+  5. Electrolytes, Urea and Creatinine: To baseline renal function.
+  
+  INITIAL MANAGEMENT PLAN
+  
+  General/Public Health:
+  
+  1. Patient education on the mode of transmission (cercariae in contaminated water).
+  
+  2. Advise the patient to avoid swimming or wading in the local stream.
+  
+  3. Counsel on the importance of using proper latrines and avoiding urination in or near water bodies.
+  
+  Pharmacological Management:
+  
+  1. Praziquantel: 40 mg/kg as a single oral dose. For this 38 kg patient, dose is approx. 1500 mg (2.5 tablets of 600 mg).
+  
+  - Administer with food to reduce GI side effects.
+  
+  - Common side effects include abdominal pain, dizziness and nausea, which are usually transient.
+  
+  2. Paracetamol: 15 mg/kg (approx. 500 mg) TDS for 2 days for symptomatic relief of dysuria.
+  
+  Follow-up:
+  
+  1. Repeat urine microscopy in 4-6 weeks to ensure clearance of eggs.
+  
+  2. If eggs persist, a second dose of Praziquantel may be administered.
+  
+  3. Screen siblings or peers who swim in the same stream.
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
+  {
+    id: 'peds-152',
+    title: 'Childhood Absence Epilepsy',
+    specialty: 'Pediatrics',
+    subSpecialty: 'Pediatric Neurology',
+    condition: 'Childhood Absence Epilepsy',
+    symptoms: [
+      'Recurrent episodes of blank staring',
+      'Brief episodes of impaired awareness',
+      'Eyelid fluttering',
+      'Cessation of speech during episodes',
+      'Declining academic performance'
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-26',
+    summary: 'A 13-year-old female student presenting with a 6-month history of multiple daily episodes of brief blank staring, lasting 5–15 seconds, sometimes associated with eyelid fluttering and cessation of speech. Episodes are followed by immediate recovery without a post-ictal state. There has been a recent decline in academic performance. Neurological examination is normal, and hyperventilation in the clinic provoked a typical episode of staring with eyelid fluttering and immediate recovery. Assessment is childhood absence epilepsy. Differentials include focal impaired awareness seizures, ADHD (inattentive subtype) and behavioural staring/daydreaming.',
+    content: `
+  PATIENT IDENTIFICATION
+  
+  Name: Amaka Obi
+  Age: 13 years
+  Sex: Female
+  Address: Owerri, Imo State
+  Tribe: Igbo
+  Religion: Christian
+  Informant: Mother (Reliable)
+  
+  PRESENTING COMPLAINTS
+  
+  1. Recurrent episodes of blank staring x 6/12
+  
+  HISTORY OF PRESENTING COMPLAINT
+  
+  The patient was apparently well until 6 months ago when the mother noticed sudden, brief episodes where she would stop talking or playing and stare vacantly into space. These episodes occur multiple times a day, often lasting between 5 to 15 seconds. There is no aura or warning sign before an episode begins. During the episodes, there is occasional rapid blinking of the eyelids, but no associated tongue biting, foaming at the mouth, or rhythmic jerking of the limbs. She does not fall during these episodes.
+  
+  There is an immediate return to full consciousness following each episode without any period of confusion, drowsiness, or headache (no post-ictal state). She usually continues her previous activity as if nothing happened. The mother reports a recent decline in her academic performance, with teachers complaining that she frequently daydreams and misses parts of lessons.
+  
+  There is no history of fever, head injury, or previous central nervous system infections. No history of similar episodes in infancy or early childhood.
+  
+  PAST MEDICAL HISTORY
+  
+  No previous hospitalizations or surgeries. No history of febrile convulsions. Immunization history is complete for age as per the National Programme on Immunization (NPI) schedule. Developmental milestones were all achieved at appropriate ages.
+  
+  DRUG HISTORY
+  
+  Not currently on any long-term medications. No known drug allergies.
+  
+  FAMILY AND SOCIAL HISTORY
+  
+  She is the second of four children in a monogamous family setting. Parents are both civil servants. No family history of epilepsy or other neurological disorders. She is currently in JSS 2.
+  
+  REVIEW OF SYSTEMS
+  
+  CNS: As above. No history of persistent headaches or weakness.
+  
+  RS: No cough or difficulty in breathing.
+  
+  CVS: No palpitations or easy fatigability.
+  
+  GIT: No abdominal pain, no change in bowel habits.
+  
+  MSS: No joint pains or swelling.
+  
+  PHYSICAL EXAMINATION
+  
+  General Examination
+  
+  A young girl, conscious and alert, not in any obvious respiratory or painful distress.
+  
+  Acyanosed, anicteric, not pale, no dehydration, no significant peripheral lymphadenopathy, no pedal edema.
+  
+  Weight: 44 kg
+  Height: 154 cm
+  
+  SYSTEMIC EXAMINATION
+  
+  CENTRAL NERVOUS SYSTEM
+  
+  Mental State: Intact. Oriented to time, place, and person.
+  
+  Cranial Nerves: I - XII intact.
+  
+  Motor System: Normal bulk and tone in all muscle groups. Power is 5/5 globally. Deep tendon reflexes are normal and symmetrical. Plantar response is flexor bilaterally.
+  
+  Sensory System: Intact to pain, touch, and temperature.
+  
+  Gait: Normal.
+  
+  Coordination: Intact.
+  
+  Provocative Test: Hyperventilation for 3 minutes in the clinic triggered a 10-second episode of staring with eyelid fluttering and cessation of speech, followed by immediate recovery.
+  
+  RESPIRATORY SYSTEM
+  
+  RR: 18 cpm. Trachea is central. Breath sounds are vesicular. No added sounds.
+  
+  CARDIOVASCULAR SYSTEM
+  
+  PR: 78 bpm, regular, normal volume. BP: 110/70 mmHg. S1 S2 heard. No murmurs.
+  
+  ABDOMEN
+  
+  Flat, soft, non-tender. No organomegaly. Bowel sounds are active.
+  
+  ASSESSMENT
+  
+  Childhood Absence Epilepsy
+  
+  DIFFERENTIAL DIAGNOSES
+  
+  1. Focal Impaired Awareness Seizures (Complex Partial Seizures)
+  2. ADHD (Inattentive subtype)
+  3. Behavioral staring/Daydreaming
+  
+  INITIAL INVESTIGATION PLAN
+  
+  1. Electroencephalogram (EEG): To look for the classic 3 Hz generalized spike-and-wave discharges.
+  
+  2. Fasting Blood Sugar: To rule out hypoglycemia.
+  
+  3. Serum Electrolytes, Urea, and Creatinine: To rule out metabolic causes.
+  
+  4. Brain MRI: Usually not indicated in typical absence seizures but may be considered if seizures are atypical or focal signs develop.
+  
+  INITIAL MANAGEMENT PLAN
+  
+  COUNSELING
+  
+  - Educate parents and patient on the nature of absence seizures, emphasizing they are involuntary.
+  
+  - School-based interventions: Inform her teachers about the condition so they can provide support and understand her brief lapses in attention.
+  
+  - Safety precautions: Advise supervision during swimming and avoid heights until seizures are well-controlled.
+  
+  PHARMACOTHERAPY
+  
+  - Ethosuximide: Start at 250 mg twice daily. Increase by 250 mg every 4-7 days until seizures are controlled (usual maintenance dose 20-40 mg/kg/day). Ethosuximide is the preferred first-line for pure absence seizures.
+  
+  - Alternative: Sodium Valproate 20 mg/kg/day in divided doses. Note: Because the patient is a 13-year-old female, the risks of valproate regarding future teratogenicity must be discussed, and it is generally reserved if ethosuximide is unavailable or if there are associated generalized tonic-clonic seizures.
+  
+  FOLLOW-UP
+  
+  - Review in 2 weeks to assess for medication side effects (nausea, vomiting, lethargy, or skin rash).
+  
+  - Monitor seizure frequency through a seizure diary kept by the mother and teacher.
+  
+  - Periodic EEG monitoring as indicated by clinical progress.
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  }, 
+  {
+    id: 'peds-151',
+    title: 'Seizure Disorder – Suspected Generalized Tonic-Clonic Epilepsy',
+    specialty: 'Pediatrics',
+    subSpecialty: 'Pediatric Neurology',
+    condition: 'Seizure Disorder, likely Generalized Tonic-Clonic Epilepsy',
+    symptoms: [
+      'Recurrent episodes of loss of consciousness',
+      'Generalized body shaking',
+      'Up-rolling of eyeballs',
+      'Frothing at the mouth',
+      'Urinary incontinence',
+      'Post-ictal sleep',
+      'Increasing frequency of seizure episodes'
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-26',
+    summary: 'A 13-year-old female student with a 2-year history of recurrent episodes of loss of consciousness and generalized body shaking, associated with up-rolling of the eyes, frothing at the mouth, urinary incontinence and post-ictal sleep. Episodes initially occurred approximately once every 3 months but have increased to once every 2 weeks over the last 2 months. She is currently not on anti-seizure medication. Neurological examination is essentially normal. Assessment is seizure disorder, likely generalized tonic-clonic epilepsy. Differentials include focal seizures with secondary generalization, juvenile myoclonic epilepsy and convulsive syncope.',
+    content: `
+  PATIENT IDENTIFICATION
+  
+  A 13-year-old female student who resides in Ogbomosho, Oyo State. She is of the Yoruba ethnic group. The informant is her mother, and the history is considered reliable.
+  
+  PRESENTING COMPLAINTS
+  
+  1. Recurrent episodes of loss of consciousness and generalized body shaking x 2 years
+  2. Recent increase in frequency of episodes x 2/12
+  
+  HISTORY OF PRESENTING COMPLAINT
+  
+  The patient was apparently well until 2 years ago when she had the first episode of seizure. The episode was characterized by a sudden cry, followed by loss of consciousness and generalized stiffening of the limbs, which progressed to rhythmic shaking of all four extremities. There was associated up-rolling of eyeballs, frothing at the mouth, and urinary incontinence. The episode lasted approximately 3 minutes and was followed by a period of deep sleep (post-ictal sleep) lasting about 1 hour. On waking, she complained of a headache and generalized body aches. There was no preceding aura such as strange smells, tastes, or epigastric sensations.
+  
+  Since the index event, she has had similar episodes occurring roughly once every 3 months. However, in the last 2 months, the frequency has increased to once every 2 weeks. There is no history of fever, ear discharge, or head injury preceding the onset of these episodes. No history of visual disturbances, weakness of one side of the body, or persistent headaches. She is currently not on any anti-seizure medications.
+  
+  PAST MEDICAL HISTORY
+  
+  She was born at term via spontaneous vaginal delivery in a secondary health facility. No history of birth asphyxia or neonatal jaundice. No history of childhood febrile seizures or meningitis. She has no known chronic medical conditions such as sickle cell disease or asthma. No previous surgeries or blood transfusions.
+  
+  DRUG HISTORY
+  
+  No previous use of anti-seizure medications. No known drug allergies.
+  
+  FAMILY AND SOCIAL HISTORY
+  
+  She is the second of four children in a monogamous family setting. Her parents are teachers. No family history of epilepsy or similar seizure disorders. She is in JSS 3, and her mother reports a slight decline in her recent academic performance.
+  
+  REVIEW OF SYSTEMS
+  
+  CNS: No history of tremors, gait disturbances, or sensory loss.
+  
+  RS: No cough or breathlessness.
+  
+  CVS: No palpitations or chest pain.
+  
+  GIT: No abdominal pain or change in bowel habits.
+  
+  MSS: No joint pains or swelling.
+  
+  PHYSICAL EXAMINATION
+  
+  General Examination:
+  
+  The patient is a young girl, conscious and alert, not in any obvious distress. She is not pale, anicteric, acyanotic, and not dehydrated. No significant lymphadenopathy or pedal edema.
+  
+  Weight: 42 kg
+  Height: 1.52 m
+  BMI: 18.2 kg/m2 (Normal for age)
+  
+  Vital Signs:
+  
+  PR: 82 bpm, regular, normal volume.
+  BP: 100/70 mmHg.
+  RR: 18 cpm.
+  Temp: 36.6 degrees Celsius.
+  SpO2: 98 percent on room air.
+  
+  Systemic Examination:
+  
+  Central Nervous System (CNS):
+  
+  Mental state: Calm, oriented in time, place, and person. Speech is normal.
+  
+  Cranial Nerves: I-XII intact.
+  
+  Motor System: Normal muscle bulk and tone in all limbs. Power is 5/5 globally. Deep tendon reflexes are 2 plus and symmetrical. Plantar response is flexor bilaterally.
+  
+  Sensory System: Intact to pain, touch, and temperature.
+  
+  Cerebellar signs: Absent. No signs of meningeal irritation.
+  
+  Respiratory System (RS):
+  
+  Trachea is central. Chest is symmetrical and moves with respiration. Percussion notes are resonant. Breath sounds are vesicular. No added sounds.
+  
+  Cardiovascular System (CVS):
+  
+  Apex beat is at the 5th left intercostal space, mid-clavicular line. S1 and S2 heart sounds heard. No murmurs.
+  
+  Abdomen (GIT):
+  
+  Flat, moves with respiration. No areas of tenderness. No organomegaly. Bowel sounds are active.
+  
+  ASSESSMENT
+  
+  Seizure Disorder, likely Generalized Tonic-Clonic Epilepsy.
+  
+  DIFFERENTIAL DIAGNOSES
+  
+  1. Focal Seizure with secondary generalization
+  2. Juvenile Myoclonic Epilepsy (JME)
+  3. Syncopal attacks with convulsive movements
+  
+  INITIAL INVESTIGATION PLAN
+  
+  1. Full Blood Count (FBC) and Peripheral Blood Film (PBF): To rule out infections or metabolic stressors.
+  
+  2. Serum Electrolytes, Urea, and Creatinine: To rule out electrolyte imbalances (e.g., hyponatremia, hypocalcemia) as a seizure trigger.
+  
+  3. Fasting Blood Sugar (FBS): To rule out hypoglycemia.
+  
+  4. Electroencephalogram (EEG): To look for epileptiform discharges and help classify the seizure type.
+  
+  5. Brain CT or MRI: Indicated if focal deficits were present or if seizures remain refractory, though may be limited by cost.
+  
+  INITIAL MANAGEMENT PLAN
+  
+  Aims: Achieve seizure freedom, minimize side effects, and improve quality of life.
+  
+  Pharmacotherapy:
+  
+  Given the generalized nature and the patient's age/gender, options include:
+  
+  1. Carbamazepine: Start at 100 mg twice daily, gradually increasing based on response to 200 mg-400 mg twice daily. (Note: Primarily for focal or generalized tonic-clonic; can worsen myoclonic seizures).
+  
+  2. Sodium Valproate: Start at 200 mg twice daily. While highly effective for generalized seizures, it carries risks of polycystic ovarian syndrome (PCOS) and teratogenicity. Must be discussed thoroughly with the mother and patient.
+  
+  3. Levetiracetam: 250 mg twice daily (if available and affordable), as it has a better safety profile for young females.
+  
+  COUNSELING AND EDUCATION
+  
+  1. Seizure Safety/First Aid:
+  
+  - If a seizure occurs, place the patient on her side (recovery position) to maintain airway.
+  - Do not put any objects (spoons, fingers) in her mouth.
+  - Clear the area of sharp or dangerous objects.
+  - Do not restrain her movements during the fit.
+  
+  2. Lifestyle Modifications:
+  
+  - Avoid swimming alone or unsupervised.
+  - Avoid cooking over open flames or handling hot liquids alone.
+  - Avoid climbing to significant heights.
+  - Ensure adequate sleep, as sleep deprivation is a common trigger.
+  
+  3. Medication Adherence:
+  
+  - Stress the importance of taking medications daily at the same time.
+  - Warn against abrupt discontinuation of medications, which can trigger status epilepticus.
+  - Explain that treatment is long-term (usually until at least 2 years seizure-free).
+  
+  4. Social and School Support:
+  
+  - Inform the school authorities and teachers about her condition and first-aid measures.
+  - Address the stigma; emphasize that epilepsy is a medical condition, not a spiritual problem.
+  - Encourage her to continue her education and social activities normally.
+  
+  5. Future Reproductive Health:
+  
+  - Briefly discuss that while she is young, some seizure medications can affect future pregnancies, and any future family planning should be done in consultation with her doctor.
+  
+  FOLLOW-UP
+  
+  Review in 2 weeks to check for drug side effects (rashes, sedation) and then monthly to monitor seizure frequency and optimize dosage.
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
+  {
+    id: 'peds-150',
+    title: 'Functional Constipation Following Dietary Transition',
+    specialty: 'Pediatrics',
+    subSpecialty: 'General Paediatric Clinic',
+    condition: 'Functional Constipation',
+    symptoms: [
+      'Difficulty passing stool x 1/52',
+      'Excessive crying during defecation x 1/52',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-26',
+    summary: 'A 6-month-old male infant presenting with a 1-week history of difficulty passing hard, dry, pellet-like stools, with straining and crying during defecation. Symptoms began following the introduction of complementary feeds, with minimal water intake. Examination reveals hard, impacted stool in the rectal vault, with no abdominal distension or organomegaly. Assessment is functional constipation secondary to dietary transition.',
+    content: `
+  PATIENT IDENTIFICATION
+  
+  Name: Master Chukwuma Okoro
+  
+  Age: 6 months
+  
+  Sex: Male
+  
+  Address: Surulere, Lagos State
+  
+  Tribe: Igbo
+  
+  Religion: Christian
+  
+  Informant: Mother (Reliable)
+  
+  PRESENTING COMPLAINTS
+  
+  1. Difficulty passing stool x 1/52
+  2. Excessive crying during defecation x 1/52
+  
+  HISTORY OF PRESENTING COMPLAINT
+  
+  The patient was apparently well until 1 week ago when the mother noticed he started having difficulty passing stool. Stools are described as hard, dry, and pellet-like, occurring once every 3 to 4 days. He was previously stooling 1 to 2 times daily with a pasty consistency.
+  
+  There is significant straining and crying (dyschezia) during attempts to defecate. No history of blood-streaked stools or perianal sores. There is no history of recurrent vomiting, progressive abdominal distension, or fever.
+  
+  Notably, the child was exclusively breastfed until 2 weeks ago when the mother introduced complementary feeds consisting of thick maize pap (akamu) and mashed yam. Water intake has been minimal since the introduction of solids.
+  
+  Meconium was passed within the first 24 hours of life. No history of chronic cough or recurrent respiratory infections.
+  
+  PAST MEDICAL HISTORY
+  
+  No previous hospitalizations or surgeries. No known allergies.
+  
+  SCD Status: Genotype AA (from newborn screening).
+  
+  BIRTH HISTORY
+  
+  Antenatal: Booked at 12 weeks EGA at a General Hospital. Mother took routine ANC drugs. No history of febrile illness or hypertension in pregnancy.
+  
+  Natal: Delivered at term (39 weeks) via Spontaneous Vaginal Delivery (SVD). Cried immediately at birth. Birth weight: 3.4kg.
+  
+  Post-natal: No neonatal jaundice or sepsis.
+  
+  DIETARY HISTORY
+  
+  Exclusively breastfed for 6 months. Recently commenced complementary feeding (FADU: Frequency 3 times/day, Adequacy appears low in fiber/fluids, Density is high/thick).
+  
+  IMMUNIZATION HISTORY
+  
+  Up to date according to NPI schedule. BCG scar present on the left deltoid.
+  
+  DEVELOPMENTAL HISTORY
+  
+  Gross Motor: Sits with support, rolls over.
+  
+  Fine Motor: Reaches for objects, transfers objects from hand to hand.
+  
+  Language: Polysyllabic vowels, turns to sound.
+  
+  Social: Social smile present, recognizes mother.
+  
+  Development is age-appropriate.
+  
+  FAMILY AND SOCIAL HISTORY
+  
+  First child in a monogamous family. Father is a trader, mother is a secondary school teacher. They live in a 2-bedroom apartment with good ventilation and a water-closet toilet system. Source of water is a borehole.
+  
+  REVIEW OF SYSTEMS
+  
+  CNS: No seizures, no irritability.
+  
+  RS: No cough, no fast breathing.
+  
+  CVS: No cyanosis.
+  
+  GIT: As in HPC. No diarrhea.
+  
+  PHYSICAL EXAMINATION
+  
+  GENERAL EXAMINATION:
+  
+  A young infant, comfortable in no apparent distress. Not pale, anicteric, not dehydrated, no pedal edema. No peripheral lymphadenopathy.
+  
+  Weight: 7.6kg (Expected for age).
+  
+  Length: 66cm.
+  
+  OFC: 43cm.
+  
+  VITAL SIGNS:
+  
+  Pulse Rate: 118 bpm (Regular, normal volume)
+  
+  Respiratory Rate: 34 cpm
+  
+  Temperature: 36.8 degrees Celsius
+  
+  SpO2: 98 percent in room air
+  
+  SYSTEMIC EXAMINATION:
+  
+  ABDOMEN:
+  
+  Flat, moves with respiration. No visible peristalsis or dilated veins.
+  
+  Soft, non-tender. No organomegaly (Liver and Spleen not palpable). No fecal masses felt in the quadrants.
+  
+  Bowel sounds present and normal.
+  
+  Perianal Inspection: No anal fissures, no skin tags, no redness.
+  
+  Digital Rectal Examination (DRE): Normal anal tone. Rectal vault contains hard, impacted stool. No explosive passage of stool or flatus upon withdrawal of finger.
+  
+  RESPIRATORY SYSTEM:
+  
+  Trachea central. Good air entry bilaterally. Breath sounds are vesicular. No added sounds.
+  
+  CARDIOVASCULAR SYSTEM:
+  
+  Apex beat at 4th left intercostal space, lateral to the mid-clavicular line. S1 and S2 only heard. No murmurs.
+  
+  NEUROLOGICAL SYSTEM:
+  
+  Alert and active. Normal muscle tone and reflexes for age.
+  
+  ASSESSMENT
+  
+  Functional Constipation secondary to dietary transition.
+  
+  DIFFERENTIAL DIAGNOSES
+  
+  1. Hirschsprung Disease (Less likely due to normal meconium passage and absence of abdominal distension).
+  2. Cow milk protein allergy (Less likely as stools are hard, not loose/bloody).
+  3. Infantile Dyschezia (Matches the crying but stools are hard, whereas in dyschezia, stools are usually soft).
+  
+  INITIAL INVESTIGATION PLAN
+  
+  1. Clinical diagnosis is primary.
+  2. Abdominal X-ray (Erect/Supine): Only if bowel obstruction or Hirschsprung is strongly suspected (not indicated currently).
+  3. Thyroid Function Tests (TFTs): To rule out hypothyroidism if symptoms persist despite management.
+  4. Urinalysis: To rule out UTI as a cause of irritability.
+  
+  INITIAL MANAGEMENT PLAN
+  
+  Aims: Soften stool, ensure painless defecation, and educate caregivers.
+  
+  NON-PHARMACOLOGICAL (DIETARY MODIFICATION):
+  
+  1. Increase fluid intake: Offer 60-120ml of water or expressed breast milk between feeds.
+  2. Fruit Juices: Give 30-60ml of diluted fruit juice (e.g., prune, pear, or apple juice) daily. These contain sorbitol which acts as a natural osmotic laxative.
+  3. Fiber Adjustment: Ensure the pap is not too thick. Introduce pureed vegetables and fruits (e.g., mashed papaya/watermelon).
+  4. Bicycle leg exercises and gentle tummy massage to encourage bowel motility.
+  
+  PHARMACOLOGICAL MANAGEMENT:
+  
+  1. Osmotic Laxative: Oral Lactulose syrup.
+  
+     Dosage: 2.5ml twice daily.
+  
+     Mechanism: Draws water into the colon to soften stool.
+  
+     Note: Adjust dose every 2 days until stools are soft (aim for 1-2 soft stools per day).
+  
+  2. Glycerin Suppository (Short-term use only):
+  
+     Insert one pediatric glycerin suppository stat to help clear the impacted stool in the rectum. This should not be used long-term to avoid dependency or local irritation.
+  
+  CAREGIVER EDUCATION:
+  
+  1. Explain that this is common when starting solids.
+  2. Reassure the mother that the child is not "allergic" to food but needs more fluids.
+  3. Advise against the use of "agbo" (herbal concoctions) or forceful rectal stimulation with soaps or sticks.
+  4. Follow-up in 1 week to review stool consistency and frequency.
+  5. Danger signs: Advise to return immediately if there is persistent vomiting, abdominal swelling, or blood in stool.
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
+  {
+    id: 'peds-149',
+    title: 'Generalized Tonic-Clonic Seizure Disorder with Breakthrough Seizure',
+    specialty: 'Pediatrics',
+    subSpecialty: 'Pediatric Neurology',
+    condition: 'Generalized Tonic-Clonic Seizure Disorder',
+    symptoms: [
+      'Recurrent jerky body movements x 2 years',
+      'Loss of consciousness during episodes x 2 years',
+      'Recent breakthrough seizure x 6 hours ago',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-26',
+    summary: 'A 5-year-old male, known to have a seizure disorder diagnosed at age 3, presenting with a breakthrough generalized tonic-clonic seizure following missed doses of sodium valproate over the preceding 2 weeks due to financial constraints and difficulty accessing medication. The recent episode lasted approximately 5 minutes and was followed by post-ictal sleepiness. Neurological examination is essentially normal.',
+    content: `
+  PATIENT IDENTIFICATION
+  
+  Name: Master Chinedu Okoro
+  
+  Age: 5 years
+  
+  Sex: Male
+  
+  Address: Dutse, Jigawa State
+  
+  Tribe: Igbo
+  
+  Religion: Christian
+  
+  Informant: Mother (Reliable)
+  
+  PRESENTING COMPLAINTS
+  
+  1. Recurrent jerky body movements x 2 years
+  2. Loss of consciousness during episodes x 2 years
+  3. Recent breakthrough seizure x 6 hours ago
+  
+  HISTORY OF PRESENTING COMPLAINT
+  
+  The patient is a known patient with seizure disorder, first diagnosed at age 3. He was apparently well until 6 hours ago when he had a generalized tonic-clonic seizure while playing. The episode started with sudden loss of consciousness followed by stiffening of all four limbs and subsequent rhythmic jerking. There was associated tongue biting and up-rolling of eyeballs. Episode lasted approximately 5 minutes and was followed by a period of post-ictal sleepiness lasting about 30 minutes. No prior aura was reported. No history of preceding fever, headache, ear discharge, or head trauma.
+  
+  The mother reports that the child has been on medication (Syrup Sodium Valproate) but has missed several doses over the last 2 weeks due to financial constraints and difficulty accessing the pharmacy. Over the last 2 years, seizures usually occur about once a month, typically lasting 2-5 minutes.
+  
+  PAST MEDICAL HISTORY
+  
+  No history of neonatal jaundice or CNS infections. No previous hospitalizations for other medical conditions. No history of blood transfusion or surgical procedures.
+  
+  BIRTH HISTORY
+  
+  Antenatal: Mother registered at a General Hospital. Pregnancy was supervised. No history of maternal illnesses or ingestion of unprescribed herbal decoctions.
+  
+  Natal: Delivered at term via Spontaneous Vaginal Delivery (SVD) at the hospital. Cried immediately at birth. Birth weight was 3.1kg.
+  
+  Post-natal: No history of birth asphyxia or neonatal seizures.
+  
+  DIETARY HISTORY
+  
+  Exclusively breastfed for 6 months. Weaned onto pap and family diet. Currently eats 3 meals a day, mainly carbohydrates (eba, rice) with occasional protein (fish, beans). Dietary intake is adequate for age.
+  
+  IMMUNIZATION HISTORY
+  
+  Received all vaccines according to the National Programme on Immunization (NPI) schedule. BCG scar is present on the left deltoid.
+  
+  DEVELOPMENTAL HISTORY
+  
+  Attained all major milestones at appropriate ages.
+  
+  Gross Motor: Walked at 13 months.
+  
+  Language: Said first words at 12 months, currently speaks in full sentences.
+  
+  Social: Feeds self, plays with peers, currently in Nursery 2. No reported regression in milestones.
+  
+  FAMILY AND SOCIAL HISTORY
+  
+  Third of four children in a monogamous setting. Father is a petty trader, mother is a tailor. They live in a 2-room apartment with adequate ventilation. Water source is a protected borehole. No family history of epilepsy or similar neurological conditions.
+  
+  REVIEW OF SYSTEMS
+  
+  CNS: As described in HPC. No focal weakness.
+  
+  RS: No cough, no fast breathing.
+  
+  CVS: No easy fatigability, no pedal edema.
+  
+  GIT: No vomiting, no diarrhea, bowel habits are normal.
+  
+  PHYSICAL EXAMINATION
+  
+  GENERAL:
+  
+  An active child, conscious and alert, not in any respiratory or painful distress. Not pale, anicteric, acyanotic, no peripheral lymphadenopathy, no pedal edema. No stigmata of neurocutaneous syndromes (no cafe-au-lait spots).
+  
+  Weight: 18kg (Expected for age).
+  
+  OFC: 51cm (Within normal range).
+  
+  SYSTEMIC EXAMINATION:
+  
+  NEUROLOGICAL:
+  
+  Mental State: Conscious, oriented to person and place. Speech is clear.
+  
+  Cranial Nerves: I-XII intact. Pupils are 3mm, bilaterally reactive to light.
+  
+  Motor System: Normal muscle bulk and tone in all four limbs. Power is 5/5 globally.
+  
+  Reflexes: Brisk (2+) and symmetrical. Plantars are flexor.
+  
+  Gait: Normal. No signs of meningeal irritation.
+  
+  RESPIRATORY:
+  
+  RR 22 cpm. Trachea central. Percussion note resonant. Breath sounds are vesicular. No added sounds.
+  
+  CARDIOVASCULAR:
+  
+  PR 96 bpm, regular, full volume. BP 90/60 mmHg. Apex beat at 4th Left Intercostal Space, Mid-Clavicular Line. S1 and S2 only heard.
+  
+  ABDOMEN:
+  
+  Flat, moves with respiration. Soft, non-tender. No organomegaly. Bowel sounds present and normal.
+  
+  ASSESSMENT
+  
+  Seizure Disorder (Generalized Tonic-Clonic Seizures) with recent breakthrough seizure secondary to medication non-compliance.
+  
+  DIFFERENTIAL DIAGNOSES
+  
+  1. Breakthrough seizure due to subtherapeutic AED levels
+  2. Idiopathic Epilepsy
+  3. Symptomatic Epilepsy (rule out underlying structural lesion)
+  
+  INITIAL INVESTIGATION PLAN
+  
+  1. Electroencephalogram (EEG): To characterize seizure type and identify focal or generalized discharges.
+  2. Brain CT or MRI: To rule out structural abnormalities or space-occupying lesions (if finances permit).
+  3. Fasting Blood Sugar (FBS): To rule out hypoglycemia.
+  4. Serum Electrolytes, Urea, and Creatinine (E/U/Cr) including Calcium and Magnesium: To rule out metabolic derangements.
+  5. FBC and MPS: To check for anemia and rule out malaria as a trigger.
+  6. Serum Valproate levels: To confirm subtherapeutic levels (if available).
+  
+  INITIAL MANAGEMENT PLAN
+  
+  EMERGENCY CARE (IN CASE OF RECURRENCE IN THE WARD):
+  
+  1. Maintain airway, place in recovery position (left lateral).
+  2. Administer Oxygen if SpO2 < 94 percent.
+  3. Intravenous Diazepam 0.3mg/kg (5.4mg) slowly over 2-3 minutes. Can be repeated once if seizure persists.
+  4. Alternatively, Rectal Diazepam 0.5mg/kg if IV access is difficult.
+  
+  MAINTENANCE THERAPY:
+  
+  1. Resume Syrup Sodium Valproate: Start at 20mg/kg/day in two divided doses.
+  
+  Calculation: 18kg x 20mg = 360mg daily. (180mg BD).
+  
+  Standard syrup (200mg/5ml): Give 4.5ml twice daily.
+  
+  2. Ensure consistent supply of medication.
+  
+  COUNSELING AND EDUCATION:
+  
+  1. Explain the nature of epilepsy to the parents, emphasizing it is a medical condition and not spiritual.
+  2. Stress the absolute importance of drug compliance; missing doses is a common cause of breakthrough seizures and status epilepticus.
+  3. Seizure First Aid: Instruct parents not to put any objects (spoons, fingers) in the child's mouth during a fit. They should turn him to the side and clear the environment of sharp objects.
+  4. Safety Precautions: The child should not swim alone, should avoid climbing heights, and should be supervised near open fires or deep water.
+  5. School: Inform teachers of the condition so they can assist during an episode.
+  6. Trigger Avoidance: Ensure adequate sleep and avoid triggers like flashing lights if photosensitivity is suspected.
+  
+  FOLLOW-UP:
+  
+  1. Review in the Neurology clinic in 2 weeks to assess seizure control and side effects (e.g., tremors, weight gain, hair loss).
+  2. Monitor Liver Function Tests (LFTs) periodically while on Valproate.
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
   {
     id: 'peds-148',
     title: 'Retropharyngeal Abscess',

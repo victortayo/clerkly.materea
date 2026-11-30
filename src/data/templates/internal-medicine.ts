@@ -2,6 +2,166 @@ import { Template } from '../../types';
 
 export const INTERNAL_MEDICINE_TEMPLATES: Template[] = [
 
+
+
+  {
+    id: 'im-132',
+    title: 'Acute Pyelonephritis',
+    specialty: 'Internal Medicine',
+    subSpecialty: 'Nephrology',
+    condition: 'Acute Pyelonephritis',
+    symptoms: [
+      'Right-sided loin pain',
+      'High-grade fever',
+      'Dysuria',
+      'Urinary frequency',
+      'Urinary urgency',
+      'Nausea and vomiting',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-30',
+    summary: 'A 26-year-old male commercial driver presenting with a 5-day history of dysuria, urinary frequency and urgency, followed by 3 days of progressively worsening right-sided loin pain, high-grade fever, chills and rigors, nausea and vomiting. Examination reveals fever, mild dehydration, right lumbar tenderness and significant right renal angle tenderness. The clinical assessment is acute pyelonephritis, likely secondary to an ascending urinary tract infection.',
+    content: `
+  PATIENT IDENTIFICATION
+  
+  A 26-year-old male commercial driver who resides in Surulere, Lagos State. He is of the Yoruba ethnic group and identifies as a Christian.
+  
+  PRESENTING COMPLAINTS
+  
+  1. Right-sided loin pain x 3/7
+  2. High-grade fever x 3/7
+  3. Painful urination x 5/7
+  
+  HISTORY OF PRESENTING COMPLAINT
+  
+  He was apparently well until 5 days ago when he noticed burning sensations during urination (dysuria) associated with increased frequency and urgency. There was no associated urethral discharge or haematuria.
+  
+  Three days prior to presentation, he developed a dull, aching pain in the right loin which was progressively worsening and radiating towards the right iliac fossa and groin. The pain is aggravated by movement and deep inspiration.
+  
+  Simultaneously, he developed high-grade fever associated with chills and rigors. He also reports nausea and two episodes of non-bilious, non-projectile vomiting containing recently ingested meals. There is no history of preceding trauma to the back or abdomen. No history of weight loss or chronic cough.
+  
+  PAST MEDICAL HISTORY
+  
+  No previous history of similar symptoms. No known history of renal calculi, diabetes mellitus or HIV. No history of prolonged catheterisation.
+  
+  DRUG HISTORY
+  
+  He took Tabs. Paracetamol and Ciprofloxacin (500 mg daily for 2 days) obtained from a local chemist without significant relief. No known drug allergies.
+  
+  FAMILY AND SOCIAL HISTORY
+  
+  He is the first of four children in a monogamous family setting. He smokes approximately 5 sticks of cigarettes daily for 4 years but does not consume alcohol. As a commercial driver, he often delays voiding due to long trips.
+  
+  REVIEW OF SYSTEMS
+  
+  CNS: No headache, no seizures.
+  
+  RS: No cough, no chest pain.
+  
+  CVS: Occasional palpitations.
+  
+  GIT: Loss of appetite, as documented in HPC.
+  
+  MSS: Generalised body weakness and myalgia.
+  
+  PHYSICAL EXAMINATION
+  
+  GENERAL EXAMINATION
+  
+  The patient is acutely ill-looking, febrile to touch (Temp 38.8°C), mildly dehydrated and in painful distress. There is no significant pallor, no jaundice, no cyanosis and no peripheral oedema. No significant lymphadenopathy.
+  
+  VITAL SIGNS
+  
+  Pulse Rate: 102 bpm (regular, normal volume)
+  Blood Pressure: 115/75 mmHg
+  Respiratory Rate: 24 cpm
+  SpO2: 98 percent on room air
+  
+  ABDOMINAL EXAMINATION
+  
+  The abdomen is flat and moves with respiration.
+  
+  Palpation reveals deep tenderness at the right lumbar region. Significant right-sided costovertebral angle tenderness (renal angle tenderness) is present. There is no palpable organomegaly (liver, spleen or kidneys not felt). No rebound tenderness or guarding.
+  
+  Bowel sounds are present and normal.
+  
+  OTHER SYSTEMS (CVS, RS, CNS)
+  
+  Essentially normal findings.
+  
+  ASSESSMENT
+  
+  Acute Pyelonephritis (likely secondary to ascending UTI).
+  
+  DIFFERENTIAL DIAGNOSES
+  
+  1. Renal Colic (Nephrolithiasis)
+  2. Acute Appendicitis
+  3. Perinephric Abscess
+  
+  INITIAL INVESTIGATION PLAN
+  
+  1. Urinalysis: To check for nitrites, leucocyte esterase, protein and haematuria.
+  
+  2. Urine Microscopy, Culture, and Sensitivity (M/C/S): To identify the causative organism and antibiotic sensitivity.
+  
+  3. Full Blood Count (FBC): Expected leucocytosis with left shift.
+  
+  4. Electrolytes, Urea, and Creatinine (E/U/Cr): To assess baseline renal function.
+  
+  5. Random Blood Sugar (RBS): To screen for predisposing DM.
+  
+  6. Abdominal Ultrasound Scan: To rule out hydronephrosis, renal calculi or abscess formation.
+  
+  INITIAL MANAGEMENT PLAN
+  
+  GENERAL MEASURES
+  
+  - Admit for inpatient care due to systemic symptoms (fever, vomiting).
+  
+  - Bed rest in a comfortable position.
+  
+  - Maintenance of fluid balance and monitoring of input/output.
+  
+  FLUID RESUSCITATION
+  
+  - Commence IV Normal Saline 1 L 8-hourly to maintain hydration and promote diuresis.
+  
+  ANALGESICS AND ANTIPYRETICS
+  
+  - IV Paracetamol 1 g 8-hourly to control fever and loin pain.
+  
+  - Consider IM Pentazocine 30 mg stat if pain is severe (avoid NSAIDs until renal function is confirmed normal).
+  
+  EMPIRIC ANTIBIOTIC THERAPY (TO BE REVIEWED WITH M/C/S RESULTS)
+  
+  - Option A (Inpatient): IV Ceftriaxone 1 g daily or IV Ciprofloxacin 400 mg 12-hourly.
+  
+  - Option B (If aminoglycosides are considered and renal function is normal): IV Gentamicin 5 mg/kg daily.
+  
+  MANAGEMENT OF VOMITING
+  
+  - IV Metoclopramide 10 mg 8-hourly.
+  
+  MONITORING AND FOLLOW-UP
+  
+  - Monitor temperature and vitals 4-hourly.
+  
+  - Repeat urinalysis after 48 hours of treatment.
+  
+  - Transition to oral antibiotics (e.g., Tab. Ciprofloxacin 500 mg 12-hourly or Tab. Cefuroxime 500 mg 12-hourly) once patient is afebrile for 24-48 hours and can tolerate oral intake.
+  
+  - Complete 10-14 days of total antibiotic therapy.
+  
+  - Patient education on adequate hydration and avoiding delay in micturition.
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
   {
     id: 'im-131',
     title: 'Sepsis Secondary to Community-Acquired Pneumonia and Infected Sacral Pressure Ulcer',

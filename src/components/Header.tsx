@@ -28,7 +28,7 @@ export function Header({ user, onReset, onShowBookmarks }: HeaderProps) {
     <header className="sticky top-0 z-40 w-full glass-morphism transition-colors duration-300 border-b border-slate-200 dark:border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16">
         <div className="flex justify-between items-center h-full">
-          <button 
+          <button
             onClick={onReset}
             className="flex items-center gap-2 group p-1.5 -ml-1.5 rounded-xl hover:bg-slate-50 transition-all"
           >
@@ -72,39 +72,43 @@ export function Header({ user, onReset, onShowBookmarks }: HeaderProps) {
                  <i className="fa-solid fa-user"></i>
               </button>
               {isMenuOpen && (
-                <div 
-                  className="absolute right-0 mt-2 w-64 bg-white dark:bg-slate-800 rounded-xl shadow-2xl border border-slate-200 dark:border-slate-700 overflow-hidden"
+                <div
+                  className="absolute right-0 mt-3 w-64 origin-top-right z-50 animate-in fade-in-25 slide-in-from-top-2"
                 >
-                  {user && (
-                    <div className="px-4 py-3 border-b border-slate-200 dark:border-slate-700">
-                      {user.displayName && <p className="font-bold text-sm text-slate-800 dark:text-slate-100 truncate">{user.displayName}</p>}
-                      <p className="text-xs text-slate-500 dark:text-slate-400 truncate">{user.email}</p>
-                       {user.role && (
-                        <div className="mt-2 pt-2 border-t border-slate-200 dark:border-slate-700/50 flex items-center gap-4">
-                            <div>
-                                <p className="text-[10px] text-slate-400 dark:text-slate-500 font-medium">Role</p>
-                                <p className="text-xs font-bold text-slate-700 dark:text-slate-200">{user.role}</p>
-                            </div>
-                            {user.specialty && user.specialty !== 'N/A' && (
-                                <div className="border-l border-slate-200 dark:border-slate-700/50 pl-4">
-                                    <p className="text-[10px] text-slate-400 dark:text-slate-500 font-medium">Specialty</p>
-                                    <p className="text-xs font-bold text-slate-700 dark:text-slate-200">{user.specialty}</p>
+                    <div className="absolute -top-2 right-4 w-0 h-0 border-8 border-transparent border-b-slate-200 dark:border-b-slate-700"></div>
+                    <div className="absolute -top-[9px] right-4 w-0 h-0 border-8 border-transparent border-b-white dark:border-b-slate-800"></div>
+                    <div className="bg-white dark:bg-slate-800 rounded-xl shadow-2xl border border-slate-200 dark:border-slate-700 overflow-hidden">
+                        {user && (
+                            <div className="px-4 py-3 border-b border-slate-200 dark:border-slate-700">
+                            {user.displayName && <p className="font-bold text-xs text-slate-800 dark:text-slate-100 truncate">{user.displayName}</p>}
+                            <p className="text-[11px] text-slate-500 dark:text-slate-400 truncate">{user.email}</p>
+                            {user.role && (
+                                <div className="mt-2 pt-2 border-t border-slate-200 dark:border-slate-700/50 flex items-center gap-4">
+                                    <div>
+                                        <p className="text-[9px] text-slate-400 dark:text-slate-500 font-medium uppercase tracking-wider">Role</p>
+                                        <p className="text-[11px] font-bold text-slate-700 dark:text-slate-200">{user.role}</p>
+                                    </div>
+                                    {user.specialty && user.specialty !== 'N/A' && (
+                                        <div className="border-l border-slate-200 dark:border-slate-700/50 pl-4">
+                                            <p className="text-[9px] text-slate-400 dark:text-slate-500 font-medium uppercase tracking-wider">Specialty</p>
+                                            <p className="text-[11px] font-bold text-slate-700 dark:text-slate-200">{user.specialty}</p>
+                                        </div>
+                                    )}
                                 </div>
                             )}
+                            </div>
+                        )}
+                        <div className="p-2 bg-slate-50 dark:bg-slate-900 flex justify-end">
+                            <button
+                            onMouseDown={(e) => e.preventDefault()}
+                            onClick={handleSignOut}
+                            className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-[11px] font-bold text-red-500 bg-red-100 dark:text-red-400 dark:bg-red-900/50 hover:bg-red-200 dark:hover:bg-red-900/70 transition-colors"
+                            >
+                            <i className="fa-solid fa-right-from-bracket text-[10px]"></i>
+                            <span>Sign Out</span>
+                            </button>
                         </div>
-                      )}
                     </div>
-                  )}
-                  <div className="p-2">
-                    <button
-                      onMouseDown={(e) => e.preventDefault()}
-                      onClick={handleSignOut}
-                      className="w-full flex items-center justify-center gap-2 px-3 py-2 rounded-lg text-sm font-bold text-red-500 bg-red-50 dark:bg-red-900/30 hover:bg-red-100 dark:hover:bg-red-900/50 transition-colors"
-                    >
-                      <i className="fa-solid fa-right-from-bracket"></i>
-                      <span>Sign Out</span>
-                    </button>
-                  </div>
                 </div>
               )}
             </div>

@@ -293,7 +293,7 @@ export default function App() {
                                 }`}
                             >
                                 <i className="fa-solid fa-list"></i>
-                                <span>List / Grid</span>
+                                <span className="hidden lg:inline">List / Grid</span>
                             </button>
                             <button
                                 onClick={() => setNavigationMode('accordion')}
@@ -304,7 +304,7 @@ export default function App() {
                                 }`}
                             >
                                 <i className="fa-solid fa-bars-staggered"></i>
-                                <span>Specialty</span>
+                                <span className="hidden lg:inline">Specialty</span>
                             </button>
                             <button
                                 onClick={() => setNavigationMode('symptoms')}
@@ -315,7 +315,7 @@ export default function App() {
                                 }`}
                             >
                                 <i className="fa-solid fa-cloud"></i>
-                                <span>Symptoms</span>
+                                <span className="hidden lg:inline">Symptoms</span>
                             </button>
                         </div>
                         

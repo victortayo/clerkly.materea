@@ -5,6 +5,7 @@ import { doc, setDoc } from 'firebase/firestore';
 import { auth, db } from '../firebase';
 import { Specialty, UserProfile } from '../types';
 import { CustomSelect } from './CustomSelect';
+import { PhoneNumberInput } from './PhoneNumberInput';
 
 interface SignUpProps {
   onGoToSignIn: () => void;
@@ -16,7 +17,7 @@ const specialtyOptions = ['Pediatrics', 'Internal Medicine', 'Obstetrics and Gyn
 export const SignUp = ({ onGoToSignIn }: SignUpProps) => {
   const [fullName, setFullName] = useState('');
   const [email, setEmail] = useState('');
-  const [phoneNumber, setPhoneNumber] = useState('');
+  const [phoneNumber, setPhoneNumber] = useState('+234');
   const [password, setPassword] = useState('');
   const [confirmPassword, setConfirmPassword] = useState('');
   const [role, setRole] = useState<UserProfile['role'] | '' >('');
@@ -31,6 +32,11 @@ export const SignUp = ({ onGoToSignIn }: SignUpProps) => {
 
   const handleSignUp = async (e: React.FormEvent) => {
     e.preventDefault();
+    // Basic validation for the phone number
+    if (phoneNumber.length < 5) { // Simple check for country code + some digits
+        setError('Please enter a valid phone number.');
+        return;
+    }
     if (!fullName || !email || !password || !confirmPassword || !role || (!isSpecialtyDisabled && !specialty) || (specialty === 'Other' && !otherSpecialty)) {
       setError('Please fill in all required fields.');
       return;
@@ -55,8 +61,9 @@ export const SignUp = ({ onGoToSignIn }: SignUpProps) => {
         specialty: isSpecialtyDisabled ? 'N/A' : specialty as UserProfile['specialty'],
       };
 
-      if (phoneNumber) {
-        userProfile.phoneNumber = `+234${phoneNumber}`;
+      // Only add phone number if it's more than just the country code
+      if (phoneNumber.length > 4) { 
+        userProfile.phoneNumber = phoneNumber;
       }
 
       if (specialty === 'Other') {
@@ -108,13 +115,10 @@ export const SignUp = ({ onGoToSignIn }: SignUpProps) => {
           <form onSubmit={handleSignUp} className="space-y-4">
             <div className="relative"><i className="fa-solid fa-user text-slate-400 absolute top-1/2 left-3 -translate-y-1/2 text-xs"></i><input type="text" value={fullName} onChange={(e) => setFullName(e.target.value)} placeholder="Full Name" required className="w-full pl-8 pr-3 py-2.5 text-xs bg-slate-50 dark:bg-slate-900/50 rounded-lg border border-slate-200 dark:border-slate-700 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition" /></div>
             <div className="relative"><i className="fa-solid fa-at text-slate-400 absolute top-1/2 left-3 -translate-y-1/2 text-xs"></i><input type="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="Email address" required className="w-full pl-8 pr-3 py-2.5 text-xs bg-slate-50 dark:bg-slate-900/50 rounded-lg border border-slate-200 dark:border-slate-700 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition" /></div>
-
+            
             <div>
-              <div className="relative flex items-center">
-                <div className="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none"><span className="text-slate-500 dark:text-slate-400 text-xs">+234</span></div>
-                <input type="tel" value={phoneNumber} onChange={(e) => setPhoneNumber(e.target.value)} placeholder="Phone" className="w-full pl-14 pr-3 py-2.5 text-xs bg-slate-50 dark:bg-slate-900/50 rounded-lg border border-slate-200 dark:border-slate-700 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition" />
-              </div>
-              <p className="mt-1.5 text-[10px] text-slate-500 dark:text-slate-400">*if you would like to be added to our WhatsApp community.</p>
+              <PhoneNumberInput value={phoneNumber} onChange={setPhoneNumber} />
+              <p className="mt-1.5 text-[10px] text-slate-500 dark:text-slate-400">Enter your number if you would like to be added to our WhatsApp community.</p>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">

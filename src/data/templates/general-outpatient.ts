@@ -1,6 +1,744 @@
 import { Template } from '../../types';
 
 export const GENERAL_OUTPATIENT_TEMPLATES: Template[] = [
+
+  {
+    id: 'gopd-72',
+    title: 'Acute Angle-Closure Glaucoma (Left Eye)',
+    specialty: 'General Outpatient',
+    subSpecialty: 'Ophthalmology',
+    condition: 'Acute Angle-Closure Glaucoma',
+    symptoms: [
+      'Severe left eye pain',
+      'Sudden blurring of vision in the left eye',
+      'Rainbow-coloured halos around lights',
+      'Nausea and vomiting',
+      'Left-sided frontal headache',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-30',
+    summary: 'A 56-year-old female civil servant presenting with sudden, severe left eye pain, profound visual loss, rainbow-coloured halos around lights, headache, nausea and vomiting. Examination reveals marked corneal oedema, a very shallow anterior chamber, a fixed mid-dilated pupil and markedly elevated intraocular pressure of 68 mmHg in the left eye. Findings are consistent with acute angle-closure glaucoma.',
+    content: `
+  CLINICAL CLERKING NOTE
+  
+  PATIENT BIODATA
+  
+  A 56-year-old female civil servant who resides in Surulere, Lagos State.
+  
+  Tribe: Yoruba.
+  
+  PRESENTING COMPLAINTS
+  
+  1. Severe left eye pain x 6h
+  2. Sudden blurring of vision (left eye) x 6h
+  3. Seeing rainbow-coloured halos around lights x 6h
+  4. Nausea and vomiting x 4h
+  
+  HISTORY OF PRESENTING COMPLAINT
+  
+  The patient was apparently well until 6 hours ago when she developed sudden, excruciating pain in the left eye. The pain is described as deep, throbbing, and radiates to the left side of the forehead and temple. It began while she was in a dimly lit room watching television.
+  
+  The pain was immediately followed by a profound decrease in vision in the left eye, which she describes as "cloudy" or "smoky." She also reports seeing rainbow-coloured circles around light bulbs. Approximately 2 hours after the onset of eye pain, she started feeling nauseous and has had 3 episodes of non-bilious, non-bloody vomiting.
+  
+  She has no prior history of similar episodes, no history of ocular trauma, and no history of using any chronic eye medications. She denies any associated fever, neck stiffness, or focal weakness.
+  
+  PAST MEDICAL HISTORY
+  
+  Not a known hypertensive or diabetic.
+  
+  No known history of bronchial asthma or chronic obstructive pulmonary disease (COPD).
+  
+  No previous ocular surgeries.
+  
+  DRUG HISTORY
+  
+  No current use of systemic medications.
+  
+  No known drug allergies.
+  
+  FAMILY AND SOCIAL HISTORY
+  
+  Non-smoker, non-alcohol consumer.
+  
+  Mother was said to have had "poor sight" in both eyes before she passed, but no formal diagnosis of glaucoma was documented.
+  
+  Resides with her husband and two children.
+  
+  REVIEW OF SYSTEMS
+  
+  CNS: Severe frontal headache (left-sided). No loss of consciousness.
+  
+  GIT: Nausea and vomiting as per HPC.
+  
+  CVS: No palpitations, no chest pain.
+  
+  RS: No cough, no difficulty breathing.
+  
+  PHYSICAL EXAMINATION
+  
+  GENERAL EXAMINATION
+  
+  An elderly woman in obvious distress, clutching her left forehead.
+  
+  Afebrile (36.7 C), not pale, not jaundiced, not dehydrated.
+  
+  VITAL SIGNS
+  
+  BP: 150/90 mmHg
+  PR: 102 bpm (regular)
+  RR: 20 cpm
+  SpO2: 98% on room air.
+  
+  OCULAR EXAMINATION
+  
+  Right Eye (RE):
+  
+  Visual Acuity (VA): 6/9
+  
+  Lids/Adnexa: NAD
+  
+  Conjunctiva: Clear
+  
+  Cornea: Clear
+  
+  Anterior Chamber: Shallow (Van Herick Grade 2)
+  
+  Pupil: 3 mm, round, briskly reactive to light
+  
+  Lens: Clear
+  
+  IOP: 16 mmHg (Schiotz)
+  
+  Left Eye (LE):
+  
+  Visual Acuity (VA): Hand Motion (HM)
+  
+  Lids/Adnexa: Mildly edematous lids
+  
+  Conjunctiva: Severe ciliary injection and conjunctival hyperaemia
+  
+  Cornea: Hazy and cloudy (corneal oedema)
+  
+  Anterior Chamber: Very shallow
+  
+  Pupil: Mid-dilated (approx. 5-6 mm), vertically oval, fixed and non-reactive to light
+  
+  Lens: Hazy view due to corneal oedema
+  
+  IOP: 68 mmHg (Schiotz) - Stony hard on digital palpation
+  
+  ASSESSMENT
+  
+  Acute Angle-Closure Glaucoma (Left Eye)
+  
+  DIFFERENTIAL DIAGNOSES
+  
+  1. Acute Anterior Uveitis with secondary IOP elevation
+  2. Neovascular Glaucoma
+  3. Phacolytic Glaucoma
+  4. Migraine with Ocular symptoms
+  
+  INITIAL INVESTIGATION PLAN
+  
+  1. Immediate Tonometry (Goldmann Applanation or Schiotz if not available)
+  
+  2. Gonioscopy of the fellow eye (to confirm narrow angles) and LE once oedema resolves
+  
+  3. Slit lamp biomicroscopy
+  
+  4. Fundoscopy (once cornea clears to assess C:D ratio)
+  
+  5. Serum electrolytes, urea, and creatinine (baseline before systemic hyperosmotics)
+  
+  6. Blood Glucose (random)
+  
+  INITIAL MANAGEMENT PLAN
+  
+  Emergency Medical Management (Immediate):
+  
+  1. Admit for emergency IOP reduction and monitoring.
+  
+  2. Place patient in supine position without a pillow to allow the lens to shift posteriorly.
+  
+  3. Stat Oral Acetazolamide 500 mg, then 250 mg QDS (ensure no sulfur allergy).
+  
+  4. IV Mannitol 20% (1-2 g/kg) infused over 30-60 minutes. Monitor urine output and BP. (Note: Use with caution in elderly patients).
+  
+  5. Topical Timolol 0.5% drops 12 hourly (LE).
+  
+  6. Topical Pilocarpine 2% drops every 15 minutes for 2 doses, then 6 hourly (only once IOP drops below 40 mmHg and sphincter ischaemia resolves).
+  
+  7. Topical Prednisolone acetate 1% 6 hourly (to reduce secondary inflammation).
+  
+  8. Analgesia: IM Diclofenac 75 mg stat.
+  
+  9. Antiemetic: IV Promethazine 25 mg stat.
+  
+  Definitive Ophthalmic Management/Options:
+  
+  1. Laser Peripheral Iridotomy (LPI): This is the definitive treatment once the cornea is clear. It must be performed on the affected eye and the fellow eye (prophylactic LPI) because of the high risk of a bilateral event.
+  
+  2. Surgical Peripheral Iridectomy: Indicated if Laser Iridotomy is unavailable or if the cornea remains too cloudy for laser penetration.
+  
+  3. Lens Extraction (Cataract Surgery): May be considered as it removes the physiological cause of the pupillary block and deepens the anterior chamber.
+  
+  4. Trabeculectomy: If the angle remains closed by peripheral anterior synechiae (PAS) and IOP is not controlled by medical or laser therapy.
+  
+  FOLLOW-UP
+  
+  - Frequent IOP monitoring in the first 24 hours.
+  
+  - Repeat VA and fundus exam once media is clear.
+  
+  - Patient education on the nature of the disease and the necessity of treating the fellow eye.
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
+  {
+    id: 'gopd-71',
+    title: 'Primary Open-Angle Glaucoma (Moderate RE, Advanced LE)',
+    specialty: 'General Outpatient',
+    subSpecialty: 'Ophthalmology',
+    condition: 'Primary Open-Angle Glaucoma',
+    symptoms: [
+      'Gradual, painless blurring of vision in both eyes',
+      'Frequent change of reading glasses',
+      'Reduced peripheral vision',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-30',
+    summary: 'A 58-year-old male civil servant presenting with a 2-year history of gradual, painless progressive blurring of vision in both eyes, worse in the left eye, associated with reduced peripheral vision and frequent changes in reading glasses. Examination reveals raised intraocular pressure bilaterally, open anterior chamber angles and optic disc cupping, with moderate glaucomatous changes in the right eye and advanced changes in the left eye. Assessment is primary open-angle glaucoma.',
+    content: `
+  PATIENT IDENTIFICATION
+  
+  A 58-year-old male civil servant who resides in Dutse, Jigawa State. Hausa by tribe.
+  
+  PRESENTING COMPLAINTS
+  
+  1. Gradual, painless blurring of vision in both eyes x 2 years (2/52)
+  2. Frequent change of reading glasses x 1 year (1/52)
+  
+  HISTORY OF PRESENTING COMPLAINT
+  
+  The patient was apparently well until about 2 years ago when he noticed a gradual, progressive decline in his vision. The blurring affects both eyes but is worse in the left. He describes a sensation of "tunnel vision" where he can see objects directly in front but struggles with peripheral awareness. There is no associated ocular pain, redness or excessive tearing. No history of seeing halos around lights, flashes or floaters. No history of sudden vision loss.
+  
+  He has changed his presbyopic reading glasses three times in the last 12 months with no significant improvement in his visual clarity. There is no history of ocular trauma, previous eye surgeries or prolonged use of steroid eye drops.
+  
+  PAST MEDICAL HISTORY
+  
+  Known hypertensive x 10/52, currently managed on Tab. Amlodipine 10 mg daily with fair BP control. Not a known diabetic or asthmatic. No previous history of ocular disease.
+  
+  DRUG HISTORY
+  
+  Currently on Amlodipine. Admits to using locally prepared herbal eye drops occasionally over the last 6 months. No known drug allergies.
+  
+  FAMILY HISTORY
+  
+  Father was blind in both eyes prior to death (cause unknown). One elder brother is currently on lifelong eye drops for "eye pressure."
+  
+  SOCIAL HISTORY
+  
+  Monogamous marriage with four children. Civil servant. Non-smoker and non-alcohol consumer.
+  
+  REVIEW OF SYSTEMS
+  
+  CNS: No headache, no dizziness.
+  
+  CVS: No palpitations, no orthopnoea.
+  
+  RS: No cough, no dyspnoea.
+  
+  GIT: Normal appetite and bowel habits.
+  
+  PHYSICAL EXAMINATION
+  
+  GENERAL EXAMINATION
+  
+  An elderly man, not in any obvious respiratory or painful distress. Afebrile. Not pale, anicteric, no significant lymphadenopathy, no pedal oedema.
+  
+  VITAL SIGNS
+  
+  BP: 135/85 mmHg
+  PR: 78 bpm (regular, normal volume)
+  RR: 16 cpm
+  SpO2: 98 percent on room air.
+  
+  OCULAR EXAMINATION
+  
+  Visual Acuity (VA):
+  
+  Right Eye (RE): 6/12; improves to 6/9 with pinhole.
+  
+  Left Eye (LE): 6/24; improves to 6/18 with pinhole.
+  
+  Near Vision: N12 with current correction.
+  
+  Intraocular Pressure (Goldmann Applanation Tonometry):
+  
+  RE: 26 mmHg
+  LE: 30 mmHg
+  
+  Anterior Segment (Slit Lamp):
+  
+  Adnexa: Normal.
+  
+  Conjunctiva: Clear.
+  
+  Cornea: Clear, normal diameter.
+  
+  Anterior Chamber: Quiet, normal depth bilaterally (Van Herick Grade 4).
+  
+  Iris/Pupil: Normal pattern. Pupils are 3 mm, round, reacting sluggishly to light. No Relative Afferent Pupillary Defect (RAPD) noted.
+  
+  Lens: Early nuclear sclerosis bilaterally.
+  
+  Gonioscopy:
+  
+  Bilateral open angles up to ciliary body band (Shaffer Grade 4) in all four quadrants. No peripheral anterior synechiae (PAS) or abnormal pigmentation.
+  
+  Posterior Segment (Dilated Fundoscopy):
+  
+  RE: Optic disc shows vertical cupping, Cup-to-Disc (C/D) ratio of 0.7. Thinning of the inferior neuroretinal rim. Nasalization of vessels.
+  
+  LE: Optic disc shows advanced cupping, C/D ratio of 0.85. Significant thinning of the neuroretinal rim (bayoneting sign).
+  
+  Macula and Periphery: Within normal limits bilaterally.
+  
+  ASSESSMENT
+  
+  Primary Open-Angle Glaucoma (POAG) - Moderate in RE, Advanced in LE.
+  
+  DIFFERENTIAL DIAGNOSES
+  
+  1. Normal Tension Glaucoma (if CCT is thin).
+  2. Ocular Hypertension (less likely given disc changes).
+  3. Secondary Open-Angle Glaucoma (e.g., Pseudoexfoliative or Pigmentary).
+  
+  INITIAL INVESTIGATION PLAN
+  
+  1. Central Corneal Thickness (CCT) via pachymetry to calculate corrected IOP.
+  
+  2. Automated Perimetry (Humphrey Visual Field 24-2) to map the extent of field loss.
+  
+  3. Optical Coherence Tomography (OCT) of the Retinal Nerve Fiber Layer (RNFL) and Optic Nerve Head.
+  
+  4. Fasting Blood Sugar (FBS) to screen for co-existing Diabetes Mellitus.
+  
+  INITIAL MANAGEMENT PLAN
+  
+  COUNSELING
+  
+  Educate the patient on the nature of glaucoma as a chronic, "silent" disease. Emphasize that treatment aims to preserve remaining vision, as lost vision cannot be restored. Stress the importance of lifelong medication adherence and regular follow-up.
+  
+  MEDICAL MANAGEMENT
+  
+  1. Gutt. Latanoprost (0.005 percent) 1 drop nocte into both eyes. (Prostaglandin analogues are preferred first-line due to once-daily dosing and high efficacy).
+  
+  2. Alternative or Adjunct: Gutt. Timolol (0.5 percent) 1 drop twice daily. (Must screen for asthma or bradycardia before starting).
+  
+  3. If target IOP is not reached, consider Gutt. Dorzolamide or Brimonidine.
+  
+  LASER TREATMENT
+  
+  Discuss Selective Laser Trabeculoplasty (SLT) as an alternative to drops or if the patient is likely to be non-compliant with daily medication.
+  
+  SURGICAL MANAGEMENT
+  
+  If medical or laser therapy fails to control IOP, or if the disease progresses despite treatment, recommend Trabeculectomy with Mitomycin C (MMC).
+  
+  FOLLOW-UP
+  
+  Review in 2 weeks to check for side effects and initial IOP response, then 3-monthly for IOP monitoring. Repeat visual field tests and fundoscopy every 6-12 months.
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  }, 
+  {
+    id: 'gopd-70',
+    title: 'Bilateral Age-Related Cataract (Mature OD, Immature OS)',
+    specialty: 'General Outpatient',
+    subSpecialty: 'Ophthalmology',
+    condition: 'Bilateral Senile Cataract',
+    symptoms: [
+      'Gradual, progressive blurring of vision in both eyes',
+      'Poor night vision',
+      'Glare',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-30',
+    summary: 'A 65-year-old male farmer presenting with a 2-year history of gradual, painless progressive visual deterioration in both eyes, worse in the right eye, associated with poor night vision, glare and faded colour perception. Ocular examination reveals a mature cataract in the right eye and an immature cataract in the left eye. The assessment is bilateral senile cataract in a known hypertensive patient.',
+    content: `
+  PATIENT IDENTIFICATION
+  
+  A 65-year-old male farmer who resides in Ogbomosho, Oyo State. Yoruba by tribe.
+  
+  PRESENTING COMPLAINTS
+  
+  1. Gradual, progressive blurring of vision in both eyes x 2/52 (worse in the right eye)
+  2. Poor night vision and glare x 6/12
+  
+  HISTORY OF PRESENTING COMPLAINT
+  
+  The patient was in his usual state of ocular health until about 2 years ago when he started noticing a gradual, painless decline in his vision. The blurring started in the left eye but has progressed more significantly in the right eye over the last year. He describes his vision as though he is looking through a cloud or a fog.
+  
+  There is a significant history of glare, especially when facing oncoming headlights at night or bright sunlight, making his farm work difficult. He also reports that colours appear faded or yellowish. There is no history of ocular trauma, eye pain, redness or excessive tearing. He denies seeing halos around lights, floaters or flashes of light. No history of sudden loss of vision.
+  
+  PAST MEDICAL HISTORY
+  
+  Known hypertensive x 8 years, currently on Tab. Amlodipine 5 mg daily. BP is usually well controlled.
+  
+  Not a known diabetic.
+  
+  No previous eye surgeries or history of prolonged steroid use.
+  
+  DRUG HISTORY
+  
+  Tab. Amlodipine 5 mg daily.
+  
+  Occasional use of herbal eye drops (details unknown), which he stopped 3 months ago.
+  
+  FAMILY AND SOCIAL HISTORY
+  
+  Farmer, spends long hours outdoors in direct sunlight.
+  
+  Non-smoker, non-alcoholic.
+  
+  Married in a monogamous setting with five children.
+  
+  No family history of early-onset blindness or glaucoma.
+  
+  REVIEW OF SYSTEMS
+  
+  CNS: No headaches, no weakness.
+  
+  CVS: No palpitations, no pedal oedema.
+  
+  Respiratory: No cough, no dyspnoea.
+  
+  GIT: No abdominal pain, no change in bowel habits.
+  
+  PHYSICAL EXAMINATION
+  
+  GENERAL EXAMINATION
+  
+  An elderly man, comfortable, not in any obvious respiratory or painful distress.
+  
+  Acyanotic, anicteric, not pale, no pedal oedema, no significant lymphadenopathy.
+  
+  Weight: 72 kg
+  Height: 1.68 m
+  
+  VITAL SIGNS
+  
+  BP: 135/85 mmHg
+  PR: 76 bpm, regular, normal volume
+  RR: 18 cpm
+  Temp: 36.7 degrees Celsius
+  
+  OCULAR EXAMINATION
+  
+  Visual Acuity (Unaided):
+  
+  OD: 6/60
+  OS: 6/24
+  
+  Visual Acuity (with Pinhole):
+  
+  OD: No improvement
+  OS: 6/18
+  
+  External Exam:
+  
+  Lids and Lashes: Normal.
+  
+  Conjunctiva: Clear.
+  
+  Sclera: Anicteric.
+  
+  Cornea: Clear bilaterally.
+  
+  Anterior Chamber: Normal depth, quiet (no cells or flare).
+  
+  Iris: Normal pattern and colour.
+  
+  Pupils: 3 mm, round, briskly reactive to light. No relative afferent pupillary defect (RAPD).
+  
+  Lens:
+  
+  OD: Dense pearly-white opacity involving the entire lens (Mature Senile Cataract).
+  
+  OS: Nuclear opalescence with cortical spokes (Immature Senile Cataract).
+  
+  Fundoscopy (Distant Direct Ophthalmoscopy):
+  
+  OD: Negative red reflex.
+  
+  OS: Red reflex present but dull. Fundus details hazy but no gross disc or macular pathology visualised.
+  
+  ASSESSMENT
+  
+  Senile Cataract (Mature OD, Immature OS) in a known hypertensive.
+  
+  DIFFERENTIAL DIAGNOSES
+  
+  1. Chronic Simple Glaucoma (Open-angle)
+  2. Age-Related Macular Degeneration (ARMD)
+  3. Diabetic Retinopathy
+  4. Refractive Error
+  
+  INITIAL INVESTIGATION PLAN
+  
+  1. Ocular Biometry: A-scan ultrasonography and Keratometry to determine Intraocular Lens (IOL) power.
+  
+  2. B-scan Ultrasonography: Indicated for the right eye to rule out posterior segment pathology (retinal detachment or vitreous haemorrhage) since the fundus is not visible.
+  
+  3. Fasting Blood Sugar (FBS): To rule out Diabetes Mellitus as a cause or comorbidity.
+  
+  4. Urinalysis: Routine screening.
+  
+  5. Packed Cell Volume (PCV): Pre-operative baseline.
+  
+  INITIAL MANAGEMENT PLAN
+  
+  1. COUNSELING AND EDUCATION
+  
+  Explain to the patient that the lens of his eye has become cloudy (cataract) and that this is a common age-related change. Reassure him that the vision loss is reversible with a surgical procedure to replace the cloudy lens with an artificial one.
+  
+  2. SURGICAL OPTIONS
+  
+  The definitive treatment is surgery. Given the resource setting and the maturity of the cataract, the following options should be discussed:
+  
+  - Manual Small Incision Cataract Surgery (MSICS): This is the preferred method in many resource-variable settings. It is cost-effective, does not require sutures, and has excellent visual outcomes. Plan for OD first.
+  
+  - Phacoemulsification: A more advanced technique using ultrasound to emulsify the lens. It allows for a smaller incision and faster recovery but is more expensive and requires specialized equipment.
+  
+  - Extracapsular Cataract Extraction (ECCE): An older technique requiring sutures; typically reserved for very hard cataracts if MSICS is not feasible.
+  
+  3. PRE-OPERATIVE PREPARATION
+  
+  - Ensure blood pressure is maintained below 140/90 mmHg.
+  
+  - Prophylactic topical antibiotics (e.g., Gutt. Gatifloxacin or Ciprofloxacin) may be started 24 hours before the procedure depending on local protocol.
+  
+  - Dilate the pupil on the morning of surgery using Gutt. Tropicamide and Phenylephrine.
+  
+  4. POST-OPERATIVE CARE
+  
+  - Topical steroid-antibiotic combination (e.g., Dexamethasone/Tobramycin) for 4-6 weeks with a tapering dose.
+  
+  - Use of a protective eye shield at night.
+  
+  - Avoid heavy lifting, bending or splashing water directly into the eye for 2 weeks.
+  
+  - Schedule follow-up visits at Day 1, Week 1 and Week 4 to monitor visual acuity and intraocular pressure.
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
+
+  {
+    id: 'gopd-69',
+    title: 'Acute Granulomatous Anterior Uveitis of the Right Eye',
+    specialty: 'General Outpatient',
+    subSpecialty: 'Ophthalmology',
+    condition: 'Acute Anterior Uveitis (Granulomatous) of the Right Eye',
+    symptoms: [
+      'Redness of the right eye',
+      'Eye pain',
+      'Photophobia',
+      'Excessive tearing',
+      'Blurred vision'
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-30',
+    summary: 'A 32-year-old male civil servant presenting with a 5-day history of right eye redness, deep-seated aching pain, photophobia and excessive tearing, with 3 days of progressive blurred vision. Ocular examination reveals right circumcorneal injection, mutton-fat keratic precipitates, anterior chamber cells and flare, posterior synechiae and a miotic pupil. Visual acuity is 6/18, improving to 6/12 with pinhole. Assessment is acute granulomatous anterior uveitis of the right eye. Differentials include HLA-B27-associated uveitis, ocular toxoplasmosis, ocular tuberculosis and sarcoidosis.',
+    content: `
+  
+  PATIENT IDENTIFICATION
+  
+  A 32-year-old male civil servant who resides in Ibadan, Oyo State. Tribe: Yoruba.
+  
+  PRESENTING COMPLAINTS
+  
+  1. Redness of the right eye x 5/7
+  2. Eye pain and photophobia x 5/7
+  3. Blurred vision x 3/7
+  
+  HISTORY OF PRESENTING COMPLAINT
+  
+  The patient was apparently well until 5 days ago when he noticed redness in the right eye, described as deep-seated and aching. This was associated with significant photophobia and excessive tearing. He describes the pain as worsening when looking at bright lights. Three days prior to presentation, he noticed a gradual decline in visual acuity in the affected eye, which he describes as "misty vision."
+  
+  There is no history of trauma to the eye, no foreign body sensation, and no purulent or mucoid discharge. He denies any history of similar episodes in the past. There is no associated history of lower back pain, morning stiffness, joint swellings, or chronic cough. He also denies any history of genital ulcers or skin rashes.
+  
+  PAST MEDICAL HISTORY
+  
+  No known history of hypertension, diabetes mellitus, or sickle cell disease.
+  
+  No history of tuberculosis treatment or known contact with a chronic cougher.
+  
+  No previous ocular surgeries or chronic eye conditions.
+  
+  DRUG HISTORY
+  
+  He has been using an over-the-counter antibiotic eye drop (Chloramphenicol) purchased from a local chemist for the past 3 days with no improvement.
+  
+  No known drug allergies.
+  
+  FAMILY HISTORY
+  
+  No history of autoimmune diseases or blindness in first-degree relatives.
+  
+  SOCIAL HISTORY
+  
+  Non-smoker and does not consume alcohol. He lives in a well-ventilated apartment with his wife and two children.
+  
+  REVIEW OF SYSTEMS
+  
+  CNS: No headaches, no seizures.
+  
+  RS: No cough, no dyspnea.
+  
+  CVS: No palpitations, no pedal edema.
+  
+  MSS: No back pain, no small joint pains.
+  
+  GIT: No abdominal pain, no change in bowel habits.
+  
+  PHYSICAL EXAMINATION
+  
+  GENERAL EXAMINATION
+  
+  He is a young man, conscious and alert, in no obvious respiratory distress. Not pale, anicteric, acyanosed. No peripheral lymphadenopathy. No pedal edema.
+  
+  VITAL SIGNS
+  
+  BP: 120/75 mmHg
+  PR: 74 bpm, regular, normal volume
+  RR: 16 cpm
+  Temp: 36.7 C
+  SpO2: 98 percent on room air
+  
+  OCULAR EXAMINATION (RIGHT EYE)
+  
+  Visual Acuity: 6/18 (improves with pinhole to 6/12).
+  
+  Lids/Lashes: Normal.
+  
+  Conjunctiva: Ciliary/Circumcorneal injection (perilimbal redness).
+  
+  Cornea: Clear, but with small, "mutton-fat" keratic precipitates (KPs) on the posterior surface.
+  
+  Anterior Chamber: Deep, 2 plus cells and flare noted on slit-lamp examination.
+  
+  Iris: Posterior synechiae noted at 3 o'clock and 7 o'clock positions.
+  
+  Pupil: Small (miotic), sluggish response to light.
+  
+  Lens: Clear.
+  
+  Intraocular Pressure (IOP): 14 mmHg (Schiotz tonometry).
+  
+  OCULAR EXAMINATION (LEFT EYE)
+  
+  Visual Acuity: 6/6.
+  
+  All other segments (Lids, Conjunctiva, Cornea, AC, Iris, Pupil, Lens, IOP) are within normal limits.
+  
+  ASSESSMENT
+  
+  Acute Anterior Uveitis (Granulomatous) of the Right Eye.
+  
+  DIFFERENTIAL DIAGNOSES
+  
+  1. HLA-B27 associated uveitis (e.g., Ankylosing Spondylitis)
+  2. Ocular Toxoplasmosis
+  3. Ocular Tuberculosis
+  4. Sarcoidosis
+  
+  INITIAL INVESTIGATION PLAN
+  
+  1. Full Blood Count (FBC) and ESR (to check for systemic inflammation).
+  
+  2. Mantoux test and Chest X-ray (to rule out TB or Sarcoidosis).
+  
+  3. Venereal Disease Research Laboratory (VDRL) / TPHA test (to rule out Syphilis).
+  
+  4. Toxoplasma serology (IgG and IgM).
+  
+  5. Fasting Blood Sugar (to rule out DM before starting systemic steroids if needed).
+  
+  6. Urinalysis.
+  
+  INITIAL MANAGEMENT PLAN
+  
+  1. Admit for intensive topical therapy or manage closely as an outpatient if compliant.
+  
+  2. Prednisolone acetate 1 percent eye drops (Gutt. Pred Forte) 1 hourly for 48 hours, then taper based on response.
+  
+  3. Atropine 1 percent eye drops twice daily (to induce cycloplegia, relieve ciliary spasm pain, and break/prevent synechiae).
+  
+  4. Dark goggles for symptomatic relief of photophobia.
+  
+  5. Review in 48 hours to assess AC cells/flare and IOP.
+  
+  IMMEDIATE ACTIONS
+  
+  1. Confirm diagnosis via slit-lamp biomicroscopy to grade AC cells and flare.
+  
+  2. Measure Intraocular Pressure (IOP) to rule out secondary glaucoma (common in uveitis).
+  
+  3. Instill a short-acting mydriatic (e.g., Tropicamide) in the clinic to attempt to break fresh synechiae.
+  
+  INVESTIGATIONS
+  
+  1. Laboratory: FBC, ESR, CRP, VDRL/TPHA, Toxoplasma serology.
+  
+  2. Imaging: Chest X-ray (PA view) to screen for hilar lymphadenopathy or TB lesions.
+  
+  3. Skin tests: Mantoux test (Purified Protein Derivative).
+  
+  4. Specialized: HLA-B27 typing (if available and recurrent).
+  
+  TREATMENT
+  
+  1. Anti-inflammatory: Gutt. Prednisolone acetate 1 percent. Start with intensive dosing (every 1-2 hours) while awake. Note: Do not use dexamethasone as it has poorer intraocular penetration compared to prednisolone acetate.
+  
+  2. Cycloplegics: Gutt. Atropine 1 percent twice daily or Gutt. Cyclopentolate 1 percent three times daily. This relaxes the ciliary muscle (reducing pain) and dilates the pupil to prevent the iris from sticking to the lens (posterior synechiae).
+  
+  3. Systemic therapy: If bilateral, severe, or resistant, consider systemic corticosteroids (e.g., Tab. Prednisolone 1mg/kg) after ruling out TB and DM.
+  
+  4. Specific treatment: If a primary cause is found (e.g., TB, Syphilis, Toxoplasmosis), initiate appropriate antimicrobial therapy alongside steroids.
+  
+  MONITORING
+  
+  1. Intraocular Pressure: Monitor every 3-7 days as steroids can cause a "steroid-induced" rise in IOP.
+  
+  2. Slit-lamp exam: Monitor reduction in AC cells and flare to guide the tapering of steroid drops. Steroids must be tapered slowly (e.g., weekly) to prevent rebound inflammation.
+  
+  3. Visual Acuity: Monitor for improvement or complications like cataract formation.
+  
+  4. Fundoscopy: Dilated fundus exam to ensure there is no posterior involvement (chorioretinitis).
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
   {
     id: 'gopd-68',
     title: 'Acute Dentoalveolar Abscess with Facial Cellulitis',

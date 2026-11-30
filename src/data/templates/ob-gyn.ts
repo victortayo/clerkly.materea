@@ -1,8 +1,1915 @@
 import { Template } from '../../types';
 
 export const OB_GYN_TEMPLATES: Template[] = [
+  {
+    id: 'ob-113',
+    title: 'Postnatal Clinic Review – Day 5 (Post Elective Caesarean Section)',
+    specialty: 'Obstetrics and Gynecology',
+    subSpecialty: 'Postnatal Clinic',
+    condition: 'Routine Postnatal Review Following Elective Caesarean Section',
+    symptoms: [
+      'Routine day 5 postnatal review',
+      'Postoperative recovery following elective lower segment caesarean section',
+      'Mild incisional pain',
+      'Breastfeeding assessment',
+      'Newborn day 5 review',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-30',
+    summary: 'Day 5 postnatal review of a 32-year-old P2 following elective lower segment caesarean section, assessing maternal recovery, surgical wound healing, breastfeeding and newborn wellbeing.',
+    content: `
+  POSTNATAL CLINIC REVIEW – DAY 5 (POST ELECTIVE CAESAREAN SECTION)
+  
+  MATERNAL REVIEW
+  
+  32-year-old P2 (2 alive), status post elective lower segment caesarean section (ELCS) 5 days ago on account of previous caesarean section. Delivered a live male baby at term, birth weight 3.4 kg. Postoperative period was uneventful. Discharged home on postoperative day 3.
+  
+  C/O: No fresh complaints.
+  
+  Patient reports satisfactory recovery since discharge. Mild pain around the surgical wound, significantly improved and relieved by prescribed analgesics. No fever, headache, dizziness, vomiting or difficulty breathing. Eating well, passing urine and stool normally. Ambulating without difficulty. Lochia is mild to moderate, decreasing, and not offensive. No passage of large clots.
+  
+  Breastfeeding is progressing well. No breast engorgement, nipple cracks or breast pain. No calf pain or unilateral leg swelling.
+  
+  O/E:
+  
+  Young woman, conscious, alert, ambulant, comfortable at rest, afebrile, not pale, anicteric, acyanosed, not dehydrated.
+  
+  PR: 82 bpm, regular
+  BP: 110/70 mmHg
+  RR: 18 cpm
+  Temp: 36.7°C
+  SpO₂: 99% RA
+  
+  CVS: Pulse as above. Heart sounds S1 and S2 only. No murmurs.
+  
+  CHEST: Clinically clear. Vesicular breath sounds bilaterally.
+  
+  ABD: Abdomen flat, moves with respiration. Soft, with minimal tenderness around the surgical wound. Uterus well contracted, fundus palpable just above the symphysis pubis. Pfannenstiel wound clean and dry, edges well apposed, no erythema, swelling, discharge or wound gaping. Bowel sounds present.
+  
+  CNS: Conscious and alert. No focal neurological deficit.
+  
+  EXTREMITIES: No pedal oedema. No calf tenderness or asymmetrical leg swelling.
+  
+  ASS:
+  
+  Puerperium, day 5.
+  
+  Postoperative day 5 following elective lower segment caesarean section.
+  
+  Satisfactory postoperative recovery.
+  
+  Healing surgical wound with no clinical evidence of infection.
+  
+  PLAN:
+  
+  Continue Paracetamol 1 g PO 8-hourly as needed for pain.
+  
+  Continue Ibuprofen 400 mg PO 8-hourly with meals if no contraindication.
+  
+  Continue prescribed thromboprophylaxis for the recommended duration, if indicated by VTE risk assessment.
+  
+  Maintain adequate oral fluid intake and balanced diet.
+  
+  Encourage gentle ambulation and gradual resumption of normal activities; avoid strenuous activity and heavy lifting.
+  
+  Continue wound care: keep wound clean and dry. Avoid applying unprescribed creams or herbal preparations.
+  
+  If non-absorbable skin sutures or clips were used, arrange removal according to the operative plan, commonly around postoperative day 7–10.
+  
+  Encourage exclusive breastfeeding on demand and adequate maternal nutrition.
+  
+  Continue monitoring lochia and uterine involution.
+  
+  Counsel on danger signs: fever, worsening abdominal or wound pain, wound redness or discharge, wound separation, heavy vaginal bleeding, offensive lochia, severe headache, breathlessness or unilateral leg swelling.
+  
+  Discuss contraception and birth spacing; encourage an interval of at least 18 months before attempting another pregnancy.
+  
+  Review on postoperative day 7 (postnatal day 7) for repeat wound and maternal assessment, or earlier if concerns arise.
+  
+  NEWBORN REVIEW – DAY 5 OF LIFE
+  
+  Term male neonate, 5 days old, delivered via elective caesarean section at term. Birth weight 3.4 kg.
+  
+  C/O: No fresh complaints from mother.
+  
+  Baby reportedly breastfeeding well, with good latch and suck. Feeding approximately 8–12 times daily. No fever, difficulty breathing, abnormal movements, vomiting or refusal to feed. Passing urine and yellowish stools. No noticed worsening jaundice.
+  
+  O/E:
+  
+  Baby active, alert, pink, warm to touch, not in respiratory distress, not pale, anicteric, acyanosed and not dehydrated.
+  
+  Current weight: 3.25 kg
+  PR: 136 bpm
+  RR: 40 cpm
+  Temp: 36.8°C
+  SpO₂: 98% RA
+  
+  CHEST: Chest clinically clear. No grunting, nasal flaring or chest indrawing.
+  
+  CVS: Heart sounds S1 and S2 only. No murmur.
+  
+  ABD: Soft, non-distended. No palpable organomegaly. Umbilical stump clean and dry, with no surrounding erythema or discharge.
+  
+  CNS: Active, good cry, normal tone and spontaneous movements. Suck and primitive reflexes present.
+  
+  ASS:
+  
+  Term neonate, day 5 of life.
+  
+  Clinically stable newborn.
+  
+  Breastfeeding adequately.
+  
+  Physiological neonatal weight loss, with ongoing weight monitoring.
+  
+  PLAN:
+  
+  Encourage exclusive breastfeeding on demand, at least 8–12 times in 24 hours.
+  
+  Assess breastfeeding technique, latch and milk transfer.
+  
+  Encourage skin-to-skin contact and rooming-in.
+  
+  Monitor daily urine output and stool pattern; reassure mother regarding expected transition of stools.
+  
+  Monitor weight gain; arrange repeat weighing at the next review.
+  
+  Assess for neonatal jaundice. Check serum or transcutaneous bilirubin if clinically indicated and interpret using age-specific treatment thresholds.
+  
+  Continue thermal care and hygienic cord care; keep the umbilical stump clean and dry.
+  
+  Confirm administration of routine birth immunisations (BCG, OPV-0 and hepatitis B birth dose, according to local schedule).
+  
+  Ensure newborn screening and routine newborn examination have been completed.
+  
+  Educate mother on neonatal danger signs: poor feeding, fever or hypothermia, fast or difficult breathing, convulsions, lethargy, worsening jaundice, reduced urine output or persistent vomiting.
+  
+  Review on day 7 of life or earlier if any concerns arise.
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
 
+  {
+    id: 'ob-110',
+    title: '6-Week Postnatal Review Following Elective LSCS',
+    specialty: 'Obstetrics and Gynecology',
+    subSpecialty: 'Postnatal Clinic',
+    condition: 'Routine Postnatal Review',
+    symptoms: [
+      '6-week postnatal review',
+      'Post elective lower segment caesarean section',
+      'Postpartum recovery assessment',
+      'Postpartum contraceptive counselling',
+      '6-week infant welfare review',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-30',
+    summary: '32-year-old P2 presenting for routine 6-week postnatal review following elective LSCS for previous caesarean section, with satisfactory puerperal recovery and a well-healed surgical wound. Her 6-week-old term male infant is healthy, demonstrating appropriate growth and development on clinical assessment and exclusively breastfeeding.',
+    content: `SIX-WEEK POSTNATAL CLINIC REVIEW – FOLLOWING ELECTIVE CAESAREAN SECTION
+  
+  MATERNAL REVIEW
+  
+  32-year-old P2 (2 alive), status post elective lower segment caesarean section (ELCS) 6 weeks ago on account of previous caesarean section. Delivered a live male baby at term, birth weight 3.4 kg. Postoperative recovery was uneventful.
+  
+  C/O:
+  No fresh complaints.
+  
+  Patient reports satisfactory recovery since delivery. No fever, headache, dizziness, abdominal pain or abnormal vaginal discharge. Surgical wound has healed completely, with no pain, swelling or discharge. Lochia stopped about 3 weeks postpartum. No abnormal vaginal bleeding. Has resumed normal daily activities without difficulty. No urinary or faecal incontinence. No symptoms suggestive of pelvic organ prolapse.
+  
+  Breastfeeding exclusively and reports adequate milk production. No breast pain, engorgement or nipple cracks. Appetite and sleep satisfactory. No persistent low mood, excessive anxiety, loss of interest or thoughts of self-harm. No symptoms suggestive of postpartum depression.
+  
+  O/E:
+  
+  Young woman, conscious, alert, ambulant, comfortable at rest, afebrile, not pale, anicteric, acyanosed, not dehydrated.
+  
+  PR: 78 bpm, regular
+  BP: 110/70 mmHg
+  RR: 18 cpm
+  Temp: 36.6°C
+  SpO₂: 99% RA
+  
+  CVS:
+  Pulse as above. Heart sounds S1 and S2 only. No murmurs.
+  
+  CHEST:
+  Clinically clear. Vesicular breath sounds bilaterally.
+  
+  ABD:
+  Abdomen flat, moves with respiration. Soft, non-tender. No palpable organomegaly. Pfannenstiel surgical scar well healed, with no tenderness, swelling or discharge. Uterus well involuted and not palpable abdominally.
+  
+  PELVIC EXAMINATION:
+  Not routinely indicated in an asymptomatic patient; perform with consent if clinically indicated.
+  
+  CNS:
+  Conscious and alert. No focal neurological deficit.
+  
+  EXTREMITIES:
+  No pedal oedema. No calf tenderness or asymmetrical leg swelling.
+  
+  ASS:
+  
+  Puerperium, 6 weeks post-delivery.
+  
+  Status post elective lower segment caesarean section, with satisfactory recovery.
+  
+  Well-healed surgical wound.
+  
+  Exclusive breastfeeding.
+  
+  For postpartum contraceptive counselling.
+  
+  PLAN:
+  
+  Reassure patient regarding satisfactory postoperative and puerperal recovery.
+  
+  Encourage gradual resumption of normal activities and exercise, including gentle pelvic floor exercises.
+  
+  Encourage adequate nutrition, hydration and rest.
+  
+  Continue exclusive breastfeeding for the first 6 months, followed by appropriate complementary feeding while continuing breastfeeding up to 2 years or beyond.
+  
+  Counsel on family planning and birth spacing. Discuss suitable options:
+  
+  Progestogen-only pills.
+  
+  Depot medroxyprogesterone acetate (DMPA) 150 mg IM every 12–13 weeks.
+  
+  Etonogestrel implant (Implanon NXT), effective for up to 3 years.
+  
+  Levonorgestrel implant, according to the specific product duration.
+  
+  Copper IUCD, effective for up to 10 years.
+  
+  Condoms.
+  
+  Offer the patient's preferred contraceptive method after assessing eligibility and obtaining informed consent. These methods are generally compatible with breastfeeding.
+  
+  Advise an interpregnancy interval of at least 18 months where possible.
+  
+  Assess blood pressure and screen for persistent postpartum hypertension if relevant.
+  
+  Screen for postpartum depression and other mental health concerns using an appropriate screening tool.
+  
+  Review cervical cancer screening status and arrange screening if due.
+  
+  Assess for anaemia if symptomatic or if there was significant blood loss during delivery.
+  
+  Confirm immunisation status and administer any outstanding maternal vaccines according to schedule.
+  
+  Counsel on warning symptoms, including heavy vaginal bleeding, fever, offensive discharge, persistent abdominal pain, breast inflammation and significant mood changes.
+  
+  Discharge from routine obstetric postnatal follow-up if well, with continued attendance at the general outpatient, family planning and infant welfare clinics as appropriate.
+  
+  
+  NEWBORN REVIEW – 6 WEEKS OF LIFE
+  
+  Term male infant, 6 weeks old, delivered via elective caesarean section at term. Birth weight 3.4 kg.
+  
+  C/O:
+  No fresh complaints from mother.
+  
+  Baby reportedly breastfeeding exclusively, with good latch and suck. Feeds regularly, approximately 8–12 times daily. No fever, cough, difficulty breathing, vomiting, diarrhoea, abnormal movements or refusal to feed. Passing urine adequately and stools normally. Sleeps well and appears active when awake. Mother reports satisfactory weight gain.
+  
+  O/E:
+  
+  Baby active, alert, well nourished, pink, warm to touch, not pale, anicteric, acyanosed and not dehydrated.
+  
+  Current weight: 4.7 kg
+  Length: 55 cm
+  Head circumference: 38 cm
+  
+  PR: 140 bpm
+  RR: 40 cpm
+  Temp: 36.7°C
+  SpO₂: 98% RA
+  
+  GENERAL EXAMINATION:
+  No obvious congenital abnormality. No significant skin lesions or jaundice.
+  
+  EYES:
+  No conjunctival discharge. Red reflex present bilaterally.
+  
+  CHEST:
+  Chest clinically clear. Vesicular breath sounds bilaterally. No respiratory distress.
+  
+  CVS:
+  Heart sounds S1 and S2 only. No murmur. Peripheral pulses palpable.
+  
+  ABD:
+  Soft, non-distended. No palpable organomegaly. Umbilicus healed.
+  
+  CNS:
+  Alert, good cry, normal tone and spontaneous movements. Suck, rooting and Moro reflexes present. Anterior fontanelle soft and flat.
+  
+  MUSCULOSKELETAL:
+  Normal spontaneous movement of all limbs. No obvious limb deformity. Hips clinically stable.
+  
+  ASS:
+  
+  Healthy term infant, 6 weeks of age.
+  
+  Appropriate growth and development on clinical assessment.
+  
+  Exclusive breastfeeding.
+  
+  Due for routine immunisation according to the national schedule.
+  
+  PLAN:
+  
+  Continue exclusive breastfeeding on demand until 6 months of age.
+  
+  Monitor weight, length and head circumference using WHO growth charts.
+  
+  Assess developmental milestones and provide age-appropriate stimulation advice.
+  
+  Administer due 6-week immunisations according to the Nigerian National Programme on Immunisation schedule and vaccination card.
+  
+  Confirm previous BCG, OPV-0 and hepatitis B birth-dose vaccinations.
+  
+  Educate mother on routine immunisation appointments and the importance of completing the schedule.
+  
+  Encourage safe sleeping practices: baby should sleep on the back, on a firm, flat surface, without loose bedding or pillows.
+  
+  Continue appropriate hygiene and handwashing practices.
+  
+  Counsel mother on danger signs: fever, poor feeding, fast or difficult breathing, convulsions, lethargy, persistent vomiting or reduced urine output.
+  
+  Continue routine infant welfare clinic attendance for growth monitoring, developmental surveillance and immunisation.`,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
 
+  {
+    id: 'ob-109',
+    title: 'Day 5 Postnatal Review Following Emergency LSCS',
+    specialty: 'Obstetrics and Gynecology',
+    subSpecialty: 'Postnatal Clinic',
+    condition: 'Routine Postnatal Review',
+    symptoms: [
+      'Postoperative day 5 following emergency LSCS',
+      'Postpartum recovery assessment',
+      'Surgical wound assessment',
+      'Breastfeeding assessment',
+      'Newborn day 5 welfare review',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-30',
+    summary: '30-year-old P2 presenting for day 5 postnatal review following emergency LSCS for fetal distress, with satisfactory postoperative recovery and a healing surgical wound. Her 5-day-old term male infant is clinically stable, breastfeeding adequately and experiencing physiological neonatal weight loss requiring continued monitoring.',
+    content: `POSTNATAL CLINIC REVIEW – DAY 5 (POST EMERGENCY CAESAREAN SECTION)
+  
+  MATERNAL REVIEW
+  
+  30-year-old P2 (2 alive), status post emergency lower segment caesarean section (EMLSCS) 5 days ago on account of fetal distress in labour. Delivered a live male baby at term, birth weight 3.2 kg. Postoperative period was satisfactory, with no reported intraoperative complications. Discharged home on postoperative day 3.
+  
+  C/O:
+  No fresh complaints.
+  
+  Patient reports satisfactory recovery since discharge. Mild pain around the surgical wound, especially on movement, relieved by prescribed analgesics. No fever, headache, dizziness, vomiting or difficulty breathing. Eating well, passing urine and stool normally. Ambulating without difficulty. Lochia is moderate, decreasing, reddish-brown and not offensive. No passage of large clots.
+  
+  Breastfeeding is progressing well. No breast engorgement, nipple cracks or breast pain. No calf pain or unilateral leg swelling.
+  
+  O/E:
+  
+  Young woman, conscious, alert, ambulant, comfortable at rest, afebrile, not pale, anicteric, acyanosed, not dehydrated.
+  
+  PR: 84 bpm, regular
+  BP: 110/70 mmHg
+  RR: 18 cpm
+  Temp: 36.7°C
+  SpO₂: 99% RA
+  
+  CVS:
+  Pulse as above. Heart sounds S1 and S2 only. No murmurs.
+  
+  CHEST:
+  Clinically clear. Vesicular breath sounds bilaterally.
+  
+  ABD:
+  Abdomen flat, moves with respiration. Soft, with minimal tenderness around the surgical wound. Uterus well contracted, fundus palpable just above the symphysis pubis. Pfannenstiel wound clean and dry, edges well apposed, with no erythema, swelling, discharge or wound gaping. Bowel sounds present.
+  
+  CNS:
+  Conscious and alert. No focal neurological deficit.
+  
+  EXTREMITIES:
+  No pedal oedema. No calf tenderness or asymmetrical leg swelling.
+  
+  ASS:
+  
+  Puerperium, day 5.
+  
+  Postoperative day 5 following emergency lower segment caesarean section on account of fetal distress.
+  
+  Satisfactory postoperative recovery.
+  
+  Healing surgical wound with no clinical evidence of infection.
+  
+  PLAN:
+  
+  Continue Paracetamol 1 g PO 8-hourly as needed for pain.
+  
+  Continue Ibuprofen 400 mg PO 8-hourly with meals if no contraindication.
+  
+  Continue prescribed thromboprophylaxis for the recommended duration, if indicated by VTE risk assessment.
+  
+  Encourage gradual ambulation and adequate oral fluid intake.
+  
+  Continue balanced diet and high-fibre meals to prevent constipation.
+  
+  Continue wound care; keep wound clean and dry.
+  
+  If non-absorbable sutures or clips were used, arrange removal according to the operative plan, commonly around postoperative day 7–10.
+  
+  Encourage exclusive breastfeeding on demand and assist with positioning to minimise pressure on the incision.
+  
+  Monitor lochia, uterine involution and general recovery.
+  
+  Counsel on danger signs: fever, worsening abdominal pain, wound redness or discharge, wound separation, heavy vaginal bleeding, offensive lochia, severe headache, breathlessness or unilateral leg swelling.
+  
+  Discuss contraception and birth spacing; advise an interpregnancy interval of at least 18 months where possible.
+  
+  Review on postoperative day 7 for repeat wound and maternal assessment, or earlier if concerns arise.
+  
+  
+  NEWBORN REVIEW – DAY 5 OF LIFE
+  
+  Term male neonate, 5 days old, delivered via emergency caesarean section at term on account of fetal distress in labour. Birth weight 3.2 kg. No reported need for prolonged resuscitation or neonatal intensive care admission.
+  
+  C/O:
+  No fresh complaints from mother.
+  
+  Baby reportedly breastfeeding well, with good latch and suck. Feeds regularly, approximately 8–12 times daily. No fever, difficulty breathing, abnormal movements, vomiting or refusal to feed. Passing urine adequately and yellowish stools. No worsening jaundice noticed by mother.
+  
+  O/E:
+  
+  Baby active, alert, pink, warm to touch, not in respiratory distress, not pale, anicteric, acyanosed and not dehydrated.
+  
+  Current weight: 3.05 kg
+  
+  PR: 138 bpm
+  RR: 42 cpm
+  Temp: 36.7°C
+  SpO₂: 98% RA
+  
+  CHEST:
+  Chest clinically clear. No grunting, nasal flaring or chest indrawing.
+  
+  CVS:
+  Heart sounds S1 and S2 only. No murmur.
+  
+  ABD:
+  Soft, non-distended. No palpable organomegaly. Umbilical stump clean and dry, with no surrounding erythema or discharge.
+  
+  CNS:
+  Active, good cry, normal tone and spontaneous movements. Suck and primitive reflexes present.
+  
+  ASS:
+  
+  Term neonate, day 5 of life.
+  
+  Clinically stable newborn following delivery by emergency caesarean section for fetal distress.
+  
+  Breastfeeding adequately.
+  
+  Physiological neonatal weight loss; requires continued weight monitoring.
+  
+  PLAN:
+  
+  Continue exclusive breastfeeding on demand, at least 8–12 times daily.
+  
+  Assess latch, positioning and milk transfer.
+  
+  Encourage skin-to-skin contact and rooming-in.
+  
+  Monitor urine output, stool passage and weight gain.
+  
+  Examine for neonatal jaundice; measure bilirubin if clinically indicated and interpret according to age-specific thresholds.
+  
+  Continue thermal care and hygienic cord care.
+  
+  Confirm administration of routine birth immunisations (BCG, OPV-0 and hepatitis B birth dose, according to the national schedule).
+  
+  Review the delivery and neonatal records for any history of birth asphyxia, resuscitation or neonatal complications; arrange appropriate follow-up if indicated.
+  
+  Ensure newborn screening has been completed or arranged according to local protocol.
+  
+  Educate mother on danger signs: poor feeding, fever, hypothermia, fast or difficult breathing, convulsions, lethargy, worsening jaundice, reduced urine output or persistent vomiting.
+  
+  Review on day 7 of life or earlier if any concerns arise.`,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
+
+  {
+    id: 'ob-108',
+    title: 'Day 7 Postnatal Review Following Emergency LSCS',
+    specialty: 'Obstetrics and Gynecology',
+    subSpecialty: 'Postnatal Clinic',
+    condition: 'Routine Postnatal Review',
+    symptoms: [
+      'Postoperative day 7 following emergency LSCS',
+      'Postpartum recovery assessment',
+      'Surgical wound assessment',
+      'Breastfeeding assessment',
+      'Newborn day 7 welfare review',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-30',
+    summary: '30-year-old P2 presenting for day 7 postnatal review following emergency LSCS for fetal distress, with satisfactory postoperative recovery and a healing surgical wound. Her 7-day-old term male infant is clinically stable, breastfeeding adequately and showing improving weight.',
+    content: `POSTNATAL CLINIC REVIEW – DAY 7 (POST EMERGENCY CAESAREAN SECTION)
+  
+  MATERNAL REVIEW
+  
+  30-year-old P2 (2 alive), status post emergency lower segment caesarean section (EMLSCS) 7 days ago on account of fetal distress in labour. Delivered a live male baby at term, birth weight 3.2 kg. Postoperative recovery has been satisfactory.
+  
+  C/O:
+  No fresh complaints.
+  
+  Patient reports continued improvement in general wellbeing. No fever, headache, dizziness, vomiting or difficulty breathing. Incisional pain has significantly reduced, with occasional mild discomfort on movement. Eating well, passing urine and stool normally. Ambulating independently. Lochia is scanty, reddish-brown, decreasing and not offensive. No passage of clots.
+  
+  Breastfeeding is progressing well. No breast engorgement, nipple cracks or breast pain. No calf pain or unilateral leg swelling.
+  
+  O/E:
+  
+  Young woman, conscious, alert, ambulant, comfortable at rest, afebrile, not pale, anicteric, acyanosed, not dehydrated.
+  
+  PR: 80 bpm, regular
+  BP: 110/70 mmHg
+  RR: 18 cpm
+  Temp: 36.6°C
+  SpO₂: 99% RA
+  
+  CVS:
+  Pulse as above. Heart sounds S1 and S2 only. No murmurs.
+  
+  CHEST:
+  Clinically clear. Vesicular breath sounds bilaterally.
+  
+  ABD:
+  Abdomen flat, moves with respiration. Soft, non-tender. Uterus well contracted, fundus no longer palpable abdominally. Pfannenstiel wound clean and dry, edges well apposed, with no erythema, swelling, discharge or wound gaping. No significant wound tenderness.
+  
+  CNS:
+  Conscious and alert. No focal neurological deficit.
+  
+  EXTREMITIES:
+  No pedal oedema. No calf tenderness or asymmetrical leg swelling.
+  
+  ASS:
+  
+  Puerperium, day 7.
+  
+  Postoperative day 7 following emergency lower segment caesarean section on account of fetal distress.
+  
+  Satisfactory postoperative recovery.
+  
+  Healing surgical wound with no clinical evidence of infection.
+  
+  PLAN:
+  
+  Continue Paracetamol 1 g PO 8-hourly as needed for residual pain.
+  
+  Continue Ibuprofen 400 mg PO 8-hourly with meals if required and no contraindication.
+  
+  Review thromboprophylaxis and complete the prescribed course where indicated.
+  
+  Inspect surgical wound and remove non-absorbable sutures or clips if due, according to the operative plan and wound condition. Absorbable sutures do not require routine removal.
+  
+  Continue wound hygiene and keep the area clean and dry.
+  
+  Encourage gradual increase in physical activity while avoiding strenuous exercise and heavy lifting.
+  
+  Encourage exclusive breastfeeding on demand.
+  
+  Encourage adequate nutrition, hydration and rest.
+  
+  Counsel on danger signs: fever, worsening abdominal pain, wound redness or discharge, wound separation, heavy vaginal bleeding, offensive lochia, severe headache, breathlessness or unilateral leg swelling.
+  
+  Discuss postpartum contraception and birth spacing; advise an interpregnancy interval of at least 18 months where possible.
+  
+  Schedule further review on postoperative day 9 or earlier if any concerns arise.
+  
+  
+  NEWBORN REVIEW – DAY 7 OF LIFE
+  
+  Term male neonate, 7 days old, delivered via emergency caesarean section at term on account of fetal distress in labour. Birth weight 3.2 kg.
+  
+  C/O:
+  No fresh complaints from mother.
+  
+  Baby reportedly breastfeeding well, with good latch and suck. Feeds regularly, approximately 8–12 times daily. No fever, difficulty breathing, abnormal movements, vomiting or refusal to feed. Passing urine adequately and yellowish stools. No worsening jaundice noticed by mother.
+  
+  O/E:
+  
+  Baby active, alert, pink, warm to touch, not in respiratory distress, not pale, anicteric, acyanosed and not dehydrated.
+  
+  Current weight: 3.15 kg
+  
+  PR: 136 bpm
+  RR: 40 cpm
+  Temp: 36.7°C
+  SpO₂: 98% RA
+  
+  CHEST:
+  Chest clinically clear. No grunting, nasal flaring or chest indrawing.
+  
+  CVS:
+  Heart sounds S1 and S2 only. No murmur.
+  
+  ABD:
+  Soft, non-distended. No palpable organomegaly. Umbilical stump dry, with no surrounding erythema or discharge.
+  
+  CNS:
+  Active, good cry, normal tone and spontaneous movements. Suck and primitive reflexes present.
+  
+  ASS:
+  
+  Term neonate, day 7 of life.
+  
+  Clinically stable newborn following delivery by emergency caesarean section for fetal distress.
+  
+  Breastfeeding adequately.
+  
+  Weight improving, with continued monitoring required.
+  
+  PLAN:
+  
+  Continue exclusive breastfeeding on demand, at least 8–12 times daily.
+  
+  Assess latch, positioning and effective milk transfer.
+  
+  Encourage skin-to-skin contact.
+  
+  Monitor weight gain, urine output and stool pattern.
+  
+  Examine for jaundice; measure bilirubin if clinically indicated.
+  
+  Continue hygienic cord care and keep the stump clean and dry.
+  
+  Confirm routine birth immunisations have been administered according to the national schedule.
+  
+  Review neonatal records for any birth asphyxia, resuscitation or admission requiring further follow-up.
+  
+  Ensure newborn screening has been completed or arranged.
+  
+  Educate mother on danger signs: poor feeding, fever, hypothermia, fast or difficult breathing, convulsions, lethargy, worsening jaundice, reduced urine output or persistent vomiting.
+  
+  Continue routine infant welfare clinic attendance for growth monitoring and immunisation.`,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
+
+  {
+    id: 'ob-107',
+    title: 'Day 9 Postnatal Review Following Emergency LSCS',
+    specialty: 'Obstetrics and Gynecology',
+    subSpecialty: 'Postnatal Clinic',
+    condition: 'Routine Postnatal Review',
+    symptoms: [
+      'Postoperative day 9 following emergency LSCS',
+      'Postpartum recovery assessment',
+      'Surgical wound assessment',
+      'Breastfeeding assessment',
+      'Newborn day 9 welfare review',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-30',
+    summary: '30-year-old P2 presenting for day 9 postnatal review following emergency LSCS for fetal distress, with satisfactory postoperative recovery and a healing surgical wound. Her 9-day-old term male infant is clinically stable, breastfeeding adequately and regaining birth weight.',
+    content: `POSTNATAL CLINIC REVIEW – DAY 9 (POST EMERGENCY CAESAREAN SECTION)
+  
+  MATERNAL REVIEW
+  
+  30-year-old P2 (2 alive), status post emergency lower segment caesarean section (EMLSCS) 9 days ago on account of fetal distress in labour. Delivered a live male baby at term, birth weight 3.2 kg. Postoperative recovery has been satisfactory.
+  
+  C/O:
+  No fresh complaints.
+  
+  Patient reports significant improvement in general wellbeing. No fever, headache, dizziness, vomiting or difficulty breathing. Incisional pain has almost completely resolved, with occasional mild discomfort on movement. Eating well, passing urine and stool normally. Ambulating independently and performing routine activities with minimal discomfort. Lochia is scanty, brownish-red, decreasing and not offensive. No passage of clots.
+  
+  Breastfeeding is progressing well. No breast engorgement, nipple cracks or breast pain. No calf pain or unilateral leg swelling.
+  
+  O/E:
+  
+  Young woman, conscious, alert, ambulant, comfortable at rest, afebrile, not pale, anicteric, acyanosed, not dehydrated.
+  
+  PR: 78 bpm, regular
+  BP: 110/70 mmHg
+  RR: 18 cpm
+  Temp: 36.5°C
+  SpO₂: 99% RA
+  
+  CVS:
+  Pulse as above. Heart sounds S1 and S2 only. No murmurs.
+  
+  CHEST:
+  Clinically clear. Vesicular breath sounds bilaterally.
+  
+  ABD:
+  Abdomen flat, moves with respiration. Soft, non-tender. Uterus well involuted and not palpable abdominally. Pfannenstiel wound clean, dry and well healed, with edges well apposed. No erythema, swelling, discharge, tenderness or wound gaping.
+  
+  CNS:
+  Conscious and alert. No focal neurological deficit.
+  
+  EXTREMITIES:
+  No pedal oedema. No calf tenderness or asymmetrical leg swelling.
+  
+  ASS:
+  
+  Puerperium, day 9.
+  
+  Postoperative day 9 following emergency lower segment caesarean section on account of fetal distress.
+  
+  Satisfactory postoperative recovery.
+  
+  Healing surgical wound with no clinical evidence of infection.
+  
+  PLAN:
+  
+  Analgesia only as required; discontinue routine analgesics if pain has resolved.
+  
+  Confirm completion of prescribed thromboprophylaxis, if indicated.
+  
+  Continue routine wound hygiene and keep the surgical site clean and dry.
+  
+  Encourage gradual resumption of normal daily activities; avoid heavy lifting and strenuous abdominal exercises during recovery.
+  
+  Encourage exclusive breastfeeding on demand.
+  
+  Encourage adequate nutrition, hydration and rest.
+  
+  Discuss postpartum contraception, including progestogen-only pills, implants, injectable contraception, IUCD and condoms, according to patient preference and eligibility.
+  
+  Counsel on birth spacing; advise an interpregnancy interval of at least 18 months where possible.
+  
+  Counsel on danger signs: fever, worsening abdominal pain, wound discharge or separation, heavy vaginal bleeding, offensive lochia, severe headache, breathlessness or unilateral leg swelling.
+  
+  Schedule comprehensive postnatal review at 6 weeks postpartum.
+  
+  Advise earlier review if any complaints develop.
+  
+  
+  NEWBORN REVIEW – DAY 9 OF LIFE
+  
+  Term male neonate, 9 days old, delivered via emergency caesarean section at term on account of fetal distress in labour. Birth weight 3.2 kg.
+  
+  C/O:
+  No fresh complaints from mother.
+  
+  Baby reportedly breastfeeding well, with good latch and suck. Feeds regularly, approximately 8–12 times daily. No fever, difficulty breathing, abnormal movements, vomiting or refusal to feed. Passing urine adequately and yellowish stools. Mother reports no worsening jaundice.
+  
+  O/E:
+  
+  Baby active, alert, pink, warm to touch, not in respiratory distress, not pale, anicteric, acyanosed and not dehydrated.
+  
+  Current weight: 3.3 kg
+  
+  PR: 136 bpm
+  RR: 40 cpm
+  Temp: 36.7°C
+  SpO₂: 98% RA
+  
+  CHEST:
+  Chest clinically clear. No grunting, nasal flaring or chest indrawing.
+  
+  CVS:
+  Heart sounds S1 and S2 only. No murmur.
+  
+  ABD:
+  Soft, non-distended. No palpable organomegaly. Umbilical stump dry or separated, with no surrounding erythema or discharge.
+  
+  CNS:
+  Active, good cry, normal tone and spontaneous movements. Suck and primitive reflexes present.
+  
+  ASS:
+  
+  Term neonate, day 9 of life.
+  
+  Clinically stable newborn following delivery by emergency caesarean section for fetal distress.
+  
+  Breastfeeding adequately.
+  
+  Regaining birth weight appropriately.
+  
+  PLAN:
+  
+  Continue exclusive breastfeeding on demand, at least 8–12 times daily.
+  
+  Encourage proper positioning, attachment and effective milk transfer.
+  
+  Monitor weight gain, urine output and stool pattern.
+  
+  Assess for jaundice; measure bilirubin if clinically indicated.
+  
+  Continue routine cord care until completely healed.
+  
+  Confirm routine birth immunisations (BCG, OPV-0 and hepatitis B birth dose, according to the national schedule).
+  
+  Review delivery and neonatal records for any history of birth asphyxia, resuscitation or neonatal admission requiring further follow-up.
+  
+  Confirm newborn screening has been completed or arranged according to local protocol.
+  
+  Counsel mother on danger signs: poor feeding, fever, hypothermia, fast or difficult breathing, convulsions, lethargy, worsening jaundice, reduced urine output or persistent vomiting.
+  
+  Continue routine infant welfare clinic attendance for growth monitoring and immunisation.`,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  }, 
+ 
+  {
+    id: 'ob-106',
+    title: '6-Week Postnatal Review and Infant Welfare Review',
+    specialty: 'Obstetrics and Gynecology',
+    subSpecialty: 'Postnatal Clinic',
+    condition: 'Routine Postnatal and Infant Welfare Review',
+    symptoms: [
+      '6-week postnatal review',
+      'Post emergency lower segment caesarean section',
+      'Routine infant welfare review',
+      'Breastfeeding assessment',
+      'Postpartum recovery assessment',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-30',
+    summary: '30-year-old P2 presenting for routine 6-week postnatal review following emergency LSCS for fetal distress, alongside her apparently healthy 6-week-old male infant presenting for routine infant welfare review.',
+    content: `MATERNAL 6-WEEK POSTNATAL REVIEW – POST EMERGENCY LSCS
+  
+  Biodata:
+  30-year-old P2, 6 weeks post emergency lower segment caesarean section (EMLSCS) on account of fetal distress in labour. Delivered a live male infant.
+  
+  C/O:
+  Presents for routine 6-week postnatal review. Reports satisfactory recovery since delivery. No fever, lower abdominal pain, offensive vaginal discharge or excessive vaginal bleeding. Lochia has stopped. No wound discharge, redness or swelling. Breastfeeding successfully. No urinary or bowel complaints. No symptoms suggestive of postpartum depression.
+  
+  O/E:
+  General condition satisfactory, conscious and alert, afebrile, not pale, anicteric, acyanosed and well hydrated.
+  
+  Vitals:
+  BP 110/70 mmHg, PR 78 bpm, RR 18 cpm, Temp 36.7°C.
+  
+  ABD:
+  Soft, non-tender, Pfannenstiel surgical scar well healed. Uterus clinically involuted.
+  
+  PELVIC:
+  No abnormal vaginal discharge or active bleeding. Cervix and pelvic examination as indicated by symptoms and consent.
+  
+  CVS:
+  S1 and S2 heard, no murmur.
+  
+  CHEST:
+  Clear clinically.
+  
+  CNS:
+  Alert and oriented, no obvious focal neurological deficit.
+  
+  ASS:
+  Satisfactory recovery at 6 weeks post EMLSCS.
+  
+  PLAN:
+  
+  Reassure and counsel on normal postnatal recovery.
+  
+  Encourage continued breastfeeding; exclusive breastfeeding for the first 6 months where possible.
+  
+  Discuss contraception and offer a suitable method after assessing preference, breastfeeding status and contraindications.
+  
+  Counsel on adequate nutrition, hydration, rest, gradual resumption of physical activity and pelvic floor exercises.
+  
+  Discuss birth spacing; advise avoiding another pregnancy for at least 18 months where feasible.
+  
+  Screen for postpartum depression and other mental health concerns.
+  
+  Check BP; request FBC if clinically indicated, particularly if there was significant blood loss or symptoms of anaemia.
+  
+  Discuss resumption of sexual activity when comfortable and bleeding has stopped; advise contraception.
+  
+  Cervical cancer screening if due.
+  
+  Educate on warning symptoms requiring prompt review, including fever, heavy vaginal bleeding, offensive discharge, severe abdominal pain, wound problems, breast inflammation, severe headache or visual symptoms.
+  
+  Discharge from routine postnatal follow-up if well; return to clinic as required.
+  
+  
+  BABY – 6-WEEK INFANT WELFARE REVIEW
+  
+  Biodata:
+  6-week-old male infant, delivered at term via emergency LSCS for fetal distress in labour. Birth weight 3.2 kg.
+  
+  C/O:
+  Brought by mother for routine 6-week review. Mother reports good feeding, predominantly exclusive breastfeeding. No fever, difficulty breathing, vomiting, convulsions or excessive crying. Passes urine and stool normally.
+  
+  O/E:
+  Baby active, alert, pink, afebrile, well hydrated and not in respiratory distress.
+  
+  Vitals:
+  T 36.7°C, HR 132 bpm, RR 40 cpm.
+  
+  Anthropometry:
+  Weight 4.5 kg; length and occipitofrontal circumference measured and plotted on growth chart.
+  
+  EYES:
+  No conjunctival discharge or obvious jaundice.
+  
+  ORAL CAVITY:
+  Moist mucous membranes, no oral thrush.
+  
+  CHEST:
+  Good bilateral air entry, no added sounds.
+  
+  CVS:
+  S1 and S2 heard, no murmur.
+  
+  ABD:
+  Soft, non-distended, no palpable organomegaly. Umbilicus healed.
+  
+  CNS:
+  Alert, normal tone, normal spontaneous movements and age-appropriate primitive reflexes.
+  
+  ASS:
+  Apparently healthy 6-week-old infant.
+  
+  PLAN:
+  
+  Continue exclusive breastfeeding until 6 months; counsel on correct attachment and positioning.
+  
+  Assess weight gain and plot weight, length and OFC on appropriate growth charts.
+  
+  Review newborn screening results, including hearing screening where available.
+  
+  Review birth immunisation record and administer vaccines due according to the current Nigerian routine immunisation schedule.
+  
+  Give vitamin supplementation only where indicated by national guidance or individual risk.
+  
+  Counsel on safe sleeping, hygiene, handwashing and avoidance of smoke exposure.
+  
+  Educate mother on danger signs: poor feeding, fever, hypothermia, fast or difficult breathing, convulsions, lethargy and persistent vomiting.
+  
+  Continue routine infant welfare clinic visits and immunisation follow-up.`,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
+
+  {
+    id: 'ob-105',
+    title: 'Acute Exacerbation of Bronchial Asthma in Pregnancy',
+    specialty: 'Obstetrics and Gynecology',
+    subSpecialty: 'Antenatal Clinic',
+    condition: 'Acute Exacerbation of Bronchial Asthma in Pregnancy',
+    symptoms: [
+      'Shortness of breath',
+      'Cough',
+      'Chest tightness',
+      'Wheezing'
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-26',
+    summary: 'A 26-year-old G2P1+0 woman at 34 weeks + 4 days gestation, with a 10-year history of bronchial asthma, presents with 2 days of progressive shortness of breath and chest tightness, preceded by 3 days of dry cough. Symptoms were triggered by dust exposure and cold air, with minimal relief following repeated use of salbutamol. Examination reveals respiratory distress, inability to complete sentences in one breath, tachypnoea, tachycardia, SpO2 of 92% on room air, accessory muscle use and widespread expiratory rhonchi. Assessment is acute exacerbation of bronchial asthma in pregnancy. Differentials include acute pulmonary embolism, community-acquired pneumonia and peripartum cardiomyopathy.',
+    content: `
+  PATIENT IDENTIFICATION
+  
+  A 26-year-old female tailor who resides in Ogbomosho, Oyo State. She is a G2 P1+0 (1 alive) woman at 34 weeks gestation.
+  
+  PRESENTING COMPLAINTS
+  
+  1. Shortness of breath x 2/7
+  2. Cough x 3/7
+  3. Chest tightness x 2/7
+  
+  HISTORY OF PRESENTING COMPLAINT
+  
+  She was apparently well until 3 days ago when she developed a dry cough, which was more frequent at night and in the early hours of the morning. This was followed 2 days ago by the onset of shortness of breath and chest tightness. The breathlessness is progressive and associated with audible wheezing. Symptoms were reportedly triggered by exposure to dust during house cleaning and cold night air. She is a known asthmatic diagnosed 10 years ago, usually well-controlled on Salbutamol inhaler PRN. However, she has used the inhaler 6 times in the last 24 hours with minimal relief. There is no associated fever, no leg swelling, and no paroxysmal nocturnal dyspnea. Fetal movements have been well felt and are of normal frequency.
+  
+  OBSTETRIC HISTORY
+  
+  G2 P1+0. Index pregnancy: LMP was 14/06/23, EDD 21/03/24, EGA is 34 weeks + 4 days. She is booked at this facility with 4 ANC visits so far. Routine medications (FeSO4, Folic acid, IPTp) are being taken. PCV was 34 percent at booking.
+  
+  PAST MEDICAL HISTORY
+  
+  Known asthmatic for 10 years. No previous ICU admissions or intubations. No known history of hypertension or diabetes mellitus.
+  
+  DRUG HISTORY
+  
+  Salbutamol inhaler (100 mcg) 2 puffs PRN. No history of NSAID use or herbal concoctions.
+  
+  FAMILY AND SOCIAL HISTORY
+  
+  Second of four children. Her mother is also asthmatic. She is in a monogamous marriage. Does not smoke or consume alcohol. Household uses gas for cooking.
+  
+  REVIEW OF SYSTEMS
+  
+  CNS: No headaches, no blurred vision.
+  
+  CVS: No palpitations, no orthopnea.
+  
+  GIT: No nausea, no epigastric pain.
+  
+  MSS: No joint pains.
+  
+  PHYSICAL EXAMINATION
+  
+  General Examination:
+  
+  An adult female in respiratory distress, unable to complete sentences in one breath.
+  
+  Not pale, anicteric, no pedal edema, no significant peripheral lymphadenopathy.
+  
+  Vital Signs:
+  
+  PR: 112 bpm (tachycardic, regular)
+  BP: 115/75 mmHg
+  RR: 30 cpm (tachypneic)
+  SpO2: 92 percent on room air
+  Temp: 36.6 degrees C
+  
+  Respiratory System:
+  
+  Trachea central. Use of accessory muscles of respiration (intercostal and supraclavicular recessions).
+  
+  Percussion note: Hyper-resonant bilaterally.
+  
+  Auscultation: Widespread expiratory rhonchi in all lung zones. Reduced air entry at the bases.
+  
+  Obstetric Examination:
+  
+  Abdomen: Gravid enlargement. SFH is 34 cm.
+  
+  Palpation: Singleton, longitudinal lie, cephalic presentation.
+  
+  Fetal Heart Rate: 148 bpm, regular.
+  
+  ASSESSMENT
+  
+  Acute Exacerbation of Bronchial Asthma in a G2 P1+0 woman at 34 weeks + 4 days gestation.
+  
+  DIFFERENTIAL DIAGNOSES
+  
+  1. Acute Pulmonary Embolism
+  2. Community Acquired Pneumonia complicating pregnancy
+  3. Peripartum Cardiomyopathy
+  
+  INITIAL INVESTIGATION PLAN
+  
+  1. Pulse oximetry (continuous monitoring)
+  
+  2. Peak Expiratory Flow Rate (PEFR) if patient can tolerate
+  
+  3. Full Blood Count (FBC) to check for leucocytosis
+  
+  4. Serum electrolytes, urea, and creatinine
+  
+  5. Bedside Obstetric Ultrasound for fetal well-being and biophysical profile
+  
+  6. Chest X-ray (with abdominal shielding) if pneumonia is strongly suspected
+  
+  INITIAL MANAGEMENT PLAN
+  
+  1. Urgent hospitalization in a high-dependency area.
+  
+  2. Sit patient upright and administer supplemental oxygen via nasal cannulae (target SpO2 > 95 percent to ensure adequate fetal oxygenation).
+  
+  3. Nebulization with Salbutamol 5 mg and Ipratropium bromide 0.5 mg every 20 minutes for the first hour.
+  
+  4. Intravenous Hydrocortisone 200 mg stat, then 100 mg 6 hourly (alternatively Oral Prednisolone 40-50 mg daily).
+  
+  5. Close monitoring of maternal vitals and fetal heart rate every 30-60 minutes.
+  
+  6. Maintenance Intravenous fluids (0.9 percent Normal Saline) to maintain hydration and thin out secretions.
+  
+  LONG-TERM MANAGEMENT AND COUNSELING
+  
+  1. Optimization of maintenance therapy: Introduce Inhaled Corticosteroids (e.g., Beclomethasone or Fluticasone) as a controller medication. If symptoms persist, consider adding a Long-Acting Beta-Agonist (LABA).
+  
+  2. Counseling: Explain the rule of thirds (one-third of patients improve, one-third stay the same, and one-third worsen during pregnancy). Emphasize that uncontrolled asthma poses a greater risk to the fetus (hypoxia, low birth weight, preterm birth) than asthma medications.
+  
+  3. Trigger avoidance: Educate on avoiding dust, smoke, strong scents, and cold air.
+  
+  4. Delivery Planning: Spontaneous vaginal delivery at term is the goal. Asthma is not an indication for Cesarean section. Advise avoidance of Prostaglandin F2-alpha (carboprost) for PPH management as it can trigger bronchospasm; Oxytocin is preferred.
+  
+  5. Postpartum: Continue asthma medications as usual; they are safe for breastfeeding. Ensure the patient has a written asthma action plan before discharge.
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
+  {
+    id: 'ob-104',
+    title: 'Missed Miscarriage at 12 Weeks Gestation',
+    specialty: 'Obstetrics and Gynecology',
+    subSpecialty: 'Gynaecology Emergency',
+    condition: 'Missed Miscarriage',
+    symptoms: [
+      'Routine ultrasound finding of absent fetal heartbeat x 1/7',
+      'Mild vaginal spotting x 2/7',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-26',
+    summary: 'A 30-year-old G2 P1+0 (1 alive) woman at 12 weeks and 2 days gestation presenting with mild vaginal spotting and an ultrasound finding of absent fetal cardiac activity. The ultrasound reportedly showed a fetus with a crown-rump length corresponding to 9 weeks and 4 days. Examination reveals a closed cervical os and a non-tender uterus measuring approximately 10 weeks. Assessment is missed miscarriage.',
+    content: `
+  CLINICAL NOTE - OBSTETRICS AND GYNAECOLOGY
+  
+  PATIENT IDENTIFICATION
+  
+  Name: Mrs. A.O.
+  
+  Age: 30 years
+  
+  Sex: Female
+  
+  Address: Ikeja, Lagos State
+  
+  Tribe: Yoruba
+  
+  Religion: Christian
+  
+  Occupation: Secondary school teacher
+  
+  Marital Status: Married
+  
+  Educational Level: Tertiary (B.Sc. Ed)
+  
+  Obstetric Status: G2 P1+0 (1 alive)
+  
+  OBSTETRIC DATES
+  
+  LMP: 1 September 2026.
+  
+  EDD: 8 June 2027.
+  
+  EGA: 12 weeks + 2 days.
+  
+  PRESENTING COMPLAINTS
+  
+  1. Routine ultrasound finding of absent fetal heartbeat x 1/7
+  2. Mild vaginal spotting x 2/7
+  
+  HISTORY OF PRESENTING COMPLAINT
+  
+  The patient was apparently well and her pregnancy was progressing normally until 2 days ago when she noticed minimal, non-clotted vaginal spotting, which was brownish in color. There was no associated lower abdominal pain, passage of fleshy masses, or history of trauma. No history of fever or vaginal discharge.
+  
+  She presented to a private diagnostic center yesterday for a routine first-trimester dating ultrasound. The report indicated a gestational sac containing a fetus with a Crown-Rump Length (CRL) corresponding to 9 weeks and 4 days, however, no fetal cardiac activity was visualized.
+  
+  INDEX PREGNANCY
+  
+  She booked for ANC at 8 weeks gestation. She has been on routine hematinics (falsolate). No history of early pregnancy illnesses or exposure to radiation or unscheduled medications.
+  
+  PAST OBSTETRIC HISTORY
+  
+  2021: Spontaneous Vaginal Delivery (SVD) at term, male infant, 3.2kg, no complications, currently alive and well.
+  
+  GYNAECOLOGICAL HISTORY
+  
+  Menarche: 13 years
+  
+  Menstrual cycle: 28 days, regular, 4-5 days flow.
+  
+  Contraceptive Hx: None used in the last 2 years.
+  
+  Last Pap Smear: Never done.
+  
+  PAST MEDICAL AND SURGICAL HISTORY
+  
+  Not a known hypertensive or diabetic. No history of sickle cell disease (HbAA). No previous pelvic surgeries.
+  
+  FAMILY AND SOCIAL HISTORY
+  
+  In a monogamous marriage. No family history of multiple gestations or recurrent miscarriages. Does not smoke or drink alcohol.
+  
+  PHYSICAL EXAMINATION
+  
+  GENERAL EXAMINATION
+  
+  Patient is calm, not in any obvious respiratory or painful distress.
+  
+  Acutely ill-looking: No
+  
+  Pallor: Absent
+  
+  Jaundice: Absent
+  
+  Pedal edema: Absent
+  
+  Cyanosis: Absent
+  
+  VITAL SIGNS
+  
+  BP: 110/70 mmHg
+  
+  PR: 82 bpm, regular, normal volume
+  
+  RR: 18 cpm
+  
+  Temp: 36.6 degrees Celsius
+  
+  ABDOMINAL EXAMINATION
+  
+  Inspection: Gravid enlargement consistent with early pregnancy. No surgical scars.
+  
+  Palpation: Uterus is palpable at about 10 weeks size. Non-tender.
+  
+  PELVIC EXAMINATION
+  
+  Speculum: Minimal brownish discharge in the vaginal vault. Cervix appears healthy.
+  
+  Digital (VE): Cervical os is closed. No cervical motion tenderness. Adnexa are free.
+  
+  ASSESSMENT
+  
+  Missed Miscarriage at 12 weeks EGA (ultrasound equivalent of 9 weeks 4 days).
+  
+  DIFFERENTIAL DIAGNOSES
+  
+  1. Incomplete miscarriage (less likely as os is closed and bleeding is minimal)
+  2. Hydatidiform mole (less likely due to uterine size matching EGA and scan findings)
+  3. Blighted ovum
+  
+  INITIAL INVESTIGATION PLAN
+  
+  1. Repeat Obstetric Ultrasound: To be done by a senior radiologist or sonologist to confirm absence of fetal cardiac activity (standard protocol).
+  2. Blood Group and Rhesus typing: To determine need for Rho(D) immune globulin.
+  3. Full Blood Count (FBC): To assess baseline PCV and rule out infection (WBC).
+  4. Clotting Profile (PT/PTT/INR): Important if the dead fetus has been retained for several weeks to rule out DIC.
+  5. Urinalysis: To rule out UTI.
+  
+  IMMEDIATE ACTIONS
+  
+  - Provide psychological support and counseling. Explain the nature of a missed miscarriage clearly to the patient and her partner.
+  
+  - Discuss the three management options: Expectant, Medical, and Surgical.
+  
+  - Obtain informed consent for the chosen path of management.
+  
+  - Check Rhesus status immediately.
+  
+  INVESTIGATIONS
+  
+  - Confirm diagnosis with a second formal ultrasound scan.
+  
+  - Baseline FBC, Blood group/Cross-match (2 units of blood on standby if surgical intervention is chosen).
+  
+  - Baseline clotting screen.
+  
+  TREATMENT OPTIONS
+  
+  Option A: Expectant Management
+  
+  - Suitable if the patient prefers to wait for spontaneous expulsion.
+  
+  - Success rate is lower for missed miscarriage compared to incomplete miscarriage.
+  
+  - Duration: Up to 2 weeks.
+  
+  - Advise to return immediately if there is heavy bleeding, severe pain, or fever.
+  
+  Option B: Medical Management (Preferred for many)
+  
+  - Administration of Misoprostol (Prostaglandin E1 analogue).
+  
+  - Dosage: 800 mcg vaginally or 600 mcg sublingually.
+  
+  - May repeat doses if expulsion does not occur, according to local protocols (e.g., every 3-4 hours up to 3 doses).
+  
+  - Provide adequate analgesia (e.g., Ibuprofen 400mg or Paracetamol/Codeine) as cramping can be significant.
+  
+  Option C: Surgical Management
+  
+  - Manual Vacuum Aspiration (MVA) or Dilatation and Curettage (D&C).
+  
+  - Indicated if there is heavy bleeding, signs of infection, or patient preference for immediate resolution.
+  
+  - Procedure done under sedation or local paracervical block.
+  
+  - Send products of conception for Histopathology.
+  
+  RHESUS PROPHYLAXIS
+  
+  - If patient is Rhesus negative, administer 250 IU (50 mcg) of Anti-D Immunoglobulin within 72 hours of the procedure or expulsion.
+  
+  MONITORING AND FOLLOW-UP
+  
+  - Monitor vital signs (BP, Pulse) and vaginal bleeding post-procedure.
+  
+  - Discharge when stable with oral antibiotics (e.g., Tab Azithromycin 500mg stat or Doxycycline 100mg BD x 7/7) and analgesics.
+  
+  - Follow up in 2 weeks to confirm complete evacuation (clinical exam or repeat scan).
+  
+  - Advise on contraception and preconception care.
+  
+  - Advise that she can attempt pregnancy after one normal menstrual cycle.
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
+
+  {
+    id: 'ob-103',
+    title: 'Threatened Miscarriage at 10 Weeks and 4 Days Gestation',
+    specialty: 'Obstetrics and Gynecology',
+    subSpecialty: 'Gynaecology Emergency',
+    condition: 'Threatened Miscarriage',
+    symptoms: [
+      'Vaginal bleeding x 2/7',
+      'Lower abdominal pain x 1/7',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-26',
+    summary: 'A 28-year-old G2 P1+0 (1 alive) woman at 10 weeks and 4 days gestation presenting with mild vaginal bleeding for 2 days and intermittent lower abdominal pain for 1 day. Examination reveals minimal vaginal bleeding, a closed cervical os and mild suprapubic tenderness. Assessment is threatened miscarriage.',
+    content: `
+  CLINICAL NOTE - OBSTETRICS AND GYNAECOLOGY
+  
+  PATIENT IDENTIFICATION
+  
+  A 28-year-old female trader who resides in Ogbomosho, Oyo State. She is a Yoruba woman, married in a monogamous setting.
+  
+  Obstetric Status: G2 P1+0 (1 alive).
+  
+LMP: 13 September 2026.
+
+EDD: 20 June 2027.
+
+EGA: 10 weeks and 4 days.
+  
+  PRESENTING COMPLAINTS
+  
+  1. Vaginal bleeding x 2/7
+  2. Lower abdominal pain x 1/7
+  
+  HISTORY OF PRESENTING COMPLAINT
+  
+  The patient was apparently well until 2 days ago when she noticed the onset of vaginal bleeding. The bleeding started as spotting, bright red in color, and has remained mild, not soaking more than one sanitary pad per day. There is no history of passage of fleshy masses or clots. She denies any history of trauma or recent sexual intercourse prior to the onset of symptoms.
+  
+  Yesterday, she developed lower abdominal pain which she describes as dull and crampy, localized to the suprapubic region. The pain is intermittent and non-radiating. There is no history of dizziness, fainting spells, or shoulder tip pain. She has not experienced any fever, chills, or abnormal vaginal discharge.
+  
+  INDEX PREGNANCY HISTORY
+  
+  This is a spontaneous conception. She booked for ANC at a primary health center 2 weeks ago. Initial investigations (PCV, Blood group, Genotype) were reportedly done but results are not available here. She has been taking routine hematinics (Folic acid and Ferrous sulphate).
+  
+  PAST OBSTETRIC HISTORY
+  
+  2021: Spontaneous Vaginal Delivery (SVD) at term in a General Hospital. Male infant, 3.2kg. No intrapartum or postpartum complications. Child is alive and well.
+  
+  GYNAECOLOGICAL HISTORY
+  
+  Menarche at 13 years. Menstrual cycle is regular, 28 days duration, flow lasts 4-5 days. No history of contraceptive use. No history of previous pelvic inflammatory disease (PID).
+  
+  MEDICAL AND SURGICAL HISTORY
+  
+  No known chronic medical conditions such as Hypertension or Diabetes Mellitus. No history of previous abdominal or pelvic surgeries. No known drug allergies.
+  
+  REVIEW OF SYSTEMS
+  
+  CNS: No headache, no blurred vision.
+  
+  RS: No cough, no chest pain.
+  
+  CVS: No palpitations, no orthopnea.
+  
+  GIT: No nausea, no vomiting, bowels opened daily.
+  
+  GUS: No dysuria, no frequency.
+  
+  PHYSICAL EXAMINATION
+  
+  GENERAL EXAMINATION
+  
+  Patient is young, in no obvious respiratory or painful distress.
+  
+  Acutely ill-looking but stable.
+  
+  Afebrile (36.7 degrees Celsius).
+  
+  Not pale, anicteric, no pedal edema.
+  
+  Hydration status is adequate.
+  
+  VITAL SIGNS
+  
+  PR: 82 bpm, regular, normal volume.
+  
+  BP: 110/70 mmHg.
+  
+  RR: 18 cpm.
+  
+  SpO2: 98 percent on room air.
+  
+  ABDOMINAL EXAMINATION
+  
+  Inspection: Flat, moves with respiration. No previous surgical scars.
+  
+  Palpation: Soft. Mild suprapubic tenderness noted. No rebound tenderness or guarding. Uterus is not yet palpable per abdomen (consistent with EGA).
+  
+  Percussion: Normal tympanic notes.
+  
+  Auscultation: Bowel sounds present and normal.
+  
+  PELVIC EXAMINATION
+  
+  Speculum Examination:
+  
+  Minimal bright red blood seen in the vaginal vault.
+  
+  Cervix appears healthy.
+  
+  Cervical os is closed.
+  
+  No products of conception or fleshy masses seen in the cervical canal.
+  
+  Digital Vaginal Examination:
+  
+  Vagina is warm with minimal fresh blood.
+  
+  Cervix is posterior, firm, and the internal os is closed.
+  
+  No adnexal masses or cervical motion tenderness.
+  
+  ASSESSMENT
+  
+  Threatened Miscarriage at 10 weeks and 4 days gestation in a G2 P1+0 woman.
+  
+  DIFFERENTIAL DIAGNOSES
+  
+  1. Ectopic pregnancy
+  2. Cervical polyps or local cervical lesion
+  3. Molar pregnancy (Early presentation)
+  4. Urinary tract infection (Co-existing)
+  
+  INITIAL INVESTIGATION PLAN
+  
+  1. Urgent Pelvic Ultrasound Scan (preferably Transvaginal): To confirm fetal viability (cardiac activity), crown-rump length (CRL) for dating, and to rule out subchorionic hemorrhage or ectopic pregnancy.
+  2. Full Blood Count (FBC): To check PCV and white cell count.
+  3. Blood Group and Rh Factor: Critical to determine the need for Rhogam if Rh-negative.
+  4. Urinalysis: To rule out UTI as a trigger for uterine contractions.
+  5. Serum Beta-hCG (Quantitative): If ultrasound findings are inconclusive for viability.
+  
+  INITIAL MANAGEMENT PLAN
+  
+  1. ADMISSION AND GENERAL MEASURES
+  
+  - Admit for observation until bleeding subsides.
+  
+  - Strict bed rest: Encourage the patient to remain in bed, only getting up for bathroom privileges.
+  
+  - Pelvic rest: Strictly no sexual intercourse or douching for at least 2 weeks after bleeding stops.
+  
+  2. PHARMACOTHERAPY
+  
+  - Progesterone Support: Tab. Dydrogesterone (Duphaston) 40 mg stat, then 10 mg every 8 hours until symptoms subside. Alternatively, Micronized Progesterone (Utrogestan) 200-400 mg daily (vaginal or oral).
+  
+  - Analgesia/Antispasmodics: Tab. Hyoscine butylbromide (Buscopan) 10 mg three times daily to relieve uterine cramps.
+  
+  - Hematinics: Continue routine Iron and Folic acid.
+  
+  - Rh Immunoglobulin: If the patient is Rhesus negative and the partner is Rhesus positive (or unknown), administer 250 IU (50 mcg) of Anti-D Immunoglobulin IM within 72 hours.
+  
+  3. MONITORING
+  
+  - Monitor vital signs (BP, Pulse) 4-hourly.
+  
+  - Monitor vaginal bleeding (pad count and character).
+  
+  - Monitor for any passage of products of conception (patient should be instructed to save any passed tissue for inspection).
+  
+  4. COUNSELLING AND PSYCHOSOCIAL SUPPORT
+  
+  - Reassure the patient that in many cases of threatened miscarriage, the pregnancy continues normally.
+  
+  - Explain the nature of the condition and the rationale for bed rest.
+  
+  - Provide emotional support to the patient and her spouse.
+  
+  5. FOLLOW-UP AND DISCHARGE PLAN
+  
+  - Discharge once bleeding has stopped for 24-48 hours and fetal viability is confirmed via ultrasound.
+  
+  - Instruction to return immediately if there is heavy bleeding, severe abdominal pain, or passage of tissue.
+  
+  - Repeat ultrasound scan in 1-2 weeks to ensure interval fetal growth.
+  
+  - Stress the importance of continuing routine ANC once stable.
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
+
+  {
+    id: 'ob-102',
+    title: 'Inevitable Miscarriage at 10 Weeks Gestation',
+    specialty: 'Obstetrics and Gynecology',
+    subSpecialty: 'Gynaecology Emergency',
+    condition: 'Inevitable Miscarriage',
+    symptoms: [
+      'Vaginal bleeding x 6h',
+      'Lower abdominal pain x 4h',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-26',
+    summary: 'A 28-year-old G2P1+0 (1 alive) woman at 10 weeks gestation presenting with sudden-onset heavy vaginal bleeding and passage of blood clots, associated with crampy lower abdominal pain. Examination reveals a dilated cervical os with products of conception visible at the external os. Assessment is inevitable miscarriage in an Rh-negative woman.',
+    content: `
+  PATIENT IDENTIFICATION
+  
+  A 28-year-old female fashion designer, Yoruba by tribe, who resides in Ogbomosho, Oyo State. She is G2 P1+0 (1 alive).
+  
+  PRESENTING COMPLAINTS
+  
+  1. Vaginal bleeding x 6h
+  2. Lower abdominal pain x 4h
+  
+  HISTORY OF PRESENTING COMPLAINT
+  
+  The patient was apparently well until 6 hours prior to presentation when she noticed the onset of vaginal bleeding. The bleeding was sudden, bright red, and heavy, soaking 3 sanitary pads since onset. It was associated with the passage of several blood clots, but the patient denies the passage of any fleshy tissue or "pieces of skin."
+  
+  4 hours prior to presentation, she developed crampy lower abdominal pain. The pain was intermittent, localized to the suprapubic region, and radiated to the lower back. There was no history of trauma, no preceding vaginal discharge, and no history of syncope or dizzy spells.
+  
+  OBSTETRIC HISTORY
+  
+  LMP: 10 weeks ago.
+  
+  EDD: Calculated based on LMP.
+  
+  EGA: 10 weeks.
+  
+  Index pregnancy was confirmed with a urine pregnancy test at 6 weeks. No previous ultrasound has been done. She had not yet booked for antenatal care.
+  
+  PAST OBSTETRIC AND MEDICAL HISTORY
+  
+  G1: Delivered a live male infant at term via SVD 3 years ago at a General Hospital. No postnatal complications.
+  
+  No history of previous miscarriages.
+  
+  Not a known hypertensive or diabetic.
+  
+  No history of uterine surgeries (myomectomy or CS).
+  
+  Blood group: O negative (Important for Rh-isoimmunization).
+  
+  Genotype: AA.
+  
+  SOCIAL HISTORY
+  
+  Monogamous marriage. Does not smoke or consume alcohol. Lives in a 2-bedroom apartment with good ventilation. Water source is a protected well.
+  
+  REVIEW OF SYSTEMS
+  
+  CNS: No headache, no blurred vision.
+  
+  RS: No cough, no chest pain.
+  
+  CVS: No palpitations.
+  
+  GIT: No nausea or vomiting.
+  
+  GUS: No dysuria or frequency.
+  
+  PHYSICAL EXAMINATION
+  
+  GENERAL:
+  
+  A young woman in painful distress. She is conscious and alert.
+  
+  Pallor: Mildly pale.
+  
+  Jaundice: Absent.
+  
+  Pedal Edema: Absent.
+  
+  Hydration: Fairly hydrated.
+  
+  VITAL SIGNS:
+  
+  BP: 100/60 mmHg
+  
+  PR: 104 bpm (regular, moderate volume)
+  
+  RR: 22 cpm
+  
+  Temp: 36.8 C
+  
+  SpO2: 98 percent on room air.
+  
+  ABDOMINAL EXAMINATION:
+  
+  Inspection: Flat, moves with respiration. No surgical scars.
+  
+  Palpation: Uterus not yet palpable per abdomen. There is significant suprapubic tenderness. No guarding or rebound tenderness. No hepatosplenomegaly.
+  
+  PELVIC EXAMINATION (STERILE SPECULUM AND DIGITAL EXAMINATION):
+  
+  Speculum: Moderate amount of fresh blood and clots in the vaginal vault. The cervix appears bulky, and the cervical os is clearly dilated. Products of conception (fleshy tissue) are visible at the external os.
+  
+  Digital: Cervical os is open (admits one finger). No adnexal masses or tenderness in the fornices. Uterus is bulky, approximately 10-week size.
+  
+  ASSESSMENT
+  
+  Inevitable miscarriage at 10 weeks EGA in an Rh-negative woman.
+  
+  DIFFERENTIAL DIAGNOSES
+  
+  1. Incomplete miscarriage
+  2. Ectopic pregnancy
+  3. Molar pregnancy
+  
+  INITIAL INVESTIGATION PLAN
+  
+  1. Urgent Packed Cell Volume (PCV).
+  2. Blood Group and Cross-match (2 units of O-negative blood).
+  3. Bedside clotting time.
+  4. Pelvic Ultrasound Scan (to confirm uterine contents and rule out ectopic/molar pregnancy).
+  5. Urinalysis.
+  
+  INITIAL MANAGEMENT PLAN
+  
+  EMERGENCY STABILIZATION:
+  
+  1. Admit to the emergency gynaecology ward.
+  2. Establish two large-bore intravenous lines (16G or 18G).
+  3. Commenced IV Normal Saline 1L to run over 4-6 hours to maintain hemodynamics.
+  4. Keep patient NPO (nil per os) in anticipation of a procedure.
+  
+  UTERINE EVACUATION:
+  
+  The definitive management is the evacuation of the uterus as the miscarriage is inevitable and bleeding is heavy.
+  
+  1. Manual Vacuum Aspiration (MVA): This is the preferred method for gestational age <12 weeks. Perform under local anesthesia (paracervical block) and sedation (IV Diazepam or Pentazocine).
+  2. Send aspirated products of conception for Histopathology to rule out gestational trophoblastic disease.
+  
+  MEDICAL MANAGEMENT (ALTERNATIVE IF MVA IS UNAVAILABLE OR PATIENT PREFERS):
+  
+  1. Misoprostol 800 mcg vaginally or 600 mcg sublingually.
+  2. Monitor for expulsion of products and assess for the need for subsequent surgical evacuation if incomplete.
+  
+  ANCILLARY MANAGEMENT:
+  
+  1. Anti-D Immunoglobulin: Since the patient is Rh-negative and the partner is Rh-positive (or unknown), administer 50 mcg (for <12 weeks) or 250 mcg of Anti-D immunoglobulin intramuscularly within 72 hours to prevent Rhesus isoimmunization.
+  2. Antibiotics: Prophylactic IV Ceftriaxone 1g stat or oral Azithromycin 500mg to prevent pelvic inflammatory disease.
+  3. Analgesia: Oral Ibuprofen 400mg 8-hourly or IV Paracetamol 1g 8-hourly for pain.
+  4. Iron Supplements: Commence oral Ferrous sulfate and Folic acid upon discharge if PCV is stable.
+  
+  COUNSELING AND FOLLOW-UP:
+  
+1. Bereavement Counselling: Provide emotional support and allow the patient and her partner to discuss their concerns regarding the pregnancy loss.
+
+2. Explain the nature of miscarriage and reassure the patient that early pregnancy loss is usually not caused by the mother's routine activities or actions.
+
+3. Family Planning: Discuss contraceptive options and the patient's reproductive plans. There is generally no medical requirement to wait for one or two normal menstrual cycles before attempting another pregnancy once recovery is complete, although individual circumstances should be considered.
+
+4. Discharge once haemodynamically stable, bleeding is controlled and any required intervention has been completed. Arrange follow-up in the Gynaecology Clinic as appropriate.
+
+5. Instruct the patient to return immediately if there is excessive vaginal bleeding, severe or worsening abdominal pain, fever, foul-smelling vaginal discharge, dizziness or fainting.
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
+  {
+    id: 'ob-101',
+    title: 'Perimenopausal Syndrome (Menopausal Transition)',
+    specialty: 'Obstetrics and Gynecology',
+    subSpecialty: 'Gynaecology Clinic',
+    condition: 'Perimenopausal Syndrome',
+    symptoms: [
+      'Irregular menstrual cycles',
+      'Hot flashes',
+      'Night sweats',
+      'Mood swings',
+      'Sleep disturbances',
+      'Vaginal dryness',
+      'Dyspareunia',
+    ],
+    contributor: 'Admin',
+    lastModified: '2026-11-26',
+    summary: 'A 47-year-old multiparous woman presented with eight months of irregular menstrual cycles, six months of recurrent hot flashes and night sweats, four months of mood changes and sleep disturbances, and three months of vaginal dryness with dyspareunia. Examination revealed pale, thinned vaginal mucosa and dry, erythematous vaginal walls. Clinical features are consistent with perimenopausal syndrome (menopausal transition), with associated vasomotor, psychological and genitourinary symptoms.',
+    content: `
+  PATIENT IDENTIFICATION
+  
+  A 47-year-old female teacher who resides in Gbagada, Lagos State. She is of the Yoruba ethnic group, married with four children.
+  
+  PRESENTING COMPLAINTS
+  
+  1. Irregular menses x 8/12
+  2. Hot flashes and night sweats x 6/12
+  3. Mood swings and sleep disturbances x 4/12
+  4. Vaginal dryness and dyspareunia x 3/12
+  
+  HISTORY OF PRESENTING COMPLAINT
+  
+  The patient was in her usual state of health until about eight months ago when she noticed her menstrual cycles became irregular. Previously, her cycles were regular at 28 days, but they now range between 21 and 60 days. The duration of flow has also reduced from 5 days to 2–3 days, with lighter flow.
+  
+  About six months ago, she started experiencing sudden, intense sensations of heat spreading over her chest, neck and face, lasting about 3–5 minutes. These episodes occur 4–5 times a day and are often followed by profuse sweating. They are more frequent at night, often waking her from sleep and requiring a change of nightclothes.
+  
+  For the past four months, she has noticed increased irritability, occasional bouts of low mood and difficulty concentrating at work. She reports significant fatigue, which she attributes to poor sleep quality.
+  
+  She also complains of vaginal dryness for the last three months, which has made sexual intercourse uncomfortable and occasionally painful. There is no history of post-coital bleeding, intermenstrual bleeding or abnormal vaginal discharge. No history of palpitations, heat intolerance or significant weight loss to suggest thyroid pathology. No history of breast lumps or nipple discharge.
+  
+  PAST MEDICAL AND SURGICAL HISTORY
+  
+  Not a known hypertensive or diabetic.
+  
+  No history of asthma or sickle cell disease.
+  
+  No previous surgeries.
+  
+  No history of deep vein thrombosis (DVT) or pulmonary embolism.
+  
+  Last Pap smear was 3 years ago (reported as normal).
+  
+  DRUG AND ALLERGY HISTORY
+  
+  Not on any chronic medications.
+  
+  Uses occasional paracetamol for headaches.
+  
+  No known drug allergies.
+  
+  FAMILY AND SOCIAL HISTORY
+  
+  Married in a monogamous setting.
+  
+  Lives in a 3-bedroom apartment with good ventilation.
+  
+  Does not smoke or drink alcohol.
+  
+  Mother attained menopause at age 49.
+  
+  No family history of breast, ovarian or endometrial cancer.
+  
+  REVIEW OF SYSTEMS
+  
+  CNS: Occasional tension-type headaches. No seizures.
+  
+  CVS: No orthopnoea or PND.
+  
+  RS: No cough or haemoptysis.
+  
+  GIT: Normal appetite. Bowel habits regular.
+  
+  GUS: No frequency or nocturia.
+  
+  PHYSICAL EXAMINATION
+  
+  GENERAL EXAMINATION
+  
+  An anxious-looking middle-aged woman, not in any obvious respiratory or painful distress.
+  
+  Afebrile (36.7°C).
+  
+  Not pale, anicteric, acyanosed.
+  
+  No significant peripheral lymphadenopathy.
+  
+  No pedal oedema.
+  
+  Weight: 78 kg
+  
+  Height: 1.62 m
+  
+  BMI: 29.7 kg/m² (Overweight).
+  
+  VITAL SIGNS
+  
+  Pulse Rate: 82 bpm, regular, normal volume.
+  
+  Blood Pressure: 130/80 mmHg (sitting).
+  
+  Respiratory Rate: 18 cpm.
+  
+  SpO2: 98% on room air.
+  
+  BREAST EXAMINATION
+  
+  Symmetrical, no skin changes or nipple retraction. No palpable masses or axillary lymphadenopathy.
+  
+  ABDOMINAL EXAMINATION
+  
+  Flat, moves with respiration.
+  
+  No areas of tenderness.
+  
+  No organomegaly (liver, spleen and kidneys not palpable).
+  
+  No masses or features of ascites.
+  
+  Bowel sounds present and normal.
+  
+  PELVIC EXAMINATION
+  
+  Inspection: Normal female external genitalia. Evidence of thinned-out, pale vaginal mucosa.
+  
+  Speculum Exam: Vaginal walls appear dry and erythematous. Cervix looks healthy. No abnormal discharge.
+  
+  Digital Exam: Uterus is normal size, anteverted, non-tender. No adnexal masses or tenderness.
+  
+  ASSESSMENT
+  
+  Perimenopausal Syndrome (Menopausal Transition), with vasomotor symptoms, mood and sleep disturbances, and genitourinary symptoms of menopause.
+  
+  DIFFERENTIAL DIAGNOSES
+  
+  1. Hyperthyroidism.
+  2. Major Depressive Disorder.
+  3. Premature Ovarian Insufficiency (less likely given age).
+  4. Iron Deficiency Anaemia (if there is a history of significant menstrual blood loss).
+  
+  INITIAL INVESTIGATION PLAN
+  
+  1. Serum FSH and Estradiol: Not routinely required to diagnose perimenopause in women over 45 with typical symptoms and menstrual changes. Consider if the diagnosis is uncertain.
+  
+  2. Serum TSH: To rule out thyroid dysfunction where clinically indicated.
+  
+  3. Full Blood Count (FBC): To check PCV and assess for anaemia if clinically suspected.
+  
+  4. Fasting Blood Sugar (FBS) or HbA1c: Cardiometabolic screening.
+  
+  5. Lipid Profile: Assessment of cardiovascular risk.
+  
+  6. Pelvic Ultrasound: To assess the uterus, endometrium and adnexa if indicated by abnormal bleeding, examination findings or other clinical concerns.
+  
+  7. Mammography: Ensure age-appropriate breast cancer screening is up to date before or during consideration of MHT, according to local screening guidance.
+  
+  8. Cervical Screening: Repeat cervical screening if due, according to the recommended screening interval and previous results.
+  
+  INITIAL MANAGEMENT PLAN
+  
+  GENERAL/LIFESTYLE MODIFICATIONS
+  
+  1. Reassurance and Counselling: Explain the physiology of the menopausal transition, expected symptoms and available treatment options to reduce anxiety.
+  
+  2. Temperature Control: Advise wearing layered clothing (preferably breathable cotton), keeping the bedroom cool at night and using fans.
+  
+  3. Dietary Modifications: Identify and reduce individual triggers such as caffeine and spicy foods. Encourage a balanced diet with adequate calcium-rich foods, including dairy products and green leafy vegetables.
+  
+  4. Exercise: Encourage regular physical activity, including aerobic exercise and weight-bearing exercises, to improve general health, mood and bone health.
+  
+  5. Smoking Cessation: Reinforce avoidance of smoking and excessive alcohol intake.
+  
+  PHARMACOLOGICAL MANAGEMENT - NON-HORMONAL
+  
+  1. SSRIs/SNRIs: Consider low-dose escitalopram 10 mg daily or venlafaxine 37.5 mg daily for vasomotor symptoms, particularly if MHT is contraindicated or declined. Assess mood symptoms and potential adverse effects before initiation.
+  
+  2. Gabapentin: May be considered for troublesome night sweats, particularly where sleep disturbance is prominent. A low bedtime dose may be initiated and titrated according to response and tolerability.
+  
+  3. Vaginal Moisturisers and Lubricants: Recommend regular vaginal moisturisers and lubricants during sexual intercourse for symptomatic relief of vaginal dryness and dyspareunia (e.g. KY Jelly or water-based lubricants).
+  
+  PHARMACOLOGICAL MANAGEMENT - HORMONAL (MENOPAUSAL HORMONE THERAPY - MHT)
+  
+  Note: Systemic MHT is the most effective treatment for vasomotor symptoms. Since the patient has an intact uterus, systemic oestrogen must be combined with adequate progestogen to prevent endometrial hyperplasia.
+  
+  1. Systemic MHT: Consider an appropriate combined oestrogen-progestogen regimen following assessment of contraindications, individual risks and patient preferences. Options include continuous combined therapy or sequential/cyclical therapy. The choice of regimen should take account of menstrual status and the patient's preference regarding withdrawal bleeding.
+  
+  2. Topical Vaginal Oestrogen: Low-dose vaginal oestrogen, such as estradiol cream or pessaries, may be considered for persistent genitourinary symptoms. It can be used alone or alongside systemic MHT. Follow the product-specific dosing instructions.
+  
+  3. Bone Health: Encourage adequate dietary calcium and vitamin D intake, weight-bearing exercise and assessment of fracture risk. Supplementation may be considered where dietary intake is inadequate or deficiency is suspected.
+  
+  FOLLOW-UP AND MONITORING
+  
+  1. Review in 4–6 weeks to assess response to treatment, symptom control and adverse effects (e.g. breast tenderness and bloating).
+  
+  2. Monitor blood pressure and reassess cardiovascular risk periodically.
+  
+  3. Ensure routine breast cancer screening is up to date.
+  
+  4. Counsel the patient to report any unexpected vaginal bleeding, particularly persistent or new bleeding after established amenorrhoea or bleeding occurring after the expected adjustment period on MHT. Investigate unexplained bleeding appropriately; endometrial biopsy is not automatically required for every episode of breakthrough bleeding.
+  `,
+    documentation: `
+  <div class="space-y-6">
+  Not yet available
+  </div>
+  `,
+    bookmarkCount: 0
+  },
   
   {
     id: 'ob-100',

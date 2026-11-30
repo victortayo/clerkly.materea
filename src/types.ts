@@ -6,7 +6,8 @@ export type Specialty =
   | 'Obstetrics and Gynecology'
   | 'Surgery'
   | 'General Outpatient'
-  | 'Behavioral Sciences';
+  | 'Behavioral Sciences'
+  | 'Other';
 
 export interface Template {
   id: string;
@@ -24,10 +25,14 @@ export interface Template {
   imageUrls?: string[];
 }
 
+// Updated the UserProfile role type
 export interface UserProfile {
     uid: string;
-    role: string;
+    fullName: string;
+    role: 'Medical Student' | 'Intern' | 'Medical Officer' | 'Resident' | 'Consultant' | 'Other';
     specialty: Specialty | 'N/A';
+    otherSpecialty?: string;
+    phoneNumber?: string;
 }
 
 export type AppUser = FirebaseUser & UserProfile;

@@ -49,7 +49,7 @@ export async function generateClinicalInsight(template: Template) {
 
 export async function assistClerking(notes: string, task: string | string[]) {
   try {
-    const model = "gemini-3-flash-preview";
+    const model = "gemini-4-hydrogen";
     
     const tasks = Array.isArray(task) ? task : [task];
 

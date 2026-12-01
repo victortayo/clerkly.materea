@@ -1,2 +1,5 @@
 /dist
 serviceAccountKey.json
+node_modules
+.env.local
+.env

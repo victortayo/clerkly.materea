@@ -1,6 +1,8 @@
 
 const admin = require('firebase-admin');
 
+// Make sure you have the serviceAccountKey.json file in the same directory
+// You can get this from your Firebase project settings
 const serviceAccount = require('./serviceAccountKey.json');
 
 admin.initializeApp({
@@ -19,7 +21,6 @@ async function analyzeUsers() {
       return;
     }
 
-    // Updated roleCounts to include all roles
     const roleCounts = {
       'Medical Student': 0,
       'Intern': 0,
@@ -27,10 +28,11 @@ async function analyzeUsers() {
       'Resident': 0,
       'Consultant': 0,
       'Other': 0,
-      'Unspecified': 0 
+      'Unspecified': 0
     };
 
     let totalUsers = 0;
+    const usersWithPhoneNumbers = [];
 
     usersSnapshot.forEach(doc => {
       totalUsers++;
@@ -40,6 +42,13 @@ async function analyzeUsers() {
         roleCounts[user.role]++;
       } else {
         roleCounts['Unspecified']++;
+      }
+
+      if (user.phoneNumber) {
+        usersWithPhoneNumbers.push({
+          fullName: user.fullName || 'N/A',
+          phoneNumber: user.phoneNumber
+        });
       }
     });
 
@@ -54,9 +63,20 @@ async function analyzeUsers() {
     console.log(`- Other: ${roleCounts['Other']}`);
     console.log(`- Unspecified: ${roleCounts['Unspecified']}`);
     console.log('--------------------------\n');
+    
+    if (usersWithPhoneNumbers.length > 0) {
+      console.log('--- Users Who Provided a Phone Number ---');
+      usersWithPhoneNumbers.forEach(user => {
+        console.log(`- Name: ${user.fullName}, Phone: ${user.phoneNumber}`);
+      });
+      console.log('-----------------------------------------\n');
+    } else {
+      console.log('No users have provided their phone number.\n');
+    }
 
   } catch (error) {
     console.error('Error fetching or analyzing users:', error);
+    console.log('\nPlease make sure you have a valid `serviceAccountKey.json` file in the same directory as this script.');
   }
 }
 

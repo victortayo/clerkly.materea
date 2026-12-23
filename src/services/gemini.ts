@@ -43,27 +43,29 @@ export async function generateClinicalInsight(template: Template) {
     };
   } catch (error) {
     console.error("Error generating insight:", error);
-    throw error;
+    throw new Error("No response from AI");
   }
 }
 
 export async function assistClerking(notes: string, task: string | string[]) {
   try {
-    const model = "gemini-4-hydrogen";
+    const model = "gemini-3-flash-preview";
     
     const tasks = Array.isArray(task) ? task : [task];
 
     // Handle follow-up chat
     if (tasks.includes('follow-up')) {
-      const chatPrompt = `You are a helpful clinical assistant. A user has a follow-up question regarding a previously generated response. Please provide a concise and helpful answer to the follow-up question based on the provided context. IMPORTANT: Do NOT use markdown formatting like asterisks for bolding. You MAY use simple structures like numbered or bulleted lists for readability if it enhances clarity. Use plain text only.
-
-${notes}`;
+      const chatPrompt = `You are a helpful clinical assistant. A user has a follow-up question regarding a previously generated response. Please provide a concise and helpful answer to the follow-up question based on the provided context. IMPORTANT: Do NOT use markdown formatting like asterisks for bolding. You MAY use simple structures like numbered or bulleted lists for readability if it enhances clarity. Use plain text only.\n\n${notes}`;
       
       const response = await ai.models.generateContent({
         model: model,
         contents: chatPrompt,
       });
-      return response.text;
+      const text = response.text;
+      if (!text) {
+        throw new Error("No response from AI");
+      }
+      return text;
     }
 
     // Existing functionality for initial note generation
@@ -233,9 +235,13 @@ Monitoring
       contents: prompt,
     });
 
-    return response.text;
+    const text = response.text;
+    if (!text) {
+      throw new Error("No response from AI");
+    }
+    return text;
   } catch (error) {
     console.error("Error assisting clerking:", error);
-    throw error;
+    throw new Error("No response from AI");
   }
 }

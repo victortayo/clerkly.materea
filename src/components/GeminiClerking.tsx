@@ -99,7 +99,7 @@ export function GeminiClerking({ isOpen, onClose, onOpen, onOpenGame, onOpenLear
       }
     } catch (error: any) {
       console.error(error);
-      if (error.message === 'No response from AI.') {
+      if (error.message === 'No response from AI') {
         setOutput("Please try again later, chief. Today has been busy for me");
       } else {
         setOutput("Error generating response. Please check your internet connection and try again.");
